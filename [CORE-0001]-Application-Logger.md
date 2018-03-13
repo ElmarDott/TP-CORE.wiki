@@ -1,5 +1,4 @@
-@**since**: 1.0 | @**api-version**: 1.0
-**Dependencies**: Logback 1.2.3 | SLF4j 1.7.25
+@**since**: 1.0 > @**api-version**: 1.0 > **Dependencies**: Logback 1.2.3 | SLF4j 1.7.25
 
 The Application Logger is a wrapper class for the SLF4j 6 and Logback
 Logging Framework 7 . The decision for Logback come with the possibility to
