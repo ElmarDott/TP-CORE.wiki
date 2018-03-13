@@ -37,7 +37,8 @@ wich allows an centralized logging configuration for each module.
 * **Implementation** org.europa.together.application.LoggerImpl
 * **Configuration** logback.xml
 
-**Usage: ** 
+**Usage:**
+
 `import org.europa.together.business.Logger;`
 `import org.europa.together.application.LoggerImpl;`
 `public class FooImpl implements Foo {`
