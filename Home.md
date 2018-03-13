@@ -39,11 +39,13 @@ is available and for which case they should used.
 * UnsupportedVersionException
 
 # Utils
-org.europa.together.utils.Validator: is an simple helper based on Regular
+org.europa.together.utils.**Validator**: is an simple helper based on Regular
 Expressions (RegEx). The most checks are defined as RegEx Pattern wich
 can be used in the validate() Method. Check the API for detailed information.
-org.europa.together.utils.StringUtils: contains a collection of some useful
+
+org.europa.together.utils.**StringUtils**: contains a collection of some useful
 methods e. g. Hash, UUID, Converters and a File Write. A full desecription
 of the implemented functionality will be found in the API documentation.
-org.europa.together.utils.FileUtils: provides some simple file operations like
+
+org.europa.together.utils.**FileUtils**: provides some simple file operations like
 read, write and append.
