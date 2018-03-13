@@ -31,11 +31,23 @@ we already recommended should for this libraries the log level as ERROR
 configured. Frameworks like Hibernate and Spring uses the SLF4J Interface,
 wich allows an centralized logging configuration for each module.
 
-**USAGE:** 
-
-
 **FileList:**
 * **API Interface** org.europa.together.business.Logger
 * **Domain Object** ENUM org.europa.together.domain.LogLevel
 * **Implementation** org.europa.together.application.LoggerImpl
 * **Configuration** logback.xml
+
+**Usage: ** 
+`import org.europa.together.business.Logger;`
+`import org.europa.together.application.LoggerImpl;`
+`public class FooImpl implements Foo {`
+  `private static final Logger LOGGER`
+                       `= new LoggerImpl(Foo.class);`
+  `public Foo() {`
+    `try {`
+      `LOGGER.log("instance class", LogLevel.INFO);`
+    `} catch(Exception ex) {`
+      `LOGGER.catchException(ex);`
+    `}`
+  `}`
+`}`
