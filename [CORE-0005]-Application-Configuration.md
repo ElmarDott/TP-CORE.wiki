@@ -1,0 +1,56 @@
+@**since**: 1.0 > @**api-version**: 1.0 > **Dependencies**: none
+
+The Application Configuration is a central registry, who allows to storage
+changeable settings for functionality. As persistence layer we use a simple
+database table. To secure the data integrity, all entries will be managed by
+the application. Configuration keys in the database are hashed by SHA 256.
+This strategy try to protect the entries against a manual manipulation. The
+mapping between readable configuration keys and the hashes is only in the
+Configuration Domain Object defined.
+
+The Configuration Registry is an general implementation. The specialization
+of functionality have to be done in the concrete service. The ConfigurationDAO
+and it’s corresponding ConfigurationService will be the fundamental implementation
+for each other Service to access the Configuration Registry.
+
+The implementation of the ConfigurationDAO supports four different views
+of an configuration entry:
+* single key value entry
+* configuration set to combine all entries of a service
+* module set with all entries of the module e.g. ACL
+* full get all entries of the whole application e.g. import / export
+
+Key functions of the ConfigurationDAO are:
+* CRUD functions of the DAO
+* get a single Configuration Object by Key
+* get all Configuration Objects of a Set
+* get all DEPECATED entries of the Registry
+* get the full history of an entry
+* restore a single entry to his default value
+* update a list of configuration entries
+* get a value of an entry by his key
+
+In compliance of the given architecture have the ConfigurationService an
+higher level than the DAO Object. That means also, it is not possible to
+use service objects in the DAO Layer to mix concerns between functionality.
+The access from other functionality like E-Mail to the Registry happen in this
+example in the E-MailService. There you are be able to use other Services and
+even the full access to the DAO Objects. For this reason the implementation
+of import, export, restore default values and filters for deprecated and mandatory
+are placed inside the service.
+
+The database table of the ConfigurationDO is APP_CONFIG. The constant
+<DomainObject>.TABLE_NAME contains the information about the table
+name for this Domain Object.
+
+In the case a service change his API and an entry will be obsolete in
+previous versions, it can declared as deprecated. The Flag mandatory mark
+an entry as necessary. This information is specially for GUI formulars
+descriptions. The Versioning for configuration entries follows the version
+of the module which define them.
+
+**FileList:**
+* **API Interface** org.europa.together.business.ConfigurationDAO
+* **Implementation** org.europa.together.application.ConfigurationDAOImpl
+* **DomainObject** org.europa.together.domain.ConfigurationDO
+* **Service** org.europa.together.service.ConfigurationService
