@@ -1,3 +1,6 @@
+This is an short introducion for the implemented functionality. A full explanation (PDF) is written with LaTex
+and describes all aspects of Architecture, usage and so on. These full documentation will be available for the Release 1.0 on the Wordpress Blog enRebaja.
+
 # Introduction
 The CORE Artifact contains typical basic functions for Java Applications.
 The Module is elaborated as library and packed as JAR file. It is possible to
