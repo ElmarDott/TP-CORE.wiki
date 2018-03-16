@@ -8,3 +8,8 @@ DAO implementation covers besides the main CRUD operations serialization
 and deserialization as JSON Objects. This strategy avoiding code duplications.
 All specialized DAO implementation objects inherit these generic Methods
 from the the DAO Interface.
+
+**FileList**:
+* **API Interface** org.europa.together.business.GenericDAO
+* **Implementation** org.europa.together.application.GenericDAOImpl
+* **Configuration** spring-dao.xml
