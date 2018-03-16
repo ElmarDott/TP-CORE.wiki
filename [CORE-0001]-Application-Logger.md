@@ -35,19 +35,3 @@ wich allows an centralized logging configuration for each module.
 * **Domain Object** ENUM org.europa.together.domain.LogLevel
 * **Implementation** org.europa.together.application.LoggerImpl
 * **Configuration** logback.xml
-
-**Usage:**
-
-`import org.europa.together.business.Logger;`
-`import org.europa.together.application.LoggerImpl;`
-`public class FooImpl implements Foo {`
-  `private static final Logger LOGGER`
-                       `= new LoggerImpl(Foo.class);`
-  `public Foo() {`
-    `try {`
-      `LOGGER.log("instance class", LogLevel.INFO);`
-    `} catch(Exception ex) {`
-      `LOGGER.catchException(ex);`
-    `}`
-  `}`
-`}`
