@@ -25,8 +25,8 @@ ApplicationContext context =
 ```
 
 **FileList**:
-* **API Interface** org.europa.together.business.GenericDAO
-* **Implementation** org.europa.together.application.GenericDAOImpl
+* **API Interface** org.europa.together.business.[GenericDAO](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/GenericDAO.java)
+* **Implementation** org.europa.together.application.[GenericDAOImpl](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/GenericDAOImpl.java)
 * **Configuration** [spring-dao.xml](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources/org/europa/together/configuration/spring-dao.xml)
 
 **Sample:**
