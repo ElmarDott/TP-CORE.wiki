@@ -26,3 +26,30 @@ return false.
 **FileList:**
 * **API Interface** org.europa.together.business.PropertyReader
 * **Implementation** org.europa.together.application.PropertyReaderImpl
+
+**Sample:**
+```java
+PropertyReader propertyReader = new PropertyReaderImpl();
+
+propertyReader
+    .appendPropertiesFromFile("dir/file.properties");
+
+if(propertyReader.count() > 0) {
+
+    boolean test = propertyReader
+        .getPropertyAsBoolean("test.type.boolean");
+    int number = propertyReader
+        .getPropertyAsInt("test.type.int");
+    String text = propertyReader
+        .getPropertyAsString("test.type.string");
+    float digit = propertyReader
+        .getPropertyAsFloat("test.type.float");
+    double bigNumber = propertyReader
+        .getPropertyAsDouble("test.type.double");
+}
+
+propertyReader.addProperty("key", "value");
+propertyReader.updateProperty("key", "new value");
+propertyReader.removeProperty("key");
+
+```
