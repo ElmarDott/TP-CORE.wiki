@@ -3,8 +3,8 @@
 Quick Response Codes (QR Codes) allows a direct communication between different devices. For example you are be able to generate an QR Code with address information as an simple image. Afterwards you can take a picture with you mobile device of this code. Then the QR Code Reader Application of your mobile device extract the information from the Code and store the address in the addresses of your mobile device. So we can see this technique is very helpful for a fast information excange between devices.
 
 FileList:
-* **API Interface** org.europa.together.business.QrCodeGenerator
-* **Implementation** org.europa.together.application.QrCodeGeneratorImpl
+* **API Interface** org.europa.together.business.[QrCodeGenerator](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/QrCodeGenerator.java)
+* **Implementation** org.europa.together.application.[QrCodeGeneratorImpl](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/QrCodeGeneratorImpl.java)
 
 **Sample:**
 ```java
