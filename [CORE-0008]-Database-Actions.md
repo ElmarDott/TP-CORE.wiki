@@ -2,7 +2,7 @@
 
 DatabaseActions implements a direct JDBC Access to the configured DBMS. This allows to send direct SQL Statements out of the DAO. The Connection Pool 3CPO holds the Database connection alive and optimize with this strategy, the performance of the whole Application. 3CPO is the same Connection Pool which is used in the configuration for the DAO.
 
-Configuration Items:
+Configuration Items: [see here for configuration values](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/filter/database.properties)
 * jdbc.main.schema
 * jdbc.main.user
 * jdbc.main.password
@@ -11,9 +11,9 @@ Configuration Items:
 * jdbc.main.url
 
 **FileList:**
-* **API Interface** org.europa.together.business.DatabaseActions
-* **Implementation** org.europa.together.application.DatabaseActionsImpl
-* **Configuration** jdbc.properties
+* **API Interface** org.europa.together.business.[DatabaseActions](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/DatabaseActions.java)
+* **Implementation** org.europa.together.application.[DatabaseActionsImpl](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/DatabaseActionsImpl.java)
+* **Configuration** [jdbc.properties](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources/org/europa/together/configuration/jdbc.properties)
 
 **Sample:**
 ```java
