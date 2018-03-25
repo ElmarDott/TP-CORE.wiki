@@ -45,10 +45,10 @@ maximum privacy. Other available requirements are: attachments, Plain
 Text or HTML Format and usage of Velocity Templates.
 
 **FileList:**
-* **API Interface** org.europa.together.business.MailClient
-* **Implementation** org.europa.together.application.MailClientImpl
-* **Service** org.europa.together.service.MailService
-* **Configuration** mail.properties
+* **API Interface** org.europa.together.business.[MailClient](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/MailClient.java)
+* **Implementation** org.europa.together.application.[MailClientImpl](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/MailClientImpl.java)
+* **Service** org.europa.together.service.[MailService](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/service/MailClientService.java)
+* **Configuration** [mail.properties](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources/org/europa/together/configuration/mail.properties)
 
 **Sample:**
 ```java
