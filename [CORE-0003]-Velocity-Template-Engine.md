@@ -7,11 +7,27 @@ ways where the content can get loaded, to process the final output.
 
 Template content can be loaded from a Classpath resource, from the File
 System or from a String. Specially the last option to load content from a
-String give a high flexibility to handle other Resource types in a general way.
-During this design we not wanted to decide structures for Databasemodels or
-Microservices. This liberty od choices we give you in your Application, to
-read the content in a String and our implementation will do the job.
+String give a high flexibility to handle other Resource types in a general manner.
+During this design we not wanted to decide structures for Database models or
+Microservices. This liberty of choices we give, you to your Application, to
+process the template as a String and the implementation will do the job.
 
 **FileList:**
 * **API Interface** org.europa.together.business.VelocityRenderer
 * **Implementation** org.europa.together.application.VelocityRendererImpl
+
+**Sample:**
+```java
+VelocityRenderer velocityRenderer =
+                        new VelocityRendererImpl();
+
+String resourcePath = "org/europa/together/velocity";
+String template = "template.vm";
+
+Map<String, String> model = new HashMap<>();
+model.put("property_key", "value");
+
+String content = velocityRenderer
+            .generateContentByClasspathResource(
+                resourcePath, template, model);
+```
