@@ -37,7 +37,7 @@ file can be placed inside the classpath or sored somewhere in your file system.
 Another possibility is to use the Application Configuration, which stores the
 24information in a database table.
 
-The SMTP Client provides the import of a list of E-Mails to support
+The SMTP Client provides the import of a list of Recipients to support
 newsletter and so. The behavior of this function is implemented to send a
 single mail to each receiver. The Option of the e-mail specification ( Internet
 Message Format RFC 2822 8 ) CC and BCC will not used, to protect the
@@ -49,3 +49,17 @@ Text or HTML Format and usage of Velocity Templates.
 * **Implementation** org.europa.together.application.MailClientImpl
 * **Service** org.europa.together.service.MailService
 * **Configuration** mail.properties
+
+**Sample:**
+```java
+MailClient client = new MailClientImpl();
+client.loadConfigurationFromProperties("org/europa/together/properties/mail-test.properties");
+ //COMPOSE MAIL
+client.setSubject("Test E-Mail");
+client.setContent(StringUtils.generateLoremIpsum(0));
+client.addAttachment(DIRECTORY + "/Attachment.pdf");
+client.addRecipent("otto@sample.org");
+
+MailClientService service = new MailClientService();
+service.sendEmail(client);
+```
