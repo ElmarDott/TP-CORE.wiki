@@ -37,7 +37,7 @@ is: WARN or ERROR.
 * **API Interface** org.europa.together.business.Logger
 * **Domain Object** ENUM org.europa.together.domain.LogLevel
 * **Implementation** org.europa.together.application.LoggerImpl
-* **Configuration** logback.xml
+* **Configuration** [logback.xml](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources/logback.xml)
 
 **Sample:**
 ```java
