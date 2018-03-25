@@ -32,9 +32,9 @@ to reduce the file size to an minimum. This can save important network
 resources in the context of Java Message Services (JMS) in SOA applications.
 
 **FileList:**
-* **API Interface** org.europa.together.business.XmlTools
-* **Implementation** org.europa.together.application.XmlToolsImpl
-* **Helper** org.europa.together.utils.SaxDocumentHandler
+* **API Interface** org.europa.together.business.[XmlTools](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/XmlTools.java)
+* **Implementation** org.europa.together.application.[XmlToolsImpl](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/XmlToolsImpl.java)
+* **Helper** org.europa.together.utils.[SaxDocumentHandler](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/utils/SaxDocumentHandler.java)
 
 **Sample:**
 ```java
