@@ -13,8 +13,8 @@ Microservices. This liberty of choices we give, you to your Application, to
 process the template as a String and the implementation will do the job.
 
 **FileList:**
-* **API Interface** org.europa.together.business.VelocityRenderer
-* **Implementation** org.europa.together.application.VelocityRendererImpl
+* **API Interface** org.europa.together.business.[VelocityRenderer](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/VelocityRenderer.java)
+* **Implementation** org.europa.together.application.[VelocityRendererImpl](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/VelocityRendererImpl.java)
 
 **Sample:**
 ```java
