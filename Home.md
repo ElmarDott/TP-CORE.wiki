@@ -2,18 +2,8 @@ This is an short introducion for the implemented functionality. A full explanati
 and describes all aspects of Architecture, usage and so on. These full documentation will be available for the Release 1.0 on the Wordpress Blog enRebaja.
 
 # Introduction
-The CORE Artifact contains typical basic functions for Java Applications.
-The Module is elaborated as library and packed as JAR file. It is possible to
-use this Artifact in JavaEE and JavaSE (Desktop) Applications. All other
-Artifacts use CORE as Dependency, but CORE has NO Dependencies to
-any other Artifact! The organization and implementation of CORE follows
-guidelines of the architecture documentation. We implement this library with
-the goal, to create an useful and compact toolbox. For this reason we just
-added functions who covers the design strategy of our architecture.
-Each functionality has her own task identifier inside the SCM. In the case
-there are some implementations who not fit into these tasks, then they have
-to be labeled with [CORE] to mark them as MISCELLANEOUS. Examples
-for misc implementations are exceptions or utilities.
+The CORE Artifact contains typical basic functions for Java Applications. The Module is elaborated as library and packed as JAR file. It is possible to use this Artifact in JavaEE and JavaSE (Desktop) Applications. All other Artifacts use CORE as Dependency, but CORE has NO Dependencies to any other together Platform Artifact! The organization and implementation of CORE follows guidelines of the architecture documentation. This library is implemented with the goal, to create an useful and compact toolbox. For this reason are just functions added which covers the design strategy of the given Architecture.	
+Each functionality has her own task identifier inside the SCM. The prefix of this module for the identifiers are CORE.
 
 # Maven Dependency Definition
 The usage of this library is strict defined by the implicit API. All functions
