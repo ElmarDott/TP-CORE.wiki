@@ -38,3 +38,44 @@ is: WARN or ERROR.
 * **Domain Object** ENUM org.europa.together.domain.LogLevel
 * **Implementation** org.europa.together.application.LoggerImpl
 * **Configuration** logback.xml
+
+**Sample:**
+```java
+import org.europa.together.business.Logger;
+import org.europa.together.application.LoggerImpl;
+
+public class FooImpl implements Foo {
+
+  private static final Logger LOGGER
+                       = new LoggerImpl(Foo.class);
+  public FooImpl() {
+    try {
+      LOGGER.log("instance class", LogLevel.INFO);
+    } catch(Exception ex) {
+      LOGGER.catchException(ex);
+    }
+  }
+}
+```
+Configuration:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+
+<configuration debug="true" scan="false">
+
+  <statusListener class="ch.qos.logback.core.status
+.OnConsoleStatusListener"/>
+
+  <appender name="CONSOLE"
+            class="ch.qos.logback.core.ConsoleAppender">
+    <encoder>
+      <pattern>%5p %date{yyyy-MM-dd HH:mm:ss}
+            %-50logger{50} | %m%n</pattern>
+    </encoder>
+  </appender>
+
+  <root level="TRACE">
+    <appender-ref ref="CONSOLE" />
+  </root>
+</configuration>
+```
