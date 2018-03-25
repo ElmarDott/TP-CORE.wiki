@@ -24,8 +24,8 @@ method add() protect the List in the case an entry already exist the method
 return false.
 
 **FileList:**
-* **API Interface** org.europa.together.business.PropertyReader
-* **Implementation** org.europa.together.application.PropertyReaderImpl
+* **API Interface** org.europa.together.business.[PropertyReader](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/PropertyReader.java)
+* **Implementation** org.europa.together.application.[PropertyReaderImpl](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/PropertyReaderImpl.java)
 
 **Sample:**
 ```java
