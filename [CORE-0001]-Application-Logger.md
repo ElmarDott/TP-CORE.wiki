@@ -34,9 +34,9 @@ recommendation for the LogLevel of external libraries in productive systems
 is: WARN or ERROR.
 
 **FileList:**
-* **API Interface** org.europa.together.business.Logger
-* **Domain Object** ENUM org.europa.together.domain.LogLevel
-* **Implementation** org.europa.together.application.LoggerImpl
+* **API Interface** org.europa.together.business.[Logger](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/Logger.java)
+* **Domain Object** ENUM org.europa.together.domain.[LogLevel](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/domain/LogLevel.java)
+* **Implementation** org.europa.together.application.[LoggerImpl](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/LoggerImpl.java)
 * **Configuration** [logback.xml](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources/logback.xml)
 
 **Sample:**
