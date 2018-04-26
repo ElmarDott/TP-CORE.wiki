@@ -2,15 +2,16 @@
 
 This implementation of the DAO organize all Database operations for the
 defined Domain Objects. Domain Object are placed in the package domain
-and can be identified by the @Entity Annotation above the Class definition.
+and can be identified by the _@Entity_ Annotation above the Class definition.
 The Basic operations are CRUD (Create, Read, Update and Delete). The
 DAO implementation covers besides the main CRUD operations serialization
 and deserialization as JSON Objects. This strategy avoiding code duplications.
 All specialized DAO implementation objects inherit these generic Methods
-from the the DAO Interface.
+from the the DAO Interface. The [CORE-0005] Application Configuration is an detailed 
+example how to use the DAO.
 
 To use the DAO in your project you need to activate the Spring Context.
-In Web applications packaged as WAR, tis will be one in the WEB-INF/web.xml
+In Web applications packaged as WA, this will be one in the WEB-INF/web.xml
 file. In pure Java Applications you can set in your executable class the
 context:
 ```java
