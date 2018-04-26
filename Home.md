@@ -9,13 +9,12 @@ The usage of this library is strict defined by the implicit API. All functions
 are described in the Java Docs Comments of the Interfaces. This means
 inside the package business are all available Interfaces, which can be used.
 
-...
-<dependency>
-    <groupId>io.github.together.modules</groupId>
-    <artifactId>core</artifactId>
-    <version>1.0.2</version>
-</dependency>
-...
+
+    <dependency>
+        <groupId>io.github.together.modules</groupId>
+        <artifactId>core</artifactId>
+        <version>1.0.2</version>
+    </dependency>
 
 All released Artifacts are deployed to Maven Central. [Here](https://search.maven.org/#search%7Cga%7C1%7Cio.github.together) you will find an overview. Each deployed Release is tagged.
 
