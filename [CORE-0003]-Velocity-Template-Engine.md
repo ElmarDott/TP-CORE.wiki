@@ -31,3 +31,8 @@ String content = velocityRenderer
             .generateContentByClasspathResource(
                 resourcePath, template, model);
 ```
+**Template:**
+```xml
+<h1>Velocity Example</h1>
+Hello World? : $property_key
+```
