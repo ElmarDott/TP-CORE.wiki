@@ -11,7 +11,7 @@ from the the DAO Interface. The [CORE-0005] Application Configuration is an deta
 example how to use the DAO.
 
 To use the DAO in your project you need to activate the Spring Context.
-In Web applications packaged as WA, this will be one in the WEB-INF/web.xml
+In Web applications packaged as WAR, this will be one in the WEB-INF/web.xml
 file. In pure Java Applications you can set in your executable class the
 context:
 ```java
@@ -24,6 +24,7 @@ ApplicationContext context =
   <param-value>/WEB-INF/spring-dao.xml</param-value>
 </context-param>
 ```
+A detailed example how to use the DAO is [CORE 0005] Application Configuration implementation.
 
 **FileList**:
 * **API Interface** org.europa.together.business.[GenericDAO](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/GenericDAO.java)
@@ -46,7 +47,7 @@ package org.europa.together.business;
 
 @Component
 public interface ObjectDAO 
-    extends GenericDAO<Configuration, Long> {
+    extends GenericDAO<DomainObject, String> {
   /** JavaDoc. */
   void daoOpeationA();
 	
@@ -58,7 +59,7 @@ package org.europa.together.application;
 
 @Repository
 public class ObjectDAOImpl 
-    extends GenericDAOImpl<Object, Long>
+    extends GenericDAOImpl<DomainObject, String>
     implements ObjectDAO {
   @Override
   void daoOpeationA() {
