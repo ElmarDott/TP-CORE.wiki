@@ -49,8 +49,42 @@ an entry as necessary. This information is specially for GUI formulars
 descriptions. The Versioning for configuration entries follows the version
 of the module which define them.
 
+The Configuration Application is used for the [CORE 0006] SMTP E Mail Client
+implementation for the database configuration.
+
 **FileList:**
 * **API Interface** org.europa.together.business.ConfigurationDAO
 * **Implementation** org.europa.together.application.ConfigurationDAOImpl
 * **DomainObject** org.europa.together.domain.ConfigurationDO
 * **Service** org.europa.together.service.ConfigurationService
+
+**Sample:**
+```java
+import org.europa.together.business.Logger;
+import org.europa.together.application.LoggerImpl;
+
+public class FooImpl implements Foo {
+
+  @Autowired
+  @Qualifier("configurationService")
+  private ConfigurationService configService;          
+
+  @Autowired
+  @Qualifier("configurationDAOImpl")
+  private ConfigurationDAO configurationDAO;
+
+  public void FooImpl() {
+
+    String module = "Module_A";
+    String version = "1.0";
+    String configSet = "Set_1";
+
+    configurationDAO = 
+          configService.filterMandatoryFieldsOfConfigSet(module, version, configSet);
+
+    configurationDAO.setValue("no value");
+    configService.resetModuleToDefault(module);
+  }
+
+}
+```
