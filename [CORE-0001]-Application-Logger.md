@@ -1,4 +1,4 @@
-@**since**: 1.0 > @**api-version**: 1.0 > **Dependencies**: Logback 1.2.3 | SLF4j 1.7.25
+@**since**: 1.0 > @**api-version**: 1.1 > **Dependencies**: Logback 1.2.3 | SLF4j 1.7.25
 
 The Application Logger is a wrapper class for the [SLF4j](https://www.slf4j.org/) and [Logback](https://logback.qos.ch/) Logging Framework. The decision for Logback came with the possibility, to
 define a reload time of the configuration file to change entries without an
@@ -33,10 +33,16 @@ recommended to manage the logging of these libraries with logback too. Our
 recommendation for the LogLevel of external libraries in productive systems
 is: WARN or ERROR.
 
+With the service created in version 1.1 it is possible to create and change 
+the log configuration by the application. The Logger is used overall the project
+there are many examples for usage. Also the Test Cases and Scenarios for the 
+Service demonstrate the full usage.
+
 **FileList:**
 * **API Interface** org.europa.together.business.[Logger](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/Logger.java)
 * **Domain Object** ENUM org.europa.together.domain.[LogLevel](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/domain/LogLevel.java)
 * **Implementation** org.europa.together.application.[LoggerImpl](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/LoggerImpl.java)
+* **Service** org.europa.together.service.[LoggingService](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/service/LoggingService.java)
 * **Configuration** [logback.xml](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources/logback.xml)
 
 **Sample:**
@@ -48,12 +54,40 @@ public class FooImpl implements Foo {
 
   private static final Logger LOGGER
                        = new LoggerImpl(Foo.class);
+  private String configFile = Constraints.SYSTEM_APP_DIR + "/logback.xml";
+  private LoggingService service = new LoggingService();
+
   public FooImpl() {
     try {
       LOGGER.log("instance class", LogLevel.INFO);
     } catch(Exception ex) {
       LOGGER.catchException(ex);
     }
+  }
+
+  public void changeConfig() {
+
+       service.createLogConfiguration();
+       String config = service.readLogConfiguration(configFile);
+       String update = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n"
+                + "\n"
+                + "<configuration debug=\"true\" scan=\"false\">\n"
+                + "\n"
+                + "    <statusListener class=\"ch.qos.logback.core.status.OnConsoleStatusListener\" />\n"
+                + "\n"
+                + "    <appender name=\"CONSOLE\" class=\"ch.qos.logback.core.ConsoleAppender\">\n"
+                + "        <encoder>\n"
+                + "            <pattern>%5p %date{yyyy-MM-dd HH:mm:ss} %-50logger{50} | %m%n</pattern>\n"
+                + "        </encoder>\n"
+                + "    </appender>\n"
+                + "\n"
+                + "    <logger name=\"com.tngtech.jgiven\" level=\"WARN\" />\n"
+                + "\n"
+                + "    <root level=\"TRACE\">\n"
+                + "        <appender-ref ref=\"CONSOLE\" />\n"
+                + "    </root>\n"
+                + "</configuration>";
+       service.writeLogConfiguration(update, configFile);
   }
 }
 ```
