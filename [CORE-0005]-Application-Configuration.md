@@ -60,8 +60,8 @@ implementation for the database configuration.
 
 **Sample:**
 ```java
-import org.europa.together.business.Logger;
-import org.europa.together.application.LoggerImpl;
+import org.europa.together.business.ConfigurationDAO;
+import org.europa.together.service.ConfigurationService
 
 public class FooImpl implements Foo {
 
