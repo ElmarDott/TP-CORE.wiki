@@ -13,7 +13,7 @@ inside the package business are all available Interfaces, which can be used.
     <dependency>
         <groupId>io.github.together.modules</groupId>
         <artifactId>core</artifactId>
-        <version>1.0.2</version>
+        <version>1.1</version>
     </dependency>
 
 All released Artifacts are deployed to Maven Central. [Here](https://search.maven.org/#search%7Cga%7C1%7Cio.github.together) you will find an overview. Each deployed Release is tagged.
