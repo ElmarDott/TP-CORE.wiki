@@ -1,4 +1,4 @@
-@**since**: 1.0 > @**api-version**: 1.1 > **Dependencies**: Logback 1.2.3 | SLF4j 1.7.25
+@**since**: 1.0 > @**api-version**: 1.1 > **Dependencies**: Logback 1.2.3 | SLF4j 1.7.26
 
 The Application Logger is a wrapper class for the [SLF4j](https://www.slf4j.org/) and [Logback](https://logback.qos.ch/) Logging Framework. The decision for Logback came with the possibility, to
 define a reload time of the configuration file to change entries without an
@@ -63,31 +63,6 @@ public class FooImpl implements Foo {
     } catch(Exception ex) {
       LOGGER.catchException(ex);
     }
-  }
-
-  public void changeConfig() {
-
-       service.createLogConfiguration();
-       String config = service.readLogConfiguration(configFile);
-       String update = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n"
-                + "\n"
-                + "<configuration debug=\"true\" scan=\"false\">\n"
-                + "\n"
-                + "    <statusListener class=\"ch.qos.logback.core.status.OnConsoleStatusListener\" />\n"
-                + "\n"
-                + "    <appender name=\"CONSOLE\" class=\"ch.qos.logback.core.ConsoleAppender\">\n"
-                + "        <encoder>\n"
-                + "            <pattern>%5p %date{yyyy-MM-dd HH:mm:ss} %-50logger{50} | %m%n</pattern>\n"
-                + "        </encoder>\n"
-                + "    </appender>\n"
-                + "\n"
-                + "    <logger name=\"com.tngtech.jgiven\" level=\"WARN\" />\n"
-                + "\n"
-                + "    <root level=\"TRACE\">\n"
-                + "        <appender-ref ref=\"CONSOLE\" />\n"
-                + "    </root>\n"
-                + "</configuration>";
-       service.writeLogConfiguration(update, configFile);
   }
 }
 ```
