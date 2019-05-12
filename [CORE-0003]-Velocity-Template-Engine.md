@@ -36,3 +36,4 @@ String content = velocityRenderer
 <h1>Velocity Example</h1>
 Hello World? : $property_key
 ```
+As output will be generated the String: **Hello World? : value**. the Hashtable demonstrate how simple it is to use variables inside the template. The full processed template is placed inside the String content and can be used to write inside a file or displayed in a HTML page.
