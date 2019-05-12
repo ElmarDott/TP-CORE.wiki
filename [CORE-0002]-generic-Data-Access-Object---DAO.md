@@ -7,8 +7,7 @@ The Basic operations are CRUD (Create, Read, Update and Delete). The
 DAO implementation covers besides the main CRUD operations serialization
 and deserialization as JSON Objects. This strategy avoiding code duplications.
 All specialized DAO implementation objects inherit these generic Methods
-from the the DAO Interface. The [CORE-0005] Application Configuration is an detailed 
-example how to use the DAO.
+from the the DAO Interface.
 
 To use the DAO in your project you need to activate the Spring Context.
 In Web applications packaged as WAR, this will be one in the WEB-INF/web.xml
