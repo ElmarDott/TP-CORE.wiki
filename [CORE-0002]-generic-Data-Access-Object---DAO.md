@@ -23,7 +23,7 @@ ApplicationContext context =
   <param-value>/WEB-INF/spring-dao.xml</param-value>
 </context-param>
 ```
-A detailed example how to use the DAO is [CORE 0005] Application Configuration implementation.
+**A detailed example how to use the DAO is [CORE 0005] Application Configuration implementation.**
 
 **FileList**:
 * **API Interface** org.europa.together.business.[GenericDAO](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/GenericDAO.java)
