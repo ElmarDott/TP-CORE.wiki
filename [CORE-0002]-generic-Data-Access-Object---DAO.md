@@ -1,4 +1,4 @@
-@**since**: 1.0 > @**api-version**: 1.0 > **Dependencies**: flexJSON 3.3 | Hibernate Validator 5.4.1 | Hibernate 4.3.11 | Spring 4.3.11
+@**since**: 1.0 > @**api-version**: 1.0 > **Dependencies**: flexJSON 3.3 | Hibernate Validator 5.4.3 | Hibernate 5.3.10 | Spring 5.1.6
 
 This implementation of the DAO organize all Database operations for the
 defined Domain Objects. Domain Object are placed in the package domain
@@ -31,6 +31,8 @@ ApplicationContext context =
 * **Configuration** [spring-dao.xml](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources/org/europa/together/configuration/spring-dao.xml)
 
 **Sample:**
+This sample demonstrate the basic concept how to deal with DAO objects. The DomainObject (DO) correspondence with your database table. In other words this is the object mapping to your database. The DAO interface is the API of your functionality supported by your Domain Object. The DAOImpl is the implementation of the DAO interface.
+
 ```java
 package org.europa.together.domain;
 
@@ -72,6 +74,7 @@ public class ObjectDAOImpl
 }
 ```
 **SPRING Configuration**
+The whole configuration of Hibernate is managed by spring JPA. A extra (additional) Hibernate configuration is not needed.
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans"
