@@ -48,12 +48,12 @@ Service demonstrate the full usage.
 **Sample:**
 ```java
 import org.europa.together.business.Logger;
-import org.europa.together.application.LoggerImpl;
+import org.europa.together.application.LogbackLogger;
 
 public class FooImpl implements Foo {
 
   private static final Logger LOGGER
-                       = new LoggerImpl(Foo.class);
+                       = new LogbackLogger(Foo.class);
   private String configFile = Constraints.SYSTEM_APP_DIR + "/logback.xml";
   private LoggingService service = new LoggingService();
 
