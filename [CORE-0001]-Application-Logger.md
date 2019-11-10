@@ -41,7 +41,7 @@ Service demonstrate the full usage.
 **FileList:**
 * **API Interface** org.europa.together.business.[Logger](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/Logger.java)
 * **Domain Object** ENUM org.europa.together.domain.[LogLevel](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/domain/LogLevel.java)
-* **Implementation** org.europa.together.application.[LoggerImpl](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/LoggerImpl.java)
+* **Implementation** org.europa.together.application.[LogbackLogger](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/LogbackLogger.java)
 * **Service** org.europa.together.service.[LoggingService](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/service/LoggingService.java)
 * **Configuration** [logback.xml](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources/logback.xml)
 
