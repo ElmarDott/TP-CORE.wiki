@@ -1,4 +1,4 @@
-@**since**: 1.0 > @**api-version**: 1.0 > **Dependencies**: Velocity 1.7
+@**since**: 1.0 > @**api-version**: 2.0 > **Dependencies**: Velocity 1.7
 
 As template engine we had decided for the velocity project. Our arguments
 for velocity was an good documentation, an active community and a successful
@@ -13,13 +13,13 @@ Microservices. This liberty of choices we give, you to your Application, to
 process the template as a String and the implementation will do the job.
 
 **FileList:**
-* **API Interface** org.europa.together.business.[VelocityRenderer](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/VelocityRenderer.java)
-* **Implementation** org.europa.together.application.[VelocityRendererImpl](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/VelocityRendererImpl.java)
+* **API Interface** org.europa.together.business.[VelocityRenderer](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/TemplateRenderer.java)
+* **Implementation** org.europa.together.application.[VelocityRenderer](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/VelocityRenderer.java)
 
 **Sample:**
 ```java
-VelocityRenderer velocityRenderer =
-                        new VelocityRendererImpl();
+TemplateRenderer velocityRenderer =
+                        new VelocityRenderer();
 
 String resourcePath = "org/europa/together/velocity";
 String template = "template.vm";
