@@ -23,6 +23,8 @@ ApplicationContext context =
   <param-value>/WEB-INF/spring-dao.xml</param-value>
 </context-param>
 ```
+The library comes with a included spring configuration for a postgres DBMS. the configured **schemata** is together with user **together** and the **password** together.
+
 **A detailed example how to use the DAO is [CORE 0005] Application Configuration implementation.**
 
 **FileList**:
@@ -60,7 +62,7 @@ package org.europa.together.application;
 
 @Repository
 public class ObjectDAOImpl 
-    extends GenericDAOImpl<DomainObject, String>
+    extends GenericHbmDAO<DomainObject, String>
     implements ObjectDAO {
   @Override
   void daoOpeationA() {
