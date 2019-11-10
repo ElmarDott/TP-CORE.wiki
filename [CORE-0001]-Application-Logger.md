@@ -1,4 +1,4 @@
-@**since**: 1.0 > @**api-version**: 1.1 > **Dependencies**: Logback 1.2.3 | SLF4j 1.7.26
+@**since**: 1.0 > @**api-version**: 2.0 > **Dependencies**: Logback 1.2.3 | SLF4j 1.7.28
 
 The Application Logger is a wrapper class for the [SLF4j](https://www.slf4j.org/) and [Logback](https://logback.qos.ch/) Logging Framework. The decision for Logback came with the possibility, to
 define a reload time of the configuration file to change entries without an
