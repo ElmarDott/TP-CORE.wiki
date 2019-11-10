@@ -1,4 +1,4 @@
-@**since**: 1.0 > @**api-version**: 1.0 > **Dependencies**: flexJSON 3.3 | Hibernate Validator 5.4.3 | Hibernate 5.3.10 | Spring 5.1.6
+@**since**: 1.0 > @**api-version**: 2.0 > **Dependencies**: flexJSON 3.3 | Hibernate Validator 5.4.3 | Hibernate 5.3.10 | Spring 5.1.6
 
 This implementation of the DAO organize all Database operations for the
 defined Domain Objects. Domain Object are placed in the package domain
@@ -27,7 +27,7 @@ ApplicationContext context =
 
 **FileList**:
 * **API Interface** org.europa.together.business.[GenericDAO](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/GenericDAO.java)
-* **Implementation** org.europa.together.application.[GenericDAOImpl](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/GenericDAOImpl.java)
+* **Implementation** org.europa.together.application.[GenericHbmDAO](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/GenericHbmDAO.java)
 * **Configuration** [spring-dao.xml](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources/org/europa/together/configuration/spring-dao.xml)
 
 **Sample:**
