@@ -1,4 +1,4 @@
-@**since**: 1.0 > @**api-version**: 1.0 > **Dependencies**: xerces 2.11.0
+@**since**: 1.0 > @**api-version**: 2.0 > **Dependencies**: xerces 2.11.0
 
 XML Tools is a SAX based implementation to handle XML Files. The main
 features are test for well formed and validation against an XML Grammar.
@@ -33,12 +33,12 @@ resources in the context of Java Message Services (JMS) in SOA applications.
 
 **FileList:**
 * **API Interface** org.europa.together.business.[XmlTools](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/XmlTools.java)
-* **Implementation** org.europa.together.application.[XmlToolsImpl](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/XmlToolsImpl.java)
-* **Helper** org.europa.together.utils.[SaxDocumentHandler](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/utils/SaxDocumentHandler.java)
+* **Implementation** org.europa.together.application.[SaxTools](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/SaxTools.java)
+* **Helper** org.europa.together.application.[SaxDocumentHandler](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/SaxDocumentHandler.java)
 
 **Sample:**
 ```java
-XmlTools xmlTools = new XmlToolsImpl();
+XmlTools xmlTools = new SaxTools();
 
 String xmlContent 
        = xmlTools.parseXmlFile(new File("test.xml"));
