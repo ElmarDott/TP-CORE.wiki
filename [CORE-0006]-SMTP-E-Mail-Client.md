@@ -1,4 +1,4 @@
-@**since**: 1.0 > @**api-version**: 1.0 > **Dependencies**: Java Mail 1.6.0
+@**since**: 1.0 > @**api-version**: 2.0 > **Dependencies**: Java Mail 1.6.0
 
 The implementation of a simple SMTP E-Mail Client (simple mail transfer
 protocol) is an important basic functionality, to allow an application to communicate
