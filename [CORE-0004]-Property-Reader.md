@@ -1,4 +1,4 @@
-@**since**: 1.0 > @**api-version**: 1.0 > **Dependencies**: none
+@**since**: 1.0 > @**api-version**: 2.0 > **Dependencies**: none
 
 The Property Reader reads ASCII text files in the key=value format.
 These files contains the extension property. Values can converted into Boolean,
