@@ -12,12 +12,12 @@ Configuration Items: [see here for configuration values](https://github.com/Elma
 
 **FileList:**
 * **API Interface** org.europa.together.business.[DatabaseActions](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/DatabaseActions.java)
-* **Implementation** org.europa.together.application.[DatabaseActionsImpl](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/DatabaseActionsImpl.java)
+* **Implementation** org.europa.together.application.[JdbcActions](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/JdbcActions.java)
 * **Configuration** [jdbc.properties](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources/org/europa/together/configuration/jdbc.properties)
 
 **Sample:**
 ```java
-DatabaseActions actions = new DatabaseActionsImpl();
+DatabaseActions actions = new JdbcActions();
 dbms.connect("jdbc.properties");
 actions.executeQuery("DROP TABLE IF EXISTS test;");
 ```
