@@ -53,10 +53,10 @@ The Configuration Application is used for the [CORE 0006] SMTP E Mail Client
 implementation for the database configuration.
 
 **FileList:**
-* **API Interface** org.europa.together.business.(ConfigurationDAO)[https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/ConfigurationDAO.java]
-* **Implementation** org.europa.together.application.(ConfigurationHbmDAO)[https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/ConfigurationHbmDAO.java]
-* **DomainObject** org.europa.together.domain.(ConfigurationDO)[https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/domain/ConfigurationDO.java]
-* **Service** org.europa.together.service.(ConfigurationService)[https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/service/ConfigurationService.java]
+* **API Interface** org.europa.together.business.[ConfigurationDAO](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/ConfigurationDAO.java)
+* **Implementation** org.europa.together.application.[ConfigurationHbmDAO](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/ConfigurationHbmDAO.java)
+* **DomainObject** org.europa.together.domain.[ConfigurationDO](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/domain/ConfigurationDO.java)
+* **Service** org.europa.together.service.[ConfigurationService](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/service/ConfigurationService.java)
 
 **Sample:**
 ```java
