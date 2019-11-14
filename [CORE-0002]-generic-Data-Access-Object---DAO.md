@@ -23,7 +23,9 @@ ApplicationContext context =
   <param-value>/WEB-INF/spring-dao.xml</param-value>
 </context-param>
 ```
-The library comes with a included spring configuration for a postgres DBMS. the configured **schemata** is together with user **together** and the **password** together.
+The library comes with a included spring configuration for a postgres DBMS. the configured schemata is **together** with user **together** and the **password** together.
+
+You can manipulate during the compile time the DBMS for your needs. Supported systems are: PostgreSQL, MariaDB, MySQL, Oracle, DB2, H2, SQLlite and Derby. The configuration to change the DB settings you will find in [database.properties](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/filter/database.properties)
 
 **A detailed example how to use the DAO is [CORE 0005] Application Configuration implementation.**
 
