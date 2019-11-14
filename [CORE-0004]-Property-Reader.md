@@ -25,7 +25,7 @@ return false.
 
 **FileList:**
 * **API Interface** org.europa.together.business.[PropertyReader](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/PropertyReader.java)
-* **Implementation** org.europa.together.application.[PropertyReaderImpl](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/PropertyFileReader.java)
+* **Implementation** org.europa.together.application.[PropertyFileReader](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/PropertyFileReader.java)
 
 **Sample:**
 ```java
