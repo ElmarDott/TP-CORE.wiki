@@ -1,4 +1,4 @@
-@**since**: 1.0 > @**api-version**: 1.0 > **Dependencies**: none
+@**since**: 1.0 > @**api-version**: 2.0 > **Dependencies**: none
 
 The Application Configuration is a central registry, who allows to storage
 changeable settings for functionality. As persistence layer we use a simple
