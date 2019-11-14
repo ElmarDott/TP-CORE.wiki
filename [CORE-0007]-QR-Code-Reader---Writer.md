@@ -4,11 +4,11 @@ Quick Response Codes (QR Codes) allows a direct communication between different 
 
 FileList:
 * **API Interface** org.europa.together.business.[QrCodeGenerator](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/QrCodeGenerator.java)
-* **Implementation** org.europa.together.application.[QrCodeGeneratorImpl](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/QrCodeGeneratorImpl.java)
+* **Implementation** org.europa.together.application.[ZxingGenerator](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/ZxingGenerator.java)
 
 **Sample:**
 ```java
-QrCodeGenerator generator = new QrCodeGeneratorImpl();
+QrCodeGenerator generator = new ZxingGenerator();
 generator.setup("url.png", 100);
 generator.encode(
   generator.generateDataForUrl("http://www.sample.org")
