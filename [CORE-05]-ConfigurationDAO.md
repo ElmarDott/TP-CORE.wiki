@@ -36,7 +36,7 @@ In compliance of the given architecture have the ConfigurationService an higher 
 
 The database table of the ConfigurationDO is APP_CONFIG. The constant <DomainObject>.TABLE_NAME contains the information about the table name for this Domain Object.
 
-![ConfiguratioDO](/media/veracrypt1/workspace/togetherPlatform/GitHub wiki/TP-CORE/images/ConfigurationDO.png)
+![ConfiguratioDO](https://github.com/ElmarDott/TP-CORE/wiki/images/ConfigurationDO.png)
 
 In the case a service change his API and an entry will be obsolete in the next version, it can declared as deprecated. The Flag mandatory mark an entry as necessary. This information is specially for GUI form descriptions. The Versioning for configuration entries follows the version of the module which define them.
 
