@@ -9,7 +9,7 @@ Files:
 
 ---
 
-Quick Response Codes (QR Codes) allows a direct communication between different devices. For example you are be able to generate an QR Code with address information as an simple image. Afterwards you can take a picture with you mobile device of this code. Then the QR Code Reader Application of your mobile device extract the information from the Code and store the address in the addresses of your mobile device. As you can see this technique is very helpful for a fast information exchange between devices.
+Quick Response Codes (QR Codes) allows a direct communication between different devices. For example you are be able to generate an QR Code with address information as an simple image. Afterwards you can take a picture with you mobile device of this code. Then the QR Code reader application of your mobile device extract the information from the code and store the address in the contact list of your mobile device. As you can see this technique is very helpful for a fast information exchange between devices.
 
 - vCard
 - CalendarEvent

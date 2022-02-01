@@ -11,9 +11,9 @@ Files:
 
 The Property Reader reads ASCII text files in the key=value format. The extension for those files should be property. Values can converted into Boolean, String, Integer, Float and Double data types, this allows a type secure usage inside JAVA Applications.
 
-The property files can be loaded from an external File or from the Classpath. In the case its necessary to load the properties from a Database or Web Service, its possible to read the specific Data in a new Map<String, String> and add the List with addList(Map poperties).
+The property files can be loaded from an external File or from the classpath. In the case its necessary to load the properties from a database or Web Service, its possible to read the specific data in a new Map<String, String> and add the List with addList(Map properties).
 
-The Implementation of the Property List is a HashMap. That means when an new List get loaded the whole list get updated (extended) and existing entries will overwritten with the new value. The Method clear() allows to empty the whole list.
+The implementation of the property list is a HashMap. That means when an new list get loaded, the whole list get updated (extended) and existing entries will overwritten with the new value. The method clear() allows to empty the whole list.
 
 The Implementation provides no sorting strategy for the property list. 
 

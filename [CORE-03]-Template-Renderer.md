@@ -9,9 +9,9 @@ Files:
 
 ---
 
-The velocity project was chosen for the template engine. The important arguments for this choice was an good documentation, plenty functionality, an active community and a successful usage in many other projects. Also very important ist the fact that the usage is very simple.
+The velocity project was chosen for the template engine. The important arguments for this choice was an good documentation, plenty functionality, an active community and a successful usage in many other projects. Also very important is the fact that the usage is very simple.
 
-Template content can be loaded from a Classpath resource, from the File System or from a String. Specially the last option to load content from a String gives a high flexibility to handle other Resource types like databases or micro services in a general manner.
+Template content can be loaded from a classpath resource, from the file system or from a String. Specially the last option to load content from a String gives a high flexibility to handle other Resource types like databases or micro services in a general manner.
 
 Beside the usage of variables, Velocity supports a full scripting language to develop complex templates for a generic usage.
 
@@ -40,7 +40,6 @@ Hello $var World?
 ```
 Output: **Hello Velocity World? value**. 
 
-The HashTable demonstrate how simple it is to use variables inside the template. A simple if condition is set in the example, but the processor is much more powerful an support other things like loops. 
+The HashTable demonstrate how simple it is to use variables inside the template. A simple if condition is set in the example, but the processor is much more powerful an support things like loops and so on. 
 
-The full processed template is placed inside the String content and can be used to write inside a file or displayed in a HTML page. Other usages can be E-Mail templates to create dynamic mails, send by the SMTP E-Mail Client [TP-0006]. To use the full advantage of Velocity templates check the project documentation.
-
+The full processed template is placed inside the String content and can be used to write inside a file or displayed in a HTML page. Other usages can be E-Mail templates to create dynamic mails, send by the [SMTP E-Mail Client](https://github.com/ElmarDott/TP-CORE/wiki/%5BCORE-06%5D-SMTP-E-Mail-Client) [TP-06]. To use the full advantage of Velocity templates check the project documentation.

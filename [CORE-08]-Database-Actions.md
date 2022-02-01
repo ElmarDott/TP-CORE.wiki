@@ -5,15 +5,15 @@
 Files:
 
 * **API Interface** org.europa.together.business.[DatabaseActions](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/DatabaseActions.java)
-* **Domain Object**  org.europa.together.domain.JdbcConnection
+* **Domain Object**  org.europa.together.domain.[JdbcConnection](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/domain/JdbcConnection.java)
 * **Implementation** org.europa.together.application.[JdbcActions](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/JdbcActions.java)
-* **Configuration** [jdbc.properties](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources/org/europa/together/configuration/jdbc.properties)
+* **Configuration** [jdbc.properties](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources-filtered/org/europa/together/configuration/jdbc.properties)
 
 ---
 
-DatabaseActions implements a direct JDBC access to the configured DBMS. This allows to send direct SQL statements out of the DAO. The connection pool DBCP2 holds the database connection alive and optimize with this strategy, the performance of the whole application.  Commons DBCP2 is the same connection pool which is used in the configuration for the DAO.
+DatabaseActions implements a direct JDBC access to the configured DBMS. This allows to send direct SQL statements out of the DAO. The connection pool DBCP2 holds the database connection alive and optimize the performance of the whole application.  Commons DBCP2 is the same connection pool which is used in the configuration for the DAO.
 
-Configuration Items: [see here for all configuration values](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/filter/database.properties)
+Configuration Items: [see here for all configuration values](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/filters/database.properties)
 * jdbc.schema = together
 * jdbc.user = together
 * jdbc.password = together
@@ -43,7 +43,7 @@ JdbcConnection metaData = dbms.getJdbcMetaData();
 System.out.println(metaData.toString());
 ```
 
-The DatabaseActions are very helpful by dealing with test cases. It is possible to create a connection and execute SQL scripts to populate the database tables with test values. Inside the package is placed a file called [jdbc.properties](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources/org/europa/together/configuration/jdbc.properties) wich is configured as fall back when the property file for connect("jdbc.properties") is an empty String or set to test. The pre configured Database (PostgreSQL) connection is: user=together, password=together and schema=togehter-test.
+The DatabaseActions are very helpful by dealing with test cases. It is possible to create a connection and execute SQL scripts to populate the database tables with test values. Inside the package is placed a file called [jdbc.properties](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources-filtered/org/europa/together/configuration/jdbc.properties) which is configured as fall back when the property file for connect("jdbc.properties") is an empty String or set to test. The pre configured Database (PostgreSQL) connection is: **user**=together, **password**=together and **schema**=togehter-test.
 
 **Usage in test cases**:
 

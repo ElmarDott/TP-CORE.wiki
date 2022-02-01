@@ -1,16 +1,17 @@
 # GenericDAO
 
-@**since**: 1.0 > @**api-version**: 1.3 > **Dependencies**:  Hibernate | Commons DBCP2 | Spring | Jackson
+@**since**: 1.0 > @**api-version**: 1.4 > **Dependencies**:  Hibernate | Commons DBCP2 | Spring | Jackson
 
 Files:
 
 * **API Interface** org.europa.together.business.[GenericDAO](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/GenericDAO.java)
+* **DomainObject**  org.europa.together.domain.[JpaPagination](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/domain/JpaPagination.java)
 * **Implementation** org.europa.together.application.[GenericHbmDAO](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/GenericHbmDAO.java)
-* **Configuration** [spring-dao.xml](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources/org/europa/together/configuration/spring-dao.xml)
+* **Configuration** [spring-dao.xml](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources-filtered/org/europa/together/configuration/spring-dao.xml)
 
 ---
 
-This implementation of a Data Access Object (DAO) is generic and is easy to extend by inheritance. The DAO organize all basic database operations CRUD (Create, Read, Update and Delete) for their Domain Objects (DO). Also serialization and deserialization as JSON Objects are available, for inter operable data exchange.
+This implementation of a Data Access Object (DAO) is generic and is easy to extend by inheritance. The DAO organize all basic database operations CRUD (Create, Read, Update and Delete) for their Domain Objects (DO). Also serialization and deserialization as JSON Objects for interoperable data exchange are available.
 
 <img src="https://github.com/ElmarDott/TP-CORE/wiki/images/genericDAO.png" alt="GenericDAO UML" style="zoom:80%;" />
 
@@ -19,7 +20,7 @@ The concrete implementation of the GenericDAO is based on the Java Persistence A
         HBM 3.2 + | JPA 1.0 | JSR 220 - 05.2006
         HBM 3.5 + | JPA 2.0 | JSR 317 - 12.2009
         HBM 4.3 + | JPA 2.1 | JSR 338 - 04.2013
-        HBM 5.3 + | JPA 2.2 | JSR 338 - 07.2017
+        HBM 5.3 + | JPA 2.2 | JSR 338 - 07.2017  (JavaEE 8)
 
 To use the DAO in your project you need to activate the Spring Context. In Web applications packaged as WAR, this will be done in the WEB-INF/web.xml file. In pure Java Applications you can set in your executable class the context:
 ```java
@@ -32,9 +33,30 @@ ApplicationContext context =
   <param-value>/WEB-INF/spring-dao.xml</param-value>
 </context-param>
 ```
-The library comes with a included spring configuration for a PostgreSQL DBMS. The configured schemata is **together** with user **together** and the **password** together.
+The library comes with a included spring configuration spring-dao.xml for a PostgreSQL DBMS. The configured schemata is **together** with user **together** and the **password** together.
 
-You can manipulate during the compile time the DBMS for your needs. Supported systems are: PostgreSQL, MariaDB, MySQL, Oracle, DB2, H2, SQLlite and Derby. The configuration to change the DB settings you will find in [database.properties](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/filter/database.properties)
+You can manipulate during the compile time the DBMS for your needs. Supported systems are: PostgreSQL, MariaDB, MySQL, Oracle, DB2, H2, SQLlite and Derby. The configuration to change the DB settings you will find in [database.properties](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/filters/database.properties)
+
+**Pagination**: If the listAll() call contains a huge amount of results, the application is in risk to slow down dramatically. This also applies to all methods in the DAOs that have List<Object> as a return value. To secure the application performance an pagination is mandatory. This will reduce the result set to a define amount of objects. The genericDAO use for pagination the high performant seek method.
+
+```java
+//Constants
+JpaPagination.ORDER_ASC          //default
+JpaPagination.ORDER_DESC
+JpaPagination.PAGING_FOREWARD    //default
+JpaPagination.PAGING_BACKWARD
+
+JpaPagination<DomainObject> paging = new JpaPagination<>("primaryKey");
+paging.setPageSize(15);
+paging.setPageBreak(new DomainObject(primaryKey));
+List<DomainObject> result = DataAccessObject.listAllElements(paging);
+
+//changing the default settings
+paging.setSorting(JpaPagination.ORDER_DESC):
+paging.setPaging(PAGING_BACKWARD);
+```
+
+The result of the previous listing contains maximal 15 elements, with the Domain Object from the page break as first entry, ascending sorted. The sorting of the results is ascending.
 
 **An example of a usage of the DAO can be found in the implementation of: [CORE-05] Application Configuration**
 
@@ -70,6 +92,7 @@ package org.europa.together.application;
 public class ObjectDAOImpl 
     extends GenericHbmDAO<DomainObject, String>
     implements ObjectDAO {
+    
   @Override
   void daoOpeationA() {
     //foo ...

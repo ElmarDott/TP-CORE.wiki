@@ -1,11 +1,13 @@
 # PdfRenderer
 
-@**since**: 1.0 > @**api-version**: 2.0 > **Dependencies**: itextpdf
+@**since**: 2.2 > @**api-version**: 2.0 > **Dependencies**: OpenPdf
 
 Files:
 
 * **API Interface** org.europa.together.business.[PdfRenderer](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/PdfRenderer.java)
-* **Implementation** org.europa.together.application.[ITextRenderer](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/ITextRenderer.java)
+* **Domain Object**  org.europa.together.domain.
+* **Implementation** org.europa.together.application.[OpenPdfRenderer](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/OpenPdfRenderer.java)
+* **Helper** org.europa.together.application.
 
 ---
 

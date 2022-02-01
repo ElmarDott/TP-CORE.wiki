@@ -11,9 +11,9 @@ Files:
 
 ---
 
-The Application Configuration is a central registry, who allows to storage changeable settings for functionality of an application. As persistence layer is used a simple database table. To secure the data integrity, all entries will be managed by the application. Configuration keys in the database are hashed by SHA256. This strategy try to protect the entries against a manual manipulation. The mapping between readable configuration keys and the hashes is only in the Configuration Domain Object defined.
+The application configuration is a central registry, who allows to storage changeable settings for functionality of an application. As persistence layer is used a simple database table. To secure the data integrity, all entries will be managed by the application. Configuration keys in the database are hashed by SHA256. This strategy try to protect the entries against a manual manipulation. The mapping between readable configuration keys and the hashes is defined *only* in the Configuration Domain Object.
 
-The Configuration Registry is an general implementation. The specialization of functionality is done in the concrete service. The ConfigurationDAO and it’s corresponding ConfigurationService will be the fundamental implementation for each other Service to access the Configuration Registry.
+The configuration registry is an general implementation. The specialization of functionality is done in the concrete service. The ConfigurationDAO and it’s corresponding ConfigurationService will be the fundamental implementation for each other Service to access the configuration registry.
 
 The implementation of the ConfigurationDAO supports four different views of an configuration entry:
 
@@ -32,13 +32,13 @@ Key functions of the ConfigurationDAO are:
 * update a list of configuration entries
 * get a value of an entry by his key
 
-In compliance of the given architecture have the ConfigurationService an higher level than the DAO Object. That means also, it is not possible to use service objects in the DAO Layer to mix concerns between functionality. The access from other functionality like E-Mail to the Registry happen in this example in the E-MailService. There is possible to use other Services and even the full access to the DAO Objects. For this reason the implementation of import, export, restore default values and filters for deprecated and mandatory are placed inside the service.
+In compliance of the given architecture have the ConfigurationService an higher level than the DAO Object. That means also, it is not possible to use service objects in the DAO Layer to mix concerns between functionality. The access from other functionality like E-Mail to the registry happen in this example in the MailService. There is possible to use other services and even the full access to the DAO objects. For this reason the implementation of import, export, restore default values and filters for deprecated and mandatory are placed inside the service.
 
 The database table of the ConfigurationDO is APP_CONFIG. The constant <DomainObject>.TABLE_NAME contains the information about the table name for this Domain Object.
 
 ![ConfiguratioDO](https://github.com/ElmarDott/TP-CORE/wiki/images/ConfigurationDO.png)
 
-In the case a service change his API and an entry will be obsolete in the next version, it can declared as deprecated. The Flag mandatory mark an entry as necessary. This information is specially for GUI form descriptions. The Versioning for configuration entries follows the version of the module which define them.
+In the case a service change his API and an entry will be obsolete in the next version, it can declared as deprecated. The flag mandatory mark an entry as necessary. This information is specially for GUI form descriptions. The versioning for configuration entries follows the version of the module which define them.
 
 **The Configuration Application is used for the [CORE-06] SMTP E Mail Client implementation for the database configuration.**
 
