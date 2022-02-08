@@ -6,7 +6,7 @@ Files:
 
 * **API Interface** org.europa.together.business.[XmlTools](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/XmlTools.java)
 * **Implementation** org.europa.together.application.[SaxTools](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/SaxTools.java)
-* **Helper** org.europa.together.application.[SaxDocumentHandler](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/SaxDocumentHandler.java)
+* **Helper** org.europa.together.application.[SaxDocumentHandler](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/internal/SaxDocumentHandler.java)
 
 ---
 
