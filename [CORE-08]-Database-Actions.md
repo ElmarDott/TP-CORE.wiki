@@ -7,7 +7,7 @@ Files:
 * **API Interface** org.europa.together.business.[DatabaseActions](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/DatabaseActions.java)
 * **Domain Object**  org.europa.together.domain.[JdbcConnection](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/domain/JdbcConnection.java)
 * **Implementation** org.europa.together.application.[JdbcActions](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/JdbcActions.java)
-* **Configuration** [jdbc.properties](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources-filtered/org/europa/together/configuration/jdbc.properties)
+* **Configuration** org.europa.together.configuration.[jdbc.properties](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources-filtered/org/europa/together/configuration/jdbc.properties)
 
 ---
 

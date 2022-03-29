@@ -7,7 +7,7 @@ Files:
 * **API Interface** org.europa.together.business.[GenericDAO](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/business/GenericDAO.java)
 * **DomainObject**  org.europa.together.domain.[JpaPagination](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/domain/JpaPagination.java)
 * **Implementation** org.europa.together.application.[GenericHbmDAO](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/GenericHbmDAO.java)
-* **Configuration** [spring-dao.xml](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources-filtered/org/europa/together/configuration/spring-dao.xml)
+* **Configuration** org.europa.together.configuration.[spring-dao.xml](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources-filtered/org/europa/together/configuration/spring-dao.xml)
 
 ---
 
@@ -20,7 +20,9 @@ The concrete implementation of the GenericDAO is based on the Java Persistence A
         HBM 3.2 + | JPA 1.0 | JSR 220 - 05.2006
         HBM 3.5 + | JPA 2.0 | JSR 317 - 12.2009
         HBM 4.3 + | JPA 2.1 | JSR 338 - 04.2013
-        HBM 5.3 + | JPA 2.2 | JSR 338 - 07.2017  (JavaEE 8)
+        HBM 5.3 + | JPA 2.2 | JSR 338 - 07.2017
+        HBM 5.5 + | JPA 2.2 | Jakarta EE 8 - 06.2021
+        HBM 6.0 + | JPA 3.0 | Jakarta EE 9 - 2022 (under development)
 
 To use the DAO in your project you need to activate the Spring Context. In Web applications packaged as WAR, this will be done in the WEB-INF/web.xml file. In pure Java Applications you can set in your executable class the context:
 ```java
@@ -32,6 +34,9 @@ ApplicationContext context =
   <param-name>contextConfigLocation</param-name>
   <param-value>/WEB-INF/spring-dao.xml</param-value>
 </context-param>
+<listener>
+  <listener-class>org.springframework.web.context.ContextLoaderListener</listener-class>
+</listener>
 ```
 The library comes with a included spring configuration spring-dao.xml for a PostgreSQL DBMS. The configured schemata is **together** with user **together** and the **password** together.
 

@@ -8,7 +8,8 @@ Files:
 * **Domain Object** org.europa.together.domain.[Mail][https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/domain/Mail.java]
 * **Implementation** org.europa.together.application.[JavaMailClient](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/JavaMailClient.java)
 * **Service** org.europa.together.service.[MailClientService](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/service/MailClientService.java)
-* **Configuration** [mail.properties](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources-filtered/org/europa/together/configuration/mail.properties)
+* **Configuration** org.europa.together.configuration.[mail.properties](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources-filtered/org/europa/together/configuration/mail.properties)
+* **SQL Import** org.europa.together.sql.[mail-configuration.sql](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources-filtered/org/europa/together/sql/mail-configuration.sql)
 
 ---
 
@@ -75,7 +76,3 @@ configuration.put("mailer.sender", "test@sample.org");
 mailClientService.updateDatabaseConfiguration(configuration);
 
 ```
-
-
-
-[https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/domain/Mail.java]: 
