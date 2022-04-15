@@ -14,7 +14,7 @@ Files:
 
 ---
 
-The implementation of this PDF generator is very basic and the usage is also as simple. It allows to generate an PDF from an HTML String. The result is a document in the European Norm Size A4. With this functionality you are be able to render PDF in your Application for Billing or other Reports.
+The implementation of this PDF generator is very basic and the usage is also as simple. It allows to generate an PDF from an HTML String. The result is a document in the European Norm Size A4. With this functionality you are be able to render PDF in your application for billing or other reports.
 
 **Sample:**
 
@@ -32,6 +32,7 @@ pdf.renderDocumentFromHtml("test.pdf", html);
 // load a existing PDF
 PdfReader document = pdf.loadDocument(new File("/document.pdf"));
 int size = document.getNumberOfPages();
+
 // manipulate PDF
 PdfDocument reduced = pdf.removePage(document, 1, 5);
 pdf.writeDocument(reduced, "/reduced.pdf");

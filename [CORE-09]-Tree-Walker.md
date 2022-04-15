@@ -34,7 +34,7 @@ If the tree do not have any connection between two nodes, the tree is not comple
 
 The domain object is called TreeNode witch is stored in the list.
 
-| Name      | DataTYpe             |
+| Name      | DataType             |
 | --------- | -------------------- |
 | UUID      | String (Primary Key) |
 | nodeName  | String               |

@@ -41,10 +41,10 @@ String xmlFormatted = xmlTools.prettyPrintXml();
 // compress the content of an XML file
 String compressed = xmlTools.shrinkContent(xmlContent);
 
-// test if is well formed
+// test if xml is well formed
 boolean test = xmlTools.isWellFormed();
 
-// test if is valid
+// test if xml is valid
 boolean test = xmlTools.isValid();
 
 //add an explicit schema file

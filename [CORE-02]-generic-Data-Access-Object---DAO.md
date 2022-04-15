@@ -22,7 +22,7 @@ The concrete implementation of the GenericDAO is based on the Java Persistence A
         HBM 4.3 + | JPA 2.1 | JSR 338 - 04.2013
         HBM 5.3 + | JPA 2.2 | JSR 338 - 07.2017
         HBM 5.5 + | JPA 2.2 | Jakarta EE 8 - 06.2021
-        HBM 6.0 + | JPA 3.0 | Jakarta EE 9 - 2022 (under development)
+        HBM 6.0 + | JPA 3.0 | Jakarta EE 9 - 2021 (under development)
 
 To use the DAO in your project you need to activate the Spring Context. In Web applications packaged as WAR, this will be done in the WEB-INF/web.xml file. In pure Java Applications you can set in your executable class the context:
 ```java
