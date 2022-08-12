@@ -28,6 +28,7 @@ The together platform use the Maven filter technology for token replacement. The
 The module contains a set of custom Exceptions, which defined for the implemented services. The following list gives an overview which Exception is available:
 
 * [DAOException](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/exceptions/DAOException.java)
+* [JsonProcessingException](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/exceptions/JsonProcessingException.java)
 * [MisconfigurationException](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/exceptions/MisconfigurationException.java)
 * [TimeOutException](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/exceptions/TimeOutException.java)
 * [UnsupportedVersionException](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/exceptions/UnsupportedVersionException.java)

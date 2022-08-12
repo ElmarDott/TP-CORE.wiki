@@ -1,6 +1,6 @@
 # GenericDAO
 
-@**since**: 1.0 > @**api-version**: 1.4 > **Dependencies**:  Hibernate | Commons DBCP2 | Spring | Jackson
+@**since**: 1.0 > @**api-version**: 1.4 > **Dependencies**:  Hibernate | Commons DBCP2 | Spring 
 
 Files:
 
@@ -8,6 +8,7 @@ Files:
 * **DomainObject**  org.europa.together.domain.[JpaPagination](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/domain/JpaPagination.java)
 * **Implementation** org.europa.together.application.[GenericHbmDAO](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/application/GenericHbmDAO.java)
 * **Configuration** org.europa.together.configuration.[spring-dao.xml](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/resources-filtered/org/europa/together/configuration/spring-dao.xml)
+* **Exception** org.europa.together.exceptions.[DAOException](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/exceptions/DAOException.java)
 
 ---
 
