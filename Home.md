@@ -41,3 +41,12 @@ org.europa.together.utils.**[Validator](https://github.com/ElmarDott/TP-CORE/blo
 org.europa.together.utils.**[StringUtils](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/utils/StringUtils.java)**: contains a collection of some useful methods e. g. Hash, UUID, Converters and a File Write. 
 
 org.europa.together.utils.**[FileUtils](https://github.com/ElmarDott/TP-CORE/blob/master/src/main/java/org/europa/together/utils/FileUtils.java)**: provides some simple file operations like read, write and append.
+
+# Architectural overview
+
+All TP applications following an internal layer architecture, were each layer is represented by a own package. The Access between the layers is from TOP to DOWN. That means the lowest prioritized Layer, the Domain Layer can accessed from all layers above. itself has the no other layers then himself. Technically it means that Domain Objects has no import from other layers. The image below demonstrate the used layer architecture.
+
+![Layer Architecture](https://github.com/ElmarDott/TP-CORE/wiki/images/LayerArchitecture.png)
+
+
+
