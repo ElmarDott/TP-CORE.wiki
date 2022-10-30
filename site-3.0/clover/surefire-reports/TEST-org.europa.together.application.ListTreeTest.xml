@@ -1,0 +1,1190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="org.europa.together.application.ListTreeTest" time="0.065" tests="41" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/media/veracrypt1/workspace/togetherPlatform/modules/core/target/site/clover/test-classes:/media/veracrypt1/workspace/togetherPlatform/modules/core/target/site/clover/classes:/media/veracrypt1/Applications/mvn-repository/org/hibernate/hibernate-core/5.6.12.Final/hibernate-core-5.6.12.Final.jar:/media/veracrypt1/Applications/mvn-repository/javax/persistence/javax.persistence-api/2.2/javax.persistence-api-2.2.jar:/media/veracrypt1/Applications/mvn-repository/antlr/antlr/2.7.7/antlr-2.7.7.jar:/media/veracrypt1/Applications/mvn-repository/org/jboss/jandex/2.4.2.Final/jandex-2.4.2.Final.jar:/media/veracrypt1/Applications/mvn-repository/com/fasterxml/classmate/1.5.1/classmate-1.5.1.jar:/media/veracrypt1/Applications/mvn-repository/javax/activation/javax.activation-api/1.2.0/javax.activation-api-1.2.0.jar:/media/veracrypt1/Applications/mvn-repository/org/hibernate/common/hibernate-commons-annotations/5.1.2.Final/hibernate-commons-annotations-5.1.2.Final.jar:/media/veracrypt1/Applications/mvn-repository/javax/xml/bind/jaxb-api/2.3.1/jaxb-api-2.3.1.jar:/media/veracrypt1/Applications/mvn-repository/org/glassfish/jaxb/jaxb-runtime/2.3.1/jaxb-runtime-2.3.1.jar:/media/veracrypt1/Applications/mvn-repository/org/glassfish/jaxb/txw2/2.3.1/txw2-2.3.1.jar:/media/veracrypt1/Applications/mvn-repository/com/sun/istack/istack-commons-runtime/3.0.7/istack-commons-runtime-3.0.7.jar:/media/veracrypt1/Applications/mvn-repository/org/jvnet/staxex/stax-ex/1.8/stax-ex-1.8.jar:/media/veracrypt1/Applications/mvn-repository/com/sun/xml/fastinfoset/FastInfoset/1.2.15/FastInfoset-1.2.15.jar:/media/veracrypt1/Applications/mvn-repository/org/hibernate/hibernate-entitymanager/5.6.12.Final/hibernate-entitymanager-5.6.12.Final.jar:/media/veracrypt1/Applications/mvn-repository/org/hibernate/validator/hibernate-validator/6.2.5.Final/hibernate-validator-6.2.5.Final.jar:/media/veracrypt1/Applications/mvn-repository/jakarta/validation/jakarta.validation-api/2.0.2/jakarta.validation-api-2.0.2.jar:/media/veracrypt1/Applications/mvn-repository/org/hibernate/validator/hibernate-validator-annotation-processor/6.2.5.Final/hibernate-validator-annotation-processor-6.2.5.Final.jar:/media/veracrypt1/Applications/mvn-repository/org/glassfish/jakarta.el/3.0.4/jakarta.el-3.0.4.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/commons/commons-dbcp2/2.9.0/commons-dbcp2-2.9.0.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/commons/commons-pool2/2.10.0/commons-pool2-2.10.0.jar:/media/veracrypt1/Applications/mvn-repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/media/veracrypt1/Applications/mvn-repository/org/postgresql/postgresql/42.5.0/postgresql-42.5.0.jar:/media/veracrypt1/Applications/mvn-repository/org/checkerframework/checker-qual/3.5.0/checker-qual-3.5.0.jar:/media/veracrypt1/Applications/mvn-repository/com/oracle/ojdbc/ojdbc10/19.3.0.0/ojdbc10-19.3.0.0.jar:/media/veracrypt1/Applications/mvn-repository/com/oracle/ojdbc/ucp/19.3.0.0/ucp-19.3.0.0.jar:/media/veracrypt1/Applications/mvn-repository/com/oracle/ojdbc/oraclepki/19.3.0.0/oraclepki-19.3.0.0.jar:/media/veracrypt1/Applications/mvn-repository/com/oracle/ojdbc/osdt_cert/19.3.0.0/osdt_cert-19.3.0.0.jar:/media/veracrypt1/Applications/mvn-repository/com/oracle/ojdbc/osdt_core/19.3.0.0/osdt_core-19.3.0.0.jar:/media/veracrypt1/Applications/mvn-repository/com/oracle/ojdbc/simplefan/19.3.0.0/simplefan-19.3.0.0.jar:/media/veracrypt1/Applications/mvn-repository/com/oracle/ojdbc/ons/19.3.0.0/ons-19.3.0.0.jar:/media/veracrypt1/Applications/mvn-repository/org/mariadb/jdbc/mariadb-java-client/3.0.8/mariadb-java-client-3.0.8.jar:/media/veracrypt1/Applications/mvn-repository/mysql/mysql-connector-java/8.0.30/mysql-connector-java-8.0.30.jar:/media/veracrypt1/Applications/mvn-repository/com/google/protobuf/protobuf-java/3.19.4/protobuf-java-3.19.4.jar:/media/veracrypt1/Applications/mvn-repository/org/xerial/sqlite-jdbc/3.39.3.0/sqlite-jdbc-3.39.3.0.jar:/media/veracrypt1/Applications/mvn-repository/org/hsqldb/hsqldb/2.7.0/hsqldb-2.7.0.jar:/media/veracrypt1/Applications/mvn-repository/com/h2database/h2/2.1.214/h2-2.1.214.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/derby/derby/10.16.1.1/derby-10.16.1.1.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/derby/derbyshared/10.16.1.1/derbyshared-10.16.1.1.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/derby/derbyclient/10.16.1.1/derbyclient-10.16.1.1.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-core/5.3.23/spring-core-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-jcl/5.3.23/spring-jcl-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-context/5.3.23/spring-context-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-expression/5.3.23/spring-expression-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-context-support/5.3.23/spring-context-support-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-beans/5.3.23/spring-beans-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-aop/5.3.23/spring-aop-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-aspects/5.3.23/spring-aspects-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/aspectj/aspectjweaver/1.9.7/aspectjweaver-1.9.7.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-jdbc/5.3.23/spring-jdbc-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-orm/5.3.23/spring-orm-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-tx/5.3.23/spring-tx-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-web/5.3.23/spring-web-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-webmvc/5.3.23/spring-webmvc-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/slf4j/slf4j-api/2.0.3/slf4j-api-2.0.3.jar:/media/veracrypt1/Applications/mvn-repository/ch/qos/logback/logback-classic/1.4.4/logback-classic-1.4.4.jar:/media/veracrypt1/Applications/mvn-repository/ch/qos/logback/logback-core/1.4.4/logback-core-1.4.4.jar:/media/veracrypt1/Applications/mvn-repository/com/sun/mail/jakarta.mail/2.0.1/jakarta.mail-2.0.1.jar:/media/veracrypt1/Applications/mvn-repository/com/sun/activation/jakarta.activation/2.0.1/jakarta.activation-2.0.1.jar:/media/veracrypt1/Applications/mvn-repository/jakarta/activation/jakarta.activation-api/2.1.0/jakarta.activation-api-2.1.0.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/velocity/velocity-engine-core/2.3/velocity-engine-core-2.3.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/commons/commons-lang3/3.11/commons-lang3-3.11.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/velocity/velocity-engine-scripting/2.3/velocity-engine-scripting-2.3.jar:/media/veracrypt1/Applications/mvn-repository/com/fasterxml/jackson/core/jackson-core/2.13.4/jackson-core-2.13.4.jar:/media/veracrypt1/Applications/mvn-repository/com/fasterxml/jackson/core/jackson-annotations/2.13.4/jackson-annotations-2.13.4.jar:/media/veracrypt1/Applications/mvn-repository/com/fasterxml/jackson/core/jackson-databind/2.13.4/jackson-databind-2.13.4.jar:/media/veracrypt1/Applications/mvn-repository/xerces/xercesImpl/2.12.2/xercesImpl-2.12.2.jar:/media/veracrypt1/Applications/mvn-repository/xml-apis/xml-apis/1.4.01/xml-apis-1.4.01.jar:/media/veracrypt1/Applications/mvn-repository/com/github/librepdf/openpdf/1.3.30/openpdf-1.3.30.jar:/media/veracrypt1/Applications/mvn-repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/media/veracrypt1/Applications/mvn-repository/org/xhtmlrenderer/flying-saucer-pdf-openpdf/9.1.22/flying-saucer-pdf-openpdf-9.1.22.jar:/media/veracrypt1/Applications/mvn-repository/org/xhtmlrenderer/flying-saucer-core/9.1.22/flying-saucer-core-9.1.22.jar:/media/veracrypt1/Applications/mvn-repository/org/jsoup/jsoup/1.15.3/jsoup-1.15.3.jar:/media/veracrypt1/Applications/mvn-repository/com/google/zxing/core/3.5.0/core-3.5.0.jar:/media/veracrypt1/Applications/mvn-repository/com/google/zxing/javase/3.5.0/javase-3.5.0.jar:/media/veracrypt1/Applications/mvn-repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/media/veracrypt1/Applications/mvn-repository/com/github/jai-imageio/jai-imageio-core/1.4.0/jai-imageio-core-1.4.0.jar:/media/veracrypt1/Applications/mvn-repository/org/imgscalr/imgscalr-lib/4.2/imgscalr-lib-4.2.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/commons/commons-imaging/1.0-alpha3/commons-imaging-1.0-alpha3.jar:/media/veracrypt1/Applications/mvn-repository/org/ff4j/ff4j-core/1.8.13/ff4j-core-1.8.13.jar:/media/veracrypt1/Applications/mvn-repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/media/veracrypt1/Applications/mvn-repository/com/google/code/findbugs/annotations/3.0.1u2/annotations-3.0.1u2.jar:/media/veracrypt1/Applications/mvn-repository/net/jcip/jcip-annotations/1.0/jcip-annotations-1.0.jar:/media/veracrypt1/Applications/mvn-repository/com/icegreen/greenmail/2.0.0-alpha-2/greenmail-2.0.0-alpha-2.jar:/media/veracrypt1/Applications/mvn-repository/junit/junit/4.13.2/junit-4.13.2.jar:/media/veracrypt1/Applications/mvn-repository/com/google/code/bean-matchers/bean-matchers/0.14/bean-matchers-0.14.jar:/media/veracrypt1/Applications/mvn-repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/media/veracrypt1/Applications/mvn-repository/org/mockito/mockito-core/4.8.1/mockito-core-4.8.1.jar:/media/veracrypt1/Applications/mvn-repository/net/bytebuddy/byte-buddy/1.12.16/byte-buddy-1.12.16.jar:/media/veracrypt1/Applications/mvn-repository/net/bytebuddy/byte-buddy-agent/1.12.16/byte-buddy-agent-1.12.16.jar:/media/veracrypt1/Applications/mvn-repository/org/objenesis/objenesis/3.2/objenesis-3.2.jar:/media/veracrypt1/Applications/mvn-repository/com/tngtech/jgiven/jgiven-core/1.2.4/jgiven-core-1.2.4.jar:/media/veracrypt1/Applications/mvn-repository/com/google/guava/guava/31.1-jre/guava-31.1-jre.jar:/media/veracrypt1/Applications/mvn-repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar:/media/veracrypt1/Applications/mvn-repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/media/veracrypt1/Applications/mvn-repository/com/google/errorprone/error_prone_annotations/2.11.0/error_prone_annotations-2.11.0.jar:/media/veracrypt1/Applications/mvn-repository/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.jar:/media/veracrypt1/Applications/mvn-repository/com/google/code/gson/gson/2.9.1/gson-2.9.1.jar:/media/veracrypt1/Applications/mvn-repository/com/thoughtworks/paranamer/paranamer/2.8/paranamer-2.8.jar:/media/veracrypt1/Applications/mvn-repository/org/fusesource/jansi/jansi/1.18/jansi-1.18.jar:/media/veracrypt1/Applications/mvn-repository/com/tngtech/jgiven/jgiven-junit5/1.2.4/jgiven-junit5-1.2.4.jar:/media/veracrypt1/Applications/mvn-repository/com/tngtech/jgiven/jgiven-spring/1.2.4/jgiven-spring-1.2.4.jar:/media/veracrypt1/Applications/mvn-repository/org/junit/jupiter/junit-jupiter-api/5.9.1/junit-jupiter-api-5.9.1.jar:/media/veracrypt1/Applications/mvn-repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/media/veracrypt1/Applications/mvn-repository/org/junit/platform/junit-platform-commons/1.9.1/junit-platform-commons-1.9.1.jar:/media/veracrypt1/Applications/mvn-repository/org/junit/jupiter/junit-jupiter-params/5.9.1/junit-jupiter-params-5.9.1.jar:/media/veracrypt1/Applications/mvn-repository/org/junit/jupiter/junit-jupiter/5.9.1/junit-jupiter-5.9.1.jar:/media/veracrypt1/Applications/mvn-repository/org/junit/jupiter/junit-jupiter-engine/5.9.1/junit-jupiter-engine-5.9.1.jar:/media/veracrypt1/Applications/mvn-repository/org/junit/platform/junit-platform-engine/1.9.1/junit-platform-engine-1.9.1.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-test/5.3.23/spring-test-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/hibernate/hibernate-testing/5.6.12.Final/hibernate-testing-5.6.12.Final.jar:/media/veracrypt1/Applications/mvn-repository/org/jboss/logging/jboss-logging/3.4.3.Final/jboss-logging-3.4.3.Final.jar:/media/veracrypt1/Applications/mvn-repository/org/jboss/spec/javax/transaction/jboss-transaction-api_1.2_spec/1.1.1.Final/jboss-transaction-api_1.2_spec-1.1.1.Final.jar:/media/veracrypt1/Applications/mvn-repository/org/assertj/assertj-core/3.14.0/assertj-core-3.14.0.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/logging/log4j/log4j-core/2.17.1/log4j-core-2.17.1.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/logging/log4j/log4j-api/2.17.1/log4j-api-2.17.1.jar:/media/veracrypt1/Applications/mvn-repository/javax/money/money-api/1.0.1/money-api-1.0.1.jar:/media/veracrypt1/Applications/mvn-repository/org/javamoney/moneta/1.1/moneta-1.1.jar:/media/veracrypt1/Applications/mvn-repository/javax/annotation/javax.annotation-api/1.2/javax.annotation-api-1.2.jar:/media/veracrypt1/Applications/mvn-repository/org/jboss/byteman/byteman/4.0.16/byteman-4.0.16.jar:/media/veracrypt1/Applications/mvn-repository/org/jboss/byteman/byteman-install/4.0.16/byteman-install-4.0.16.jar:/media/veracrypt1/Applications/mvn-repository/org/jboss/byteman/byteman-bmunit/4.0.16/byteman-bmunit-4.0.16.jar:/media/veracrypt1/Applications/mvn-repository/org/jboss/byteman/byteman-submit/4.0.16/byteman-submit-4.0.16.jar:/media/veracrypt1/Applications/mvn-repository/com/experlog/xapool/1.5.0/xapool-1.5.0.jar:/media/veracrypt1/Applications/mvn-repository/org/jboss/jboss-transaction-spi/7.6.1.Final/jboss-transaction-spi-7.6.1.Final.jar:/media/veracrypt1/Applications/mvn-repository/org/jboss/narayana/jta/narayana-jta/5.11.2.Final/narayana-jta-5.11.2.Final.jar:/media/veracrypt1/Applications/mvn-repository/org/openclover/clover/4.4.1/clover-4.4.1.jar:/tmp/grover9677508447026578914.jar:"/>
+    <property name="java.vm.vendor" value="Private Build"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="sun.font.fontmanager" value="sun.awt.X11FontManager"/>
+    <property name="java.vendor.url" value="Unknown"/>
+    <property name="user.timezone" value="America/Mexico_City"/>
+    <property name="configurationFile" value="/media/veracrypt1/workspace/togetherPlatform/modules/core/logback.xml"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/usr/lib/jvm/java-17-openjdk-amd64/lib"/>
+    <property name="sun.java.command" value="/media/veracrypt1/workspace/togetherPlatform/modules/core/target/site/clover/surefire/surefirebooter-20221029182149467_390.jar /media/veracrypt1/workspace/togetherPlatform/modules/core/target/site/clover/surefire 2022-10-29T18-21-22_049-jvmRun1 surefire-20221029182149467_388tmp surefire_1-20221029182149467_389tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/media/veracrypt1/workspace/togetherPlatform/modules/core/target/site/clover/test-classes:/media/veracrypt1/workspace/togetherPlatform/modules/core/target/site/clover/classes:/media/veracrypt1/Applications/mvn-repository/org/hibernate/hibernate-core/5.6.12.Final/hibernate-core-5.6.12.Final.jar:/media/veracrypt1/Applications/mvn-repository/javax/persistence/javax.persistence-api/2.2/javax.persistence-api-2.2.jar:/media/veracrypt1/Applications/mvn-repository/antlr/antlr/2.7.7/antlr-2.7.7.jar:/media/veracrypt1/Applications/mvn-repository/org/jboss/jandex/2.4.2.Final/jandex-2.4.2.Final.jar:/media/veracrypt1/Applications/mvn-repository/com/fasterxml/classmate/1.5.1/classmate-1.5.1.jar:/media/veracrypt1/Applications/mvn-repository/javax/activation/javax.activation-api/1.2.0/javax.activation-api-1.2.0.jar:/media/veracrypt1/Applications/mvn-repository/org/hibernate/common/hibernate-commons-annotations/5.1.2.Final/hibernate-commons-annotations-5.1.2.Final.jar:/media/veracrypt1/Applications/mvn-repository/javax/xml/bind/jaxb-api/2.3.1/jaxb-api-2.3.1.jar:/media/veracrypt1/Applications/mvn-repository/org/glassfish/jaxb/jaxb-runtime/2.3.1/jaxb-runtime-2.3.1.jar:/media/veracrypt1/Applications/mvn-repository/org/glassfish/jaxb/txw2/2.3.1/txw2-2.3.1.jar:/media/veracrypt1/Applications/mvn-repository/com/sun/istack/istack-commons-runtime/3.0.7/istack-commons-runtime-3.0.7.jar:/media/veracrypt1/Applications/mvn-repository/org/jvnet/staxex/stax-ex/1.8/stax-ex-1.8.jar:/media/veracrypt1/Applications/mvn-repository/com/sun/xml/fastinfoset/FastInfoset/1.2.15/FastInfoset-1.2.15.jar:/media/veracrypt1/Applications/mvn-repository/org/hibernate/hibernate-entitymanager/5.6.12.Final/hibernate-entitymanager-5.6.12.Final.jar:/media/veracrypt1/Applications/mvn-repository/org/hibernate/validator/hibernate-validator/6.2.5.Final/hibernate-validator-6.2.5.Final.jar:/media/veracrypt1/Applications/mvn-repository/jakarta/validation/jakarta.validation-api/2.0.2/jakarta.validation-api-2.0.2.jar:/media/veracrypt1/Applications/mvn-repository/org/hibernate/validator/hibernate-validator-annotation-processor/6.2.5.Final/hibernate-validator-annotation-processor-6.2.5.Final.jar:/media/veracrypt1/Applications/mvn-repository/org/glassfish/jakarta.el/3.0.4/jakarta.el-3.0.4.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/commons/commons-dbcp2/2.9.0/commons-dbcp2-2.9.0.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/commons/commons-pool2/2.10.0/commons-pool2-2.10.0.jar:/media/veracrypt1/Applications/mvn-repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/media/veracrypt1/Applications/mvn-repository/org/postgresql/postgresql/42.5.0/postgresql-42.5.0.jar:/media/veracrypt1/Applications/mvn-repository/org/checkerframework/checker-qual/3.5.0/checker-qual-3.5.0.jar:/media/veracrypt1/Applications/mvn-repository/com/oracle/ojdbc/ojdbc10/19.3.0.0/ojdbc10-19.3.0.0.jar:/media/veracrypt1/Applications/mvn-repository/com/oracle/ojdbc/ucp/19.3.0.0/ucp-19.3.0.0.jar:/media/veracrypt1/Applications/mvn-repository/com/oracle/ojdbc/oraclepki/19.3.0.0/oraclepki-19.3.0.0.jar:/media/veracrypt1/Applications/mvn-repository/com/oracle/ojdbc/osdt_cert/19.3.0.0/osdt_cert-19.3.0.0.jar:/media/veracrypt1/Applications/mvn-repository/com/oracle/ojdbc/osdt_core/19.3.0.0/osdt_core-19.3.0.0.jar:/media/veracrypt1/Applications/mvn-repository/com/oracle/ojdbc/simplefan/19.3.0.0/simplefan-19.3.0.0.jar:/media/veracrypt1/Applications/mvn-repository/com/oracle/ojdbc/ons/19.3.0.0/ons-19.3.0.0.jar:/media/veracrypt1/Applications/mvn-repository/org/mariadb/jdbc/mariadb-java-client/3.0.8/mariadb-java-client-3.0.8.jar:/media/veracrypt1/Applications/mvn-repository/mysql/mysql-connector-java/8.0.30/mysql-connector-java-8.0.30.jar:/media/veracrypt1/Applications/mvn-repository/com/google/protobuf/protobuf-java/3.19.4/protobuf-java-3.19.4.jar:/media/veracrypt1/Applications/mvn-repository/org/xerial/sqlite-jdbc/3.39.3.0/sqlite-jdbc-3.39.3.0.jar:/media/veracrypt1/Applications/mvn-repository/org/hsqldb/hsqldb/2.7.0/hsqldb-2.7.0.jar:/media/veracrypt1/Applications/mvn-repository/com/h2database/h2/2.1.214/h2-2.1.214.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/derby/derby/10.16.1.1/derby-10.16.1.1.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/derby/derbyshared/10.16.1.1/derbyshared-10.16.1.1.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/derby/derbyclient/10.16.1.1/derbyclient-10.16.1.1.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-core/5.3.23/spring-core-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-jcl/5.3.23/spring-jcl-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-context/5.3.23/spring-context-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-expression/5.3.23/spring-expression-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-context-support/5.3.23/spring-context-support-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-beans/5.3.23/spring-beans-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-aop/5.3.23/spring-aop-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-aspects/5.3.23/spring-aspects-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/aspectj/aspectjweaver/1.9.7/aspectjweaver-1.9.7.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-jdbc/5.3.23/spring-jdbc-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-orm/5.3.23/spring-orm-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-tx/5.3.23/spring-tx-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-web/5.3.23/spring-web-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-webmvc/5.3.23/spring-webmvc-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/slf4j/slf4j-api/2.0.3/slf4j-api-2.0.3.jar:/media/veracrypt1/Applications/mvn-repository/ch/qos/logback/logback-classic/1.4.4/logback-classic-1.4.4.jar:/media/veracrypt1/Applications/mvn-repository/ch/qos/logback/logback-core/1.4.4/logback-core-1.4.4.jar:/media/veracrypt1/Applications/mvn-repository/com/sun/mail/jakarta.mail/2.0.1/jakarta.mail-2.0.1.jar:/media/veracrypt1/Applications/mvn-repository/com/sun/activation/jakarta.activation/2.0.1/jakarta.activation-2.0.1.jar:/media/veracrypt1/Applications/mvn-repository/jakarta/activation/jakarta.activation-api/2.1.0/jakarta.activation-api-2.1.0.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/velocity/velocity-engine-core/2.3/velocity-engine-core-2.3.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/commons/commons-lang3/3.11/commons-lang3-3.11.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/velocity/velocity-engine-scripting/2.3/velocity-engine-scripting-2.3.jar:/media/veracrypt1/Applications/mvn-repository/com/fasterxml/jackson/core/jackson-core/2.13.4/jackson-core-2.13.4.jar:/media/veracrypt1/Applications/mvn-repository/com/fasterxml/jackson/core/jackson-annotations/2.13.4/jackson-annotations-2.13.4.jar:/media/veracrypt1/Applications/mvn-repository/com/fasterxml/jackson/core/jackson-databind/2.13.4/jackson-databind-2.13.4.jar:/media/veracrypt1/Applications/mvn-repository/xerces/xercesImpl/2.12.2/xercesImpl-2.12.2.jar:/media/veracrypt1/Applications/mvn-repository/xml-apis/xml-apis/1.4.01/xml-apis-1.4.01.jar:/media/veracrypt1/Applications/mvn-repository/com/github/librepdf/openpdf/1.3.30/openpdf-1.3.30.jar:/media/veracrypt1/Applications/mvn-repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/media/veracrypt1/Applications/mvn-repository/org/xhtmlrenderer/flying-saucer-pdf-openpdf/9.1.22/flying-saucer-pdf-openpdf-9.1.22.jar:/media/veracrypt1/Applications/mvn-repository/org/xhtmlrenderer/flying-saucer-core/9.1.22/flying-saucer-core-9.1.22.jar:/media/veracrypt1/Applications/mvn-repository/org/jsoup/jsoup/1.15.3/jsoup-1.15.3.jar:/media/veracrypt1/Applications/mvn-repository/com/google/zxing/core/3.5.0/core-3.5.0.jar:/media/veracrypt1/Applications/mvn-repository/com/google/zxing/javase/3.5.0/javase-3.5.0.jar:/media/veracrypt1/Applications/mvn-repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/media/veracrypt1/Applications/mvn-repository/com/github/jai-imageio/jai-imageio-core/1.4.0/jai-imageio-core-1.4.0.jar:/media/veracrypt1/Applications/mvn-repository/org/imgscalr/imgscalr-lib/4.2/imgscalr-lib-4.2.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/commons/commons-imaging/1.0-alpha3/commons-imaging-1.0-alpha3.jar:/media/veracrypt1/Applications/mvn-repository/org/ff4j/ff4j-core/1.8.13/ff4j-core-1.8.13.jar:/media/veracrypt1/Applications/mvn-repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/media/veracrypt1/Applications/mvn-repository/com/google/code/findbugs/annotations/3.0.1u2/annotations-3.0.1u2.jar:/media/veracrypt1/Applications/mvn-repository/net/jcip/jcip-annotations/1.0/jcip-annotations-1.0.jar:/media/veracrypt1/Applications/mvn-repository/com/icegreen/greenmail/2.0.0-alpha-2/greenmail-2.0.0-alpha-2.jar:/media/veracrypt1/Applications/mvn-repository/junit/junit/4.13.2/junit-4.13.2.jar:/media/veracrypt1/Applications/mvn-repository/com/google/code/bean-matchers/bean-matchers/0.14/bean-matchers-0.14.jar:/media/veracrypt1/Applications/mvn-repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/media/veracrypt1/Applications/mvn-repository/org/mockito/mockito-core/4.8.1/mockito-core-4.8.1.jar:/media/veracrypt1/Applications/mvn-repository/net/bytebuddy/byte-buddy/1.12.16/byte-buddy-1.12.16.jar:/media/veracrypt1/Applications/mvn-repository/net/bytebuddy/byte-buddy-agent/1.12.16/byte-buddy-agent-1.12.16.jar:/media/veracrypt1/Applications/mvn-repository/org/objenesis/objenesis/3.2/objenesis-3.2.jar:/media/veracrypt1/Applications/mvn-repository/com/tngtech/jgiven/jgiven-core/1.2.4/jgiven-core-1.2.4.jar:/media/veracrypt1/Applications/mvn-repository/com/google/guava/guava/31.1-jre/guava-31.1-jre.jar:/media/veracrypt1/Applications/mvn-repository/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar:/media/veracrypt1/Applications/mvn-repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/media/veracrypt1/Applications/mvn-repository/com/google/errorprone/error_prone_annotations/2.11.0/error_prone_annotations-2.11.0.jar:/media/veracrypt1/Applications/mvn-repository/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.jar:/media/veracrypt1/Applications/mvn-repository/com/google/code/gson/gson/2.9.1/gson-2.9.1.jar:/media/veracrypt1/Applications/mvn-repository/com/thoughtworks/paranamer/paranamer/2.8/paranamer-2.8.jar:/media/veracrypt1/Applications/mvn-repository/org/fusesource/jansi/jansi/1.18/jansi-1.18.jar:/media/veracrypt1/Applications/mvn-repository/com/tngtech/jgiven/jgiven-junit5/1.2.4/jgiven-junit5-1.2.4.jar:/media/veracrypt1/Applications/mvn-repository/com/tngtech/jgiven/jgiven-spring/1.2.4/jgiven-spring-1.2.4.jar:/media/veracrypt1/Applications/mvn-repository/org/junit/jupiter/junit-jupiter-api/5.9.1/junit-jupiter-api-5.9.1.jar:/media/veracrypt1/Applications/mvn-repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/media/veracrypt1/Applications/mvn-repository/org/junit/platform/junit-platform-commons/1.9.1/junit-platform-commons-1.9.1.jar:/media/veracrypt1/Applications/mvn-repository/org/junit/jupiter/junit-jupiter-params/5.9.1/junit-jupiter-params-5.9.1.jar:/media/veracrypt1/Applications/mvn-repository/org/junit/jupiter/junit-jupiter/5.9.1/junit-jupiter-5.9.1.jar:/media/veracrypt1/Applications/mvn-repository/org/junit/jupiter/junit-jupiter-engine/5.9.1/junit-jupiter-engine-5.9.1.jar:/media/veracrypt1/Applications/mvn-repository/org/junit/platform/junit-platform-engine/1.9.1/junit-platform-engine-1.9.1.jar:/media/veracrypt1/Applications/mvn-repository/org/springframework/spring-test/5.3.23/spring-test-5.3.23.jar:/media/veracrypt1/Applications/mvn-repository/org/hibernate/hibernate-testing/5.6.12.Final/hibernate-testing-5.6.12.Final.jar:/media/veracrypt1/Applications/mvn-repository/org/jboss/logging/jboss-logging/3.4.3.Final/jboss-logging-3.4.3.Final.jar:/media/veracrypt1/Applications/mvn-repository/org/jboss/spec/javax/transaction/jboss-transaction-api_1.2_spec/1.1.1.Final/jboss-transaction-api_1.2_spec-1.1.1.Final.jar:/media/veracrypt1/Applications/mvn-repository/org/assertj/assertj-core/3.14.0/assertj-core-3.14.0.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/logging/log4j/log4j-core/2.17.1/log4j-core-2.17.1.jar:/media/veracrypt1/Applications/mvn-repository/org/apache/logging/log4j/log4j-api/2.17.1/log4j-api-2.17.1.jar:/media/veracrypt1/Applications/mvn-repository/javax/money/money-api/1.0.1/money-api-1.0.1.jar:/media/veracrypt1/Applications/mvn-repository/org/javamoney/moneta/1.1/moneta-1.1.jar:/media/veracrypt1/Applications/mvn-repository/javax/annotation/javax.annotation-api/1.2/javax.annotation-api-1.2.jar:/media/veracrypt1/Applications/mvn-repository/org/jboss/byteman/byteman/4.0.16/byteman-4.0.16.jar:/media/veracrypt1/Applications/mvn-repository/org/jboss/byteman/byteman-install/4.0.16/byteman-install-4.0.16.jar:/media/veracrypt1/Applications/mvn-repository/org/jboss/byteman/byteman-bmunit/4.0.16/byteman-bmunit-4.0.16.jar:/media/veracrypt1/Applications/mvn-repository/org/jboss/byteman/byteman-submit/4.0.16/byteman-submit-4.0.16.jar:/media/veracrypt1/Applications/mvn-repository/com/experlog/xapool/1.5.0/xapool-1.5.0.jar:/media/veracrypt1/Applications/mvn-repository/org/jboss/jboss-transaction-spi/7.6.1.Final/jboss-transaction-spi-7.6.1.Final.jar:/media/veracrypt1/Applications/mvn-repository/org/jboss/narayana/jta/narayana-jta/5.11.2.Final/narayana-jta-5.11.2.Final.jar:/media/veracrypt1/Applications/mvn-repository/org/openclover/clover/4.4.1/clover-4.4.1.jar:/tmp/grover9677508447026578914.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/ed"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2022-07-19"/>
+    <property name="java.home" value="/usr/lib/jvm/java-17-openjdk-amd64"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/media/veracrypt1/workspace/togetherPlatform/modules/core"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="/media/veracrypt1/workspace/togetherPlatform/modules/core/target/site/clover/surefire/surefirebooter-20221029182149467_390.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.4+8-Ubuntu-122.04"/>
+    <property name="user.name" value="ed"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="5.15.0-52-generic"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="maven.ext.class.path" value="/media/STORAGE/Programs/netbeans/java/maven-nblib/netbeans-eventspy.jar"/>
+    <property name="localRepository" value="/media/veracrypt1/Applications/mvn-repository"/>
+    <property name="java.vendor.url.bug" value="Unknown"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="java.version" value="17.0.4"/>
+    <property name="user.dir" value="/media/veracrypt1/workspace/togetherPlatform/modules/core"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Private Build"/>
+    <property name="java.vm.version" value="17.0.4+8-Ubuntu-122.04"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="failValidateTreeNodeWithDisconnectedParent" classname="org.europa.together.application.ListTreeTest" time="0.002">
+    <system-out><![CDATA[TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | ### TEST SUITE INICIATED.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 7af48d7f-7ed8-45d7-b2dd-cd7f40eb0408
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [7af48d7f-7ed8-45d7-b2dd-cd7f40eb0408] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failValidateTreeNodeWithDisconnectedParent
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 73cbc745-f3d3-4c5d-9325-61894918b0e9
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() bc2bc7f9-8c17-403e-9cbf-0afbddb008ea
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 5e0adc73-d59d-4aba-927c-30484e1474c1
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() c446c4c7-c3df-4285-afd6-947c7d629ac2
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 3ae498a7-bd89-4cc7-b15c-d0e654fd53a3
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 10b6a456-9ee8-41ef-a0e3-e40d40084371
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 7a366e14-cda0-4771-94a1-439f794c2ba1
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() e420364e-0a68-4583-8dbd-a7f4bc684d38
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 5ab51fac-f5ee-4683-bcb2-5e3e024f0129
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() b88316a8-3e6a-4d5f-b1ec-bf5cc257b760
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() fc92d5cf-6e76-437b-94ec-3f644152ad0f
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 1662a9f8-0618-4a3a-94fd-30d34bc9dddc
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 48df7b90-9faf-4555-be6a-e97f4fe19a90
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [diconnected] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 69e649c9-0d2f-40d4-b49e-84c04e6a52ea
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [sub node 01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 92cc487f-0924-48e3-bb48-821213f6db2b
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [sub node 02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT element: Root Node
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (01) : 73cbc745-f3d3-4c5d-9325-61894918b0e9 : (Root Node) -1
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=73cbc745-f3d3-4c5d-9325-61894918b0e9, nodeName=01, parent=7af48d7f-7ed8-45d7-b2dd-cd7f40eb0408, value=null} == TreeNode{uuid=73cbc745-f3d3-4c5d-9325-61894918b0e9, nodeName=01, parent=7af48d7f-7ed8-45d7-b2dd-cd7f40eb0408, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (02) : bc2bc7f9-8c17-403e-9cbf-0afbddb008ea : (Root Node) -1
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=bc2bc7f9-8c17-403e-9cbf-0afbddb008ea, nodeName=02, parent=7af48d7f-7ed8-45d7-b2dd-cd7f40eb0408, value=null} == TreeNode{uuid=bc2bc7f9-8c17-403e-9cbf-0afbddb008ea, nodeName=02, parent=7af48d7f-7ed8-45d7-b2dd-cd7f40eb0408, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (03) : 5e0adc73-d59d-4aba-927c-30484e1474c1 : (Root Node) -1
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=5e0adc73-d59d-4aba-927c-30484e1474c1, nodeName=03, parent=7af48d7f-7ed8-45d7-b2dd-cd7f40eb0408, value=null} == TreeNode{uuid=5e0adc73-d59d-4aba-927c-30484e1474c1, nodeName=03, parent=7af48d7f-7ed8-45d7-b2dd-cd7f40eb0408, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (04) : c446c4c7-c3df-4285-afd6-947c7d629ac2 : (01) 7af48d7f-7ed8-45d7-b2dd-cd7f40eb0408
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=c446c4c7-c3df-4285-afd6-947c7d629ac2, nodeName=04, parent=73cbc745-f3d3-4c5d-9325-61894918b0e9, value=null} == TreeNode{uuid=c446c4c7-c3df-4285-afd6-947c7d629ac2, nodeName=04, parent=73cbc745-f3d3-4c5d-9325-61894918b0e9, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (05) : 3ae498a7-bd89-4cc7-b15c-d0e654fd53a3 : (01) 7af48d7f-7ed8-45d7-b2dd-cd7f40eb0408
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=3ae498a7-bd89-4cc7-b15c-d0e654fd53a3, nodeName=05, parent=73cbc745-f3d3-4c5d-9325-61894918b0e9, value=null} == TreeNode{uuid=3ae498a7-bd89-4cc7-b15c-d0e654fd53a3, nodeName=05, parent=73cbc745-f3d3-4c5d-9325-61894918b0e9, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (06) : 10b6a456-9ee8-41ef-a0e3-e40d40084371 : (02) 7af48d7f-7ed8-45d7-b2dd-cd7f40eb0408
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=10b6a456-9ee8-41ef-a0e3-e40d40084371, nodeName=06, parent=bc2bc7f9-8c17-403e-9cbf-0afbddb008ea, value=null} == TreeNode{uuid=10b6a456-9ee8-41ef-a0e3-e40d40084371, nodeName=06, parent=bc2bc7f9-8c17-403e-9cbf-0afbddb008ea, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (07) : 7a366e14-cda0-4771-94a1-439f794c2ba1 : (03) 7af48d7f-7ed8-45d7-b2dd-cd7f40eb0408
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=7a366e14-cda0-4771-94a1-439f794c2ba1, nodeName=07, parent=5e0adc73-d59d-4aba-927c-30484e1474c1, value=null} == TreeNode{uuid=7a366e14-cda0-4771-94a1-439f794c2ba1, nodeName=07, parent=5e0adc73-d59d-4aba-927c-30484e1474c1, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (08) : e420364e-0a68-4583-8dbd-a7f4bc684d38 : (05) 73cbc745-f3d3-4c5d-9325-61894918b0e9
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=e420364e-0a68-4583-8dbd-a7f4bc684d38, nodeName=08, parent=3ae498a7-bd89-4cc7-b15c-d0e654fd53a3, value=null} == TreeNode{uuid=e420364e-0a68-4583-8dbd-a7f4bc684d38, nodeName=08, parent=3ae498a7-bd89-4cc7-b15c-d0e654fd53a3, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (09) : 5ab51fac-f5ee-4683-bcb2-5e3e024f0129 : (07) 5e0adc73-d59d-4aba-927c-30484e1474c1
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=5ab51fac-f5ee-4683-bcb2-5e3e024f0129, nodeName=09, parent=7a366e14-cda0-4771-94a1-439f794c2ba1, value=null} == TreeNode{uuid=5ab51fac-f5ee-4683-bcb2-5e3e024f0129, nodeName=09, parent=7a366e14-cda0-4771-94a1-439f794c2ba1, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (10) : b88316a8-3e6a-4d5f-b1ec-bf5cc257b760 : (07) 5e0adc73-d59d-4aba-927c-30484e1474c1
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=b88316a8-3e6a-4d5f-b1ec-bf5cc257b760, nodeName=10, parent=7a366e14-cda0-4771-94a1-439f794c2ba1, value=null} == TreeNode{uuid=b88316a8-3e6a-4d5f-b1ec-bf5cc257b760, nodeName=10, parent=7a366e14-cda0-4771-94a1-439f794c2ba1, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (11) : fc92d5cf-6e76-437b-94ec-3f644152ad0f : (09) 7a366e14-cda0-4771-94a1-439f794c2ba1
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=fc92d5cf-6e76-437b-94ec-3f644152ad0f, nodeName=11, parent=5ab51fac-f5ee-4683-bcb2-5e3e024f0129, value=null} == TreeNode{uuid=fc92d5cf-6e76-437b-94ec-3f644152ad0f, nodeName=11, parent=5ab51fac-f5ee-4683-bcb2-5e3e024f0129, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=1662a9f8-0618-4a3a-94fd-30d34bc9dddc, nodeName=diconnected, parent=48df7b90-9faf-4555-be6a-e97f4fe19a90, value=null} == TreeNode{uuid=1662a9f8-0618-4a3a-94fd-30d34bc9dddc, nodeName=diconnected, parent=48df7b90-9faf-4555-be6a-e97f4fe19a90, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (sub node 01) : 69e649c9-0d2f-40d4-b49e-84c04e6a52ea : (diconnected) 48df7b90-9faf-4555-be6a-e97f4fe19a90
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=69e649c9-0d2f-40d4-b49e-84c04e6a52ea, nodeName=sub node 01, parent=1662a9f8-0618-4a3a-94fd-30d34bc9dddc, value=null} == TreeNode{uuid=69e649c9-0d2f-40d4-b49e-84c04e6a52ea, nodeName=sub node 01, parent=1662a9f8-0618-4a3a-94fd-30d34bc9dddc, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (sub node 02) : 92cc487f-0924-48e3-bb48-821213f6db2b : (diconnected) 48df7b90-9faf-4555-be6a-e97f4fe19a90
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=92cc487f-0924-48e3-bb48-821213f6db2b, nodeName=sub node 02, parent=1662a9f8-0618-4a3a-94fd-30d34bc9dddc, value=null} == TreeNode{uuid=92cc487f-0924-48e3-bb48-821213f6db2b, nodeName=sub node 02, parent=1662a9f8-0618-4a3a-94fd-30d34bc9dddc, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree has 1 disconnected Elemets.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="failIsLeafByEmptyTree" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() f911da16-777e-43ac-87b7-d60bd7811e38
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [f911da16-777e-43ac-87b7-d60bd7811e38] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failIsLeafByEmptyTree
+ INFO 2022-10-29 18:22:07 org.europa.together.application.ListTree           | instance class
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() ee56562a-b8a6-4255-80bb-b39b358ccff3
+ WARN 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Operation not possible, because Tree is empty.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="constructor" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 811430a5-8ff6-4351-b000-0aab7684af23
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [811430a5-8ff6-4351-b000-0aab7684af23] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: constructor
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="passValidateTree" classname="org.europa.together.application.ListTreeTest" time="0.002">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 7c4f1700-4737-4b1a-ac9f-7b3ba67c6d8a
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [7c4f1700-4737-4b1a-ac9f-7b3ba67c6d8a] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: passValidateTree
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 219e57e3-f33a-45a5-865c-02007055665c
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() f1b584ec-9667-47fe-949d-061dadcc2615
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() c7ccba9f-6ae6-4c96-9219-ba90caca2e12
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 1155c4bf-92f2-47f2-a00a-c5c7cd21f9d9
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 9da951c4-cb2a-4093-8286-3c1688bfd164
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() e9ba0e2e-8b52-4311-8c1d-6ce1719e6874
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 4c2418b6-310a-4dba-86c1-f123540ec601
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() eb4352c7-d41d-4292-a772-7d54cf3e35b9
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 8c5e8759-e66f-4e52-b7b7-12a6b8c2eae1
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 607cc87e-8e13-4e08-95f7-8a9349eac01c
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 63900a1d-fe97-4a6f-b6d6-80da6d1e47d2
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT element: Root Node
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (01) : 219e57e3-f33a-45a5-865c-02007055665c : (Root Node) -1
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=219e57e3-f33a-45a5-865c-02007055665c, nodeName=01, parent=7c4f1700-4737-4b1a-ac9f-7b3ba67c6d8a, value=null} == TreeNode{uuid=219e57e3-f33a-45a5-865c-02007055665c, nodeName=01, parent=7c4f1700-4737-4b1a-ac9f-7b3ba67c6d8a, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (02) : f1b584ec-9667-47fe-949d-061dadcc2615 : (Root Node) -1
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=f1b584ec-9667-47fe-949d-061dadcc2615, nodeName=02, parent=7c4f1700-4737-4b1a-ac9f-7b3ba67c6d8a, value=null} == TreeNode{uuid=f1b584ec-9667-47fe-949d-061dadcc2615, nodeName=02, parent=7c4f1700-4737-4b1a-ac9f-7b3ba67c6d8a, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (03) : c7ccba9f-6ae6-4c96-9219-ba90caca2e12 : (Root Node) -1
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=c7ccba9f-6ae6-4c96-9219-ba90caca2e12, nodeName=03, parent=7c4f1700-4737-4b1a-ac9f-7b3ba67c6d8a, value=null} == TreeNode{uuid=c7ccba9f-6ae6-4c96-9219-ba90caca2e12, nodeName=03, parent=7c4f1700-4737-4b1a-ac9f-7b3ba67c6d8a, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (04) : 1155c4bf-92f2-47f2-a00a-c5c7cd21f9d9 : (01) 7c4f1700-4737-4b1a-ac9f-7b3ba67c6d8a
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=1155c4bf-92f2-47f2-a00a-c5c7cd21f9d9, nodeName=04, parent=219e57e3-f33a-45a5-865c-02007055665c, value=null} == TreeNode{uuid=1155c4bf-92f2-47f2-a00a-c5c7cd21f9d9, nodeName=04, parent=219e57e3-f33a-45a5-865c-02007055665c, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (05) : 9da951c4-cb2a-4093-8286-3c1688bfd164 : (01) 7c4f1700-4737-4b1a-ac9f-7b3ba67c6d8a
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=9da951c4-cb2a-4093-8286-3c1688bfd164, nodeName=05, parent=219e57e3-f33a-45a5-865c-02007055665c, value=null} == TreeNode{uuid=9da951c4-cb2a-4093-8286-3c1688bfd164, nodeName=05, parent=219e57e3-f33a-45a5-865c-02007055665c, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (06) : e9ba0e2e-8b52-4311-8c1d-6ce1719e6874 : (02) 7c4f1700-4737-4b1a-ac9f-7b3ba67c6d8a
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=e9ba0e2e-8b52-4311-8c1d-6ce1719e6874, nodeName=06, parent=f1b584ec-9667-47fe-949d-061dadcc2615, value=null} == TreeNode{uuid=e9ba0e2e-8b52-4311-8c1d-6ce1719e6874, nodeName=06, parent=f1b584ec-9667-47fe-949d-061dadcc2615, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (07) : 4c2418b6-310a-4dba-86c1-f123540ec601 : (03) 7c4f1700-4737-4b1a-ac9f-7b3ba67c6d8a
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=4c2418b6-310a-4dba-86c1-f123540ec601, nodeName=07, parent=c7ccba9f-6ae6-4c96-9219-ba90caca2e12, value=null} == TreeNode{uuid=4c2418b6-310a-4dba-86c1-f123540ec601, nodeName=07, parent=c7ccba9f-6ae6-4c96-9219-ba90caca2e12, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (08) : eb4352c7-d41d-4292-a772-7d54cf3e35b9 : (05) 219e57e3-f33a-45a5-865c-02007055665c
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=eb4352c7-d41d-4292-a772-7d54cf3e35b9, nodeName=08, parent=9da951c4-cb2a-4093-8286-3c1688bfd164, value=null} == TreeNode{uuid=eb4352c7-d41d-4292-a772-7d54cf3e35b9, nodeName=08, parent=9da951c4-cb2a-4093-8286-3c1688bfd164, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (09) : 8c5e8759-e66f-4e52-b7b7-12a6b8c2eae1 : (07) c7ccba9f-6ae6-4c96-9219-ba90caca2e12
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=8c5e8759-e66f-4e52-b7b7-12a6b8c2eae1, nodeName=09, parent=4c2418b6-310a-4dba-86c1-f123540ec601, value=null} == TreeNode{uuid=8c5e8759-e66f-4e52-b7b7-12a6b8c2eae1, nodeName=09, parent=4c2418b6-310a-4dba-86c1-f123540ec601, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (10) : 607cc87e-8e13-4e08-95f7-8a9349eac01c : (07) c7ccba9f-6ae6-4c96-9219-ba90caca2e12
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=607cc87e-8e13-4e08-95f7-8a9349eac01c, nodeName=10, parent=4c2418b6-310a-4dba-86c1-f123540ec601, value=null} == TreeNode{uuid=607cc87e-8e13-4e08-95f7-8a9349eac01c, nodeName=10, parent=4c2418b6-310a-4dba-86c1-f123540ec601, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (11) : 63900a1d-fe97-4a6f-b6d6-80da6d1e47d2 : (09) 4c2418b6-310a-4dba-86c1-f123540ec601
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=63900a1d-fe97-4a6f-b6d6-80da6d1e47d2, nodeName=11, parent=8c5e8759-e66f-4e52-b7b7-12a6b8c2eae1, value=null} == TreeNode{uuid=63900a1d-fe97-4a6f-b6d6-80da6d1e47d2, nodeName=11, parent=8c5e8759-e66f-4e52-b7b7-12a6b8c2eae1, value=null}
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="getElementByNameNotExist" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 9bfe6a8e-a877-4fda-90b2-5f0c6b2eb819
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [9bfe6a8e-a877-4fda-90b2-5f0c6b2eb819] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: getElementsByNameNotExist
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() c9362401-6686-4225-aae4-1ae964583cdb
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 3d0ad8f9-2576-45bb-9f6f-28e1186e7ff2
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() b52a1905-c55c-4895-ad7e-cceb8f9f4d45
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 775651ff-aae0-40a6-aa26-ef1f68b0583b
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() ad64ee89-db69-42cb-9862-345000705d97
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() d31ee58e-2751-49a6-8e3f-a15ac4440ace
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() d5265bb7-62c3-47ef-a005-2ced9de146c5
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 95ae811a-d494-4579-9d33-cdd16bdf4a52
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 9be73fed-a77e-4102-bc62-0172b7dd8e0b
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 0b77dbc2-35dc-4ea8-a8ee-2b5b6bd0257e
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 9b6cdff2-c405-4ccf-a9a9-6ccf3981a4b5
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | No Node(s) with the name foo found.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="failIsNameUniqueByEmptyTree" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 379fdc37-b4c7-4ab8-892a-9b37464c9f5d
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [379fdc37-b4c7-4ab8-892a-9b37464c9f5d] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failIsNameUniqueByEmptyTree
+ INFO 2022-10-29 18:22:07 org.europa.together.application.ListTree           | instance class
+ WARN 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Operation not possible, because Tree is empty.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="failAddNodeOfSameUuid" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() a1cb594b-1693-4569-8acc-0b6e3744adac
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [a1cb594b-1693-4569-8acc-0b6e3744adac] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failAddNodeOfSameUuid
+ INFO 2022-10-29 18:22:07 org.europa.together.application.ListTree           | instance class
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 4a9f674c-c9c5-4615-afff-35b84a583530
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() f9107fa8-a339-4f95-8e2d-0a010a4498e1
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+ WARN 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node with this UUID already exist.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="getElementByNameInEmptyTree" classname="org.europa.together.application.ListTreeTest" time="0">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() a08e6927-8f80-4261-af83-74634b5f0d33
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [a08e6927-8f80-4261-af83-74634b5f0d33] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: getElementsByNameInEmptyTree
+ INFO 2022-10-29 18:22:07 org.europa.together.application.ListTree           | instance class
+ WARN 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Operation not possible, because Tree is empty.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="failValidateTreeHasNoRoot" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() f6b1ee44-c351-46c1-b7dc-34b5bc8cac4e
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [f6b1ee44-c351-46c1-b7dc-34b5bc8cac4e] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failValidateTreeHasNoRoot
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+ INFO 2022-10-29 18:22:07 org.europa.together.application.ListTree           | instance class
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() a6538837-0f5e-4454-ac86-f8437e6feed7
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() f5252e37-00c7-468c-b29b-3f434925a6d5
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 1f943425-991c-4784-8248-a10928a8d576
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Element with empty parent: 01
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (04) : f5252e37-00c7-468c-b29b-3f434925a6d5 : (01) null
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=f5252e37-00c7-468c-b29b-3f434925a6d5, nodeName=04, parent=a6538837-0f5e-4454-ac86-f8437e6feed7, value=null} == TreeNode{uuid=f5252e37-00c7-468c-b29b-3f434925a6d5, nodeName=04, parent=a6538837-0f5e-4454-ac86-f8437e6feed7, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (05) : 1f943425-991c-4784-8248-a10928a8d576 : (01) null
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=1f943425-991c-4784-8248-a10928a8d576, nodeName=05, parent=a6538837-0f5e-4454-ac86-f8437e6feed7, value=null} == TreeNode{uuid=1f943425-991c-4784-8248-a10928a8d576, nodeName=05, parent=a6538837-0f5e-4454-ac86-f8437e6feed7, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree has no ROOT element.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="isLeaf" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() ff308d4f-7b69-4b57-b857-a03bf25b64e5
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [ff308d4f-7b69-4b57-b857-a03bf25b64e5] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: isLeaf
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 7958c21c-fd23-4494-a452-2f1b9dd9378f
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() eabc8839-6287-46c2-9766-89d1df3127da
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 2b2d75af-206b-47a2-b9ab-f92181d5268d
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 43c5f04f-1312-49be-8d87-a5eed0e78551
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 95d5865e-2e9c-4892-8e96-8746ea3e8e9e
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 39a8ef94-e98d-44e3-947b-aecddc3cc3ce
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() fcd91954-119f-4de6-8125-638e426d788c
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() afc98a5b-2934-4d72-99e1-319e9109ded7
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 5d9ea54a-9fbc-4356-9e9a-d36a48198fda
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() fda3505a-1071-4f7b-bca9-8a80f84ec8dc
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 2bb5a2c1-0701-4f0d-854a-bbcb733db9a9
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="addNode" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() e2b6a37a-ce98-4278-ac60-8bb67ed16a34
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [e2b6a37a-ce98-4278-ac60-8bb67ed16a34] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: addNode
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() ea7d556b-914f-4805-96bd-ad3a49b0a275
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 016f8832-6d91-41f1-a5ea-68d507747b35
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 43a42b16-4023-49ac-a8a5-6f2587715147
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 0482e8d2-9c41-434c-9115-7e29f231b49f
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 4473d495-03db-4852-87b9-61052fa5ab06
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 7cef6840-edca-4210-8617-7b50a5f91ddf
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 0f8c261c-745d-4060-bae6-b35713bddf43
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 33ca87f5-40f0-4d98-b0d6-f914d0c69ade
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 29ccbd32-4339-4b96-a898-2d249f59ecf9
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 93ae39ab-1273-48dc-9894-e70c2af79103
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 36f0f5d9-fd9e-4d63-9604-0d7757ac3838
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 6bdbc659-e493-43ea-a35f-49ffd5909629
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06.1] added.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="addRoot" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() f740960c-c7d6-4ef3-a61d-d1c9e69f4cae
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [f740960c-c7d6-4ef3-a61d-d1c9e69f4cae] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: addRoot
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() d990eb79-0068-4e6f-aef7-5df5feb5a7d3
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [d990eb79-0068-4e6f-aef7-5df5feb5a7d3] added.
+ INFO 2022-10-29 18:22:07 org.europa.together.application.ListTree           | instance class (ROOT)
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="countNodes" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 8b30b85d-a457-4572-991c-beb79bc5d852
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [8b30b85d-a457-4572-991c-beb79bc5d852] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: countNodes
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 0fcdfd8d-cdec-49ac-8bca-83f3ff237637
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 14e2a05f-9a67-4f58-aa60-c9f1d0d7d3fa
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() c2dd3dd1-3c8a-4bc5-8b55-b87ee5aa0479
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() cfa92881-934d-42b7-8e40-5eef99013b42
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 3148a7aa-ed66-415c-b4a8-a8d65eaeb2f2
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() a958dbf2-d90c-4921-a8a1-b54a5eead9a4
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() a8e50daf-81ca-49ae-be9a-6f4861cdaae2
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 783a314d-2d3e-4753-80b7-a2744a50b8f6
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 569542be-8784-42cc-98ad-d81f895f1d65
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() e385fe6e-1b03-4546-b217-2b7c3ee65c92
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 35b1e3fc-b0bc-4339-b8c0-dc3c8c1f595a
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="failGetNodeByUuidByEmptyTree" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() d67b09f6-4806-4233-b5e9-181176dbadaa
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [d67b09f6-4806-4233-b5e9-181176dbadaa] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failGetNodeByUuidByEmptyTree
+ INFO 2022-10-29 18:22:07 org.europa.together.application.ListTree           | instance class
+ WARN 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Operation not possible, because Tree is empty.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="failNodeIsElementOfTree" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 1752c75a-343b-497e-a614-d0156c700c5a
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [1752c75a-343b-497e-a614-d0156c700c5a] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failNodeIsElementOfTree
+ INFO 2022-10-29 18:22:07 org.europa.together.application.ListTree           | instance class
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 17b1680d-30a0-4fff-8e76-a654751105b9
+ WARN 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Operation not possible, because Tree is empty.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="failGetNodeByUuidByUuidNotExist" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() dc4a9b11-e01d-4cf3-8705-356f440b135f
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [dc4a9b11-e01d-4cf3-8705-356f440b135f] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failGetNodeByUuidByUuidNotExist
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 58cc971d-a21b-4179-88b7-3ebd247ce5ef
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 22c70610-043e-4e26-ba98-eaf581f29319
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 5aafac85-d3ce-4cad-aed3-aba386372aff
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 94da224a-4591-41d3-865c-ce1a6fff30f8
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() e14a04ca-b8f7-4175-9baa-da21548c0f37
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() c5152081-9324-4c9d-9e16-f1782c2b64c5
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() a5e9231c-ba2d-45ae-87d7-47c670a4265a
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 9c9f3ea2-ad7b-49c7-baf7-b899a5f758d6
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() f2e77f26-a8db-4b3f-a2e8-d5c8e8e876a4
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() c8f9e415-46eb-4bbe-a031-eacc50a3f007
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 8a0f8afe-9a65-4ca8-9af6-0e46606a49ed
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="failAddEmptyNode" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 417b4bbb-4217-4bb8-b8a2-3e83ae59c2a8
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [417b4bbb-4217-4bb8-b8a2-3e83ae59c2a8] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failAddEmptyNode
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 0e340e6d-0358-47a9-b35d-d4c09aa0a6b4
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() cdc6cd23-e328-4a20-b364-ae3221283083
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() ba1e9113-c7d3-498e-a771-ceda68c3834e
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 1a67cbba-a602-453e-9c54-540aa4da8c27
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() b6502ed8-e053-4786-9b4d-b76704a57106
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() fcf75b39-31f5-4b5f-8c77-a4115a7ee24c
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 5f12cd85-d1f4-4264-bada-41faa250a968
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() cc510877-f38f-4949-a23d-4a90536b2195
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() a47ab226-b2b2-4dff-9416-5b8c070dffdc
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 93f7b430-27b5-441d-ba98-a225b0c6e2cf
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 17082491-3629-4d80-82d3-691fe9f71013
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="failMerge" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() d0cfe0fd-190f-42c8-9ae2-d550411983b2
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [d0cfe0fd-190f-42c8-9ae2-d550411983b2] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failMerge
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 15e3827f-e9a9-4b8d-8e6f-b8d988399fcf
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() f8e74ba7-aa53-4cdf-9ddf-8bb236b740ed
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 2fa1b20e-0962-49e5-9d72-a75065e170f7
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 1e0d9885-5069-48c6-90d0-9e0d2541c998
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 63803b80-f79a-48e9-86c2-20458cda686f
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 292feb6f-0639-4d79-a2ee-5e9f3a84a588
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 910cf553-7f9e-494b-b6a8-db1fc11a1ba1
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() d31e2c59-ae46-4565-83fd-0935f4a372ce
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 63429dbe-a918-4655-a10b-76d600f3859e
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() cdd8d3eb-6ac3-4bba-82a1-2e6bfc7738b9
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() ee98a441-f467-4944-bb96-402011f20e68
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Merging tree is empty - no merge applied.
+ INFO 2022-10-29 18:22:07 org.europa.together.application.ListTree           | instance class
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Merging tree is empty - no merge applied.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="failIsLeaf" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() aad4ee91-796c-4260-87e2-ff22e1842f44
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [aad4ee91-796c-4260-87e2-ff22e1842f44] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failIsLeaf
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 41c8ef00-554b-4b33-a80b-eeb4e2749b3a
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 5fc9096c-2e2c-42df-a2b9-ebe5e854d1d0
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 18cd6f24-108a-48a4-840c-50c387d7ca4d
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 66d7c5f1-28dd-4701-8be7-f19f314c5814
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() eee18b07-9e95-4d09-87d4-0a85e8a3bd73
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() bb679ae6-0113-4f79-86c2-791c43cfe921
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 19e768a0-0d43-4071-b0d2-a8d2dcb65142
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 3244b2da-8e13-49f8-95e6-0450916d1620
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 7f08a3ef-6b9b-4e94-82be-4fbb61950f89
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 7e242786-1c03-47c8-88b8-76855c991216
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 31223d2f-d77d-4303-b3f3-5b51c7ef69e0
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="getRoot" classname="org.europa.together.application.ListTreeTest" time="0">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() a32af32f-c2db-4ab5-a37d-b307c25687c1
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [a32af32f-c2db-4ab5-a37d-b307c25687c1] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: getRoot
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 8a5ff64c-6a89-4606-b7de-4ccaa0accb5c
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [8a5ff64c-6a89-4606-b7de-4ccaa0accb5c] added.
+ INFO 2022-10-29 18:22:07 org.europa.together.application.ListTree           | instance class (Root Node)
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="failAddRootTwice" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() d7f9627e-40b9-4523-ba36-4dec8a35407b
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [d7f9627e-40b9-4523-ba36-4dec8a35407b] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failAddRoot
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 8feb24fe-047e-4f4a-ba9e-0ad1c1e20ecc
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [8feb24fe-047e-4f4a-ba9e-0ad1c1e20ecc] added.
+ INFO 2022-10-29 18:22:07 org.europa.together.application.ListTree           | instance class (ROOT)
+ WARN 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Root node [8feb24fe-047e-4f4a-ba9e-0ad1c1e20ecc] for this tree already exist.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="merge" classname="org.europa.together.application.ListTreeTest" time="0.002">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 5584dad5-29de-49c5-93dd-a1d2b27717e9
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [5584dad5-29de-49c5-93dd-a1d2b27717e9] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: merge
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 31bc13ef-b82e-4bb0-8f5c-b9df64232e02
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 4f0bb407-e194-4f3b-b5dc-77ce2b523107
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() b0bd165d-10a1-4f9d-b301-c4039324ca10
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 6da531c5-1f0c-4753-a7da-db04e32b9147
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 9bf4361e-06a0-4c03-a75f-07c4f4a8c5a4
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 177d42af-f980-4e8f-a4ca-f6a22f2103db
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 5d32a7e6-e48e-4960-93f7-3f6b337687aa
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 9f32cf45-81c5-4009-b054-40bbcf23221c
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() db5f8105-7d17-4351-bde7-aeb21b7a7f29
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() b29fe1f3-e93c-4c6e-837a-677a61b0f04b
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() b8148737-e464-4b7b-9919-4dcf1254da9c
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() d3abe89a-8e3e-4c83-b22d-77ab45f21bd0
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [d3abe89a-8e3e-4c83-b22d-77ab45f21bd0] added.
+ INFO 2022-10-29 18:22:07 org.europa.together.application.ListTree           | instance class (sub tree)
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 28cfc00a-d672-4235-8fa8-9959f2e7c671
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [S-01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() e671feb5-c23b-49c9-a24b-c7b96f1a83d4
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [S-02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 46d325a0-fee9-46e8-a08c-2c23a00e4b59
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [S-03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Append 4 Nodes to the new Tree.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | 
+TreeWalkerImpl{
+	 Root: Root Node
+	 Nodes: 16
+ TREE >>>
+	TreeNode{uuid=5584dad5-29de-49c5-93dd-a1d2b27717e9, nodeName=Root Node, parent=-1, value=null}
+	TreeNode{uuid=31bc13ef-b82e-4bb0-8f5c-b9df64232e02, nodeName=01, parent=5584dad5-29de-49c5-93dd-a1d2b27717e9, value=null}
+	TreeNode{uuid=4f0bb407-e194-4f3b-b5dc-77ce2b523107, nodeName=02, parent=5584dad5-29de-49c5-93dd-a1d2b27717e9, value=null}
+	TreeNode{uuid=b0bd165d-10a1-4f9d-b301-c4039324ca10, nodeName=03, parent=5584dad5-29de-49c5-93dd-a1d2b27717e9, value=null}
+	TreeNode{uuid=6da531c5-1f0c-4753-a7da-db04e32b9147, nodeName=04, parent=31bc13ef-b82e-4bb0-8f5c-b9df64232e02, value=null}
+	TreeNode{uuid=9bf4361e-06a0-4c03-a75f-07c4f4a8c5a4, nodeName=05, parent=31bc13ef-b82e-4bb0-8f5c-b9df64232e02, value=null}
+	TreeNode{uuid=177d42af-f980-4e8f-a4ca-f6a22f2103db, nodeName=06, parent=4f0bb407-e194-4f3b-b5dc-77ce2b523107, value=null}
+	TreeNode{uuid=5d32a7e6-e48e-4960-93f7-3f6b337687aa, nodeName=07, parent=b0bd165d-10a1-4f9d-b301-c4039324ca10, value=null}
+	TreeNode{uuid=9f32cf45-81c5-4009-b054-40bbcf23221c, nodeName=08, parent=9bf4361e-06a0-4c03-a75f-07c4f4a8c5a4, value=null}
+	TreeNode{uuid=db5f8105-7d17-4351-bde7-aeb21b7a7f29, nodeName=09, parent=5d32a7e6-e48e-4960-93f7-3f6b337687aa, value=null}
+	TreeNode{uuid=b29fe1f3-e93c-4c6e-837a-677a61b0f04b, nodeName=10, parent=5d32a7e6-e48e-4960-93f7-3f6b337687aa, value=null}
+	TreeNode{uuid=b8148737-e464-4b7b-9919-4dcf1254da9c, nodeName=11, parent=db5f8105-7d17-4351-bde7-aeb21b7a7f29, value=null}
+	TreeNode{uuid=d3abe89a-8e3e-4c83-b22d-77ab45f21bd0, nodeName=sub tree, parent=b0bd165d-10a1-4f9d-b301-c4039324ca10, value=null}
+	TreeNode{uuid=28cfc00a-d672-4235-8fa8-9959f2e7c671, nodeName=S-01, parent=d3abe89a-8e3e-4c83-b22d-77ab45f21bd0, value=null}
+	TreeNode{uuid=e671feb5-c23b-49c9-a24b-c7b96f1a83d4, nodeName=S-02, parent=d3abe89a-8e3e-4c83-b22d-77ab45f21bd0, value=null}
+	TreeNode{uuid=46d325a0-fee9-46e8-a08c-2c23a00e4b59, nodeName=S-03, parent=d3abe89a-8e3e-4c83-b22d-77ab45f21bd0, value=null}
+}
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="prune" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 980cc8d9-a17c-4c24-b086-43577560d022
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [980cc8d9-a17c-4c24-b086-43577560d022] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: prune
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() c6985cbd-73e1-4f08-ad3b-28564263a3fd
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() aed3bb41-6938-4e04-bd84-0e24d327cbbd
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 96b495cc-bec7-40e6-baf9-05c029f239a4
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 52576e97-aa27-4533-b95e-f630a4045c97
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 49408d7b-16bd-42b6-a6ab-08144eddfc72
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 1636ce3e-4256-4170-81ad-92e0e545eb45
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() b3c62180-ed43-4b04-bbdd-e8c678888e93
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 07de1d25-2ba3-4c89-9c16-3f9da0a58554
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 16f0999e-ac92-4d0a-8d57-2d47c3f8ef6e
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 9eca6660-e372-4530-a81e-bdc25867b532
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 01e0ae53-6d21-4961-9d14-a0f34646c994
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Cut Tree by Node 01 [c6985cbd-73e1-4f08-ad3b-28564263a3fd]
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=c6985cbd-73e1-4f08-ad3b-28564263a3fd, nodeName=01, parent=980cc8d9-a17c-4c24-b086-43577560d022, value=null} == TreeNode{uuid=c6985cbd-73e1-4f08-ad3b-28564263a3fd, nodeName=01, parent=980cc8d9-a17c-4c24-b086-43577560d022, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=52576e97-aa27-4533-b95e-f630a4045c97, nodeName=04, parent=c6985cbd-73e1-4f08-ad3b-28564263a3fd, value=null} == TreeNode{uuid=52576e97-aa27-4533-b95e-f630a4045c97, nodeName=04, parent=c6985cbd-73e1-4f08-ad3b-28564263a3fd, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=49408d7b-16bd-42b6-a6ab-08144eddfc72, nodeName=05, parent=c6985cbd-73e1-4f08-ad3b-28564263a3fd, value=null} == TreeNode{uuid=49408d7b-16bd-42b6-a6ab-08144eddfc72, nodeName=05, parent=c6985cbd-73e1-4f08-ad3b-28564263a3fd, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=07de1d25-2ba3-4c89-9c16-3f9da0a58554, nodeName=08, parent=49408d7b-16bd-42b6-a6ab-08144eddfc72, value=null} == TreeNode{uuid=07de1d25-2ba3-4c89-9c16-3f9da0a58554, nodeName=08, parent=49408d7b-16bd-42b6-a6ab-08144eddfc72, value=null}
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | 
+TreeWalkerImpl{
+	 Root: Root Node
+	 Nodes: 8
+ TREE >>>
+	TreeNode{uuid=980cc8d9-a17c-4c24-b086-43577560d022, nodeName=Root Node, parent=-1, value=null}
+	TreeNode{uuid=aed3bb41-6938-4e04-bd84-0e24d327cbbd, nodeName=02, parent=980cc8d9-a17c-4c24-b086-43577560d022, value=null}
+	TreeNode{uuid=96b495cc-bec7-40e6-baf9-05c029f239a4, nodeName=03, parent=980cc8d9-a17c-4c24-b086-43577560d022, value=null}
+	TreeNode{uuid=1636ce3e-4256-4170-81ad-92e0e545eb45, nodeName=06, parent=aed3bb41-6938-4e04-bd84-0e24d327cbbd, value=null}
+	TreeNode{uuid=b3c62180-ed43-4b04-bbdd-e8c678888e93, nodeName=07, parent=96b495cc-bec7-40e6-baf9-05c029f239a4, value=null}
+	TreeNode{uuid=16f0999e-ac92-4d0a-8d57-2d47c3f8ef6e, nodeName=09, parent=b3c62180-ed43-4b04-bbdd-e8c678888e93, value=null}
+	TreeNode{uuid=9eca6660-e372-4530-a81e-bdc25867b532, nodeName=10, parent=b3c62180-ed43-4b04-bbdd-e8c678888e93, value=null}
+	TreeNode{uuid=01e0ae53-6d21-4961-9d14-a0f34646c994, nodeName=11, parent=16f0999e-ac92-4d0a-8d57-2d47c3f8ef6e, value=null}
+}
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="pruneElementIsNotInTree" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 6477aa9e-892a-4e2e-a4ca-472dcaf5e179
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [6477aa9e-892a-4e2e-a4ca-472dcaf5e179] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: pruneElementIsNotInTree
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 517faffc-e4f4-401e-adab-bff3b9cd886a
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() cafa7eff-4998-4860-82b0-228a1c6f9b18
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 9519dd14-2561-4a4c-8ed7-b53fbd7ee86b
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() f236283e-a250-4903-a5c5-1a310aabdfa9
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 836dc029-74e0-4979-8e1a-87673c22de31
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 21c8567b-54cb-4bf5-8a5e-06496138ce85
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 1688f556-4d62-4f7e-b450-c61f97020212
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 2dcf433d-0ce6-4f7f-b222-32335dde752e
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 877ef6ec-7d77-4435-b551-68ecf69656d5
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() e5251f48-041d-47f8-a9bd-1bd926625d3d
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 031c6202-0454-41f7-8a12-b04353a7160f
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 41736044-a577-470a-9bc0-622cf7f06b38
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [the lonley outsider] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT element: Root Node
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (01) : 517faffc-e4f4-401e-adab-bff3b9cd886a : (Root Node) -1
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=517faffc-e4f4-401e-adab-bff3b9cd886a, nodeName=01, parent=6477aa9e-892a-4e2e-a4ca-472dcaf5e179, value=null} == TreeNode{uuid=517faffc-e4f4-401e-adab-bff3b9cd886a, nodeName=01, parent=6477aa9e-892a-4e2e-a4ca-472dcaf5e179, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (02) : cafa7eff-4998-4860-82b0-228a1c6f9b18 : (Root Node) -1
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=cafa7eff-4998-4860-82b0-228a1c6f9b18, nodeName=02, parent=6477aa9e-892a-4e2e-a4ca-472dcaf5e179, value=null} == TreeNode{uuid=cafa7eff-4998-4860-82b0-228a1c6f9b18, nodeName=02, parent=6477aa9e-892a-4e2e-a4ca-472dcaf5e179, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (03) : 9519dd14-2561-4a4c-8ed7-b53fbd7ee86b : (Root Node) -1
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=9519dd14-2561-4a4c-8ed7-b53fbd7ee86b, nodeName=03, parent=6477aa9e-892a-4e2e-a4ca-472dcaf5e179, value=null} == TreeNode{uuid=9519dd14-2561-4a4c-8ed7-b53fbd7ee86b, nodeName=03, parent=6477aa9e-892a-4e2e-a4ca-472dcaf5e179, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (04) : f236283e-a250-4903-a5c5-1a310aabdfa9 : (01) 6477aa9e-892a-4e2e-a4ca-472dcaf5e179
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=f236283e-a250-4903-a5c5-1a310aabdfa9, nodeName=04, parent=517faffc-e4f4-401e-adab-bff3b9cd886a, value=null} == TreeNode{uuid=f236283e-a250-4903-a5c5-1a310aabdfa9, nodeName=04, parent=517faffc-e4f4-401e-adab-bff3b9cd886a, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (05) : 836dc029-74e0-4979-8e1a-87673c22de31 : (01) 6477aa9e-892a-4e2e-a4ca-472dcaf5e179
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=836dc029-74e0-4979-8e1a-87673c22de31, nodeName=05, parent=517faffc-e4f4-401e-adab-bff3b9cd886a, value=null} == TreeNode{uuid=836dc029-74e0-4979-8e1a-87673c22de31, nodeName=05, parent=517faffc-e4f4-401e-adab-bff3b9cd886a, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (06) : 21c8567b-54cb-4bf5-8a5e-06496138ce85 : (02) 6477aa9e-892a-4e2e-a4ca-472dcaf5e179
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=21c8567b-54cb-4bf5-8a5e-06496138ce85, nodeName=06, parent=cafa7eff-4998-4860-82b0-228a1c6f9b18, value=null} == TreeNode{uuid=21c8567b-54cb-4bf5-8a5e-06496138ce85, nodeName=06, parent=cafa7eff-4998-4860-82b0-228a1c6f9b18, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (07) : 1688f556-4d62-4f7e-b450-c61f97020212 : (03) 6477aa9e-892a-4e2e-a4ca-472dcaf5e179
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=1688f556-4d62-4f7e-b450-c61f97020212, nodeName=07, parent=9519dd14-2561-4a4c-8ed7-b53fbd7ee86b, value=null} == TreeNode{uuid=1688f556-4d62-4f7e-b450-c61f97020212, nodeName=07, parent=9519dd14-2561-4a4c-8ed7-b53fbd7ee86b, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (08) : 2dcf433d-0ce6-4f7f-b222-32335dde752e : (05) 517faffc-e4f4-401e-adab-bff3b9cd886a
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=2dcf433d-0ce6-4f7f-b222-32335dde752e, nodeName=08, parent=836dc029-74e0-4979-8e1a-87673c22de31, value=null} == TreeNode{uuid=2dcf433d-0ce6-4f7f-b222-32335dde752e, nodeName=08, parent=836dc029-74e0-4979-8e1a-87673c22de31, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (09) : 877ef6ec-7d77-4435-b551-68ecf69656d5 : (07) 9519dd14-2561-4a4c-8ed7-b53fbd7ee86b
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=877ef6ec-7d77-4435-b551-68ecf69656d5, nodeName=09, parent=1688f556-4d62-4f7e-b450-c61f97020212, value=null} == TreeNode{uuid=877ef6ec-7d77-4435-b551-68ecf69656d5, nodeName=09, parent=1688f556-4d62-4f7e-b450-c61f97020212, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (10) : e5251f48-041d-47f8-a9bd-1bd926625d3d : (07) 9519dd14-2561-4a4c-8ed7-b53fbd7ee86b
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=e5251f48-041d-47f8-a9bd-1bd926625d3d, nodeName=10, parent=1688f556-4d62-4f7e-b450-c61f97020212, value=null} == TreeNode{uuid=e5251f48-041d-47f8-a9bd-1bd926625d3d, nodeName=10, parent=1688f556-4d62-4f7e-b450-c61f97020212, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (11) : 031c6202-0454-41f7-8a12-b04353a7160f : (09) 1688f556-4d62-4f7e-b450-c61f97020212
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=031c6202-0454-41f7-8a12-b04353a7160f, nodeName=11, parent=877ef6ec-7d77-4435-b551-68ecf69656d5, value=null} == TreeNode{uuid=031c6202-0454-41f7-8a12-b04353a7160f, nodeName=11, parent=877ef6ec-7d77-4435-b551-68ecf69656d5, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Element with empty parent: the lonley outsider
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree has 1 disconnected Elemets.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Cut Tree by Node the lonley outsider [41736044-a577-470a-9bc0-622cf7f06b38]
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=41736044-a577-470a-9bc0-622cf7f06b38, nodeName=the lonley outsider, parent=null, value=null} == TreeNode{uuid=41736044-a577-470a-9bc0-622cf7f06b38, nodeName=the lonley outsider, parent=null, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node the lonley outsider removed.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="failRemoveNode" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 95f5a279-67e5-4785-a260-f5a5f85a244f
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [95f5a279-67e5-4785-a260-f5a5f85a244f] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failRemoveNode
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 0f20cf6b-4b48-4231-be9e-01bb38d67f17
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() b81be8a9-134a-40fd-9470-be4372df0a24
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 330b4ac5-ec3b-47a5-89b8-6be19403c6a2
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() ebe1f1f8-845e-4d2f-830c-e96e8b2d0824
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 3e9fe64e-9a7a-4adb-9708-188557577f2a
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() e49d9fc7-7269-48c5-b8b1-ee91aa2d2307
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 1cbfb967-182f-4a5b-985e-5ed255f8da59
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() d62ff898-e130-4d4e-ba1f-5a00c724a429
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 66e984d4-3134-463e-aad5-78e33283365e
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() ffa3246c-9ef2-40b8-a4cc-1bb2c1d1a5c7
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 7d04862d-bece-40e2-88ff-b75b4cdc90f6
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+ WARN 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node Root Node can't removed. First you need to remove all childe node(s)
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="pruneLeaf" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 263e504a-93e5-4132-a526-2341b791571d
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [263e504a-93e5-4132-a526-2341b791571d] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: pruneLeaf
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() e641204c-79ae-4455-8b3d-94ce9e2e1e10
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 06474a69-fa5d-4018-b5d9-00cdf2722428
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() baf64723-9b19-4b62-b5c6-aefdfa9c7f6c
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 08dd19fe-8d38-4ae6-8a32-01d36a06c9bf
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 1cfdbad0-1043-4995-b616-07fd5632dce0
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 23957fcb-216c-48e5-b83a-05ee5278085f
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 4a2a7d11-1c50-4b74-92d0-748feaccae83
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 93b8d02a-a2ee-4ed2-abbb-5ad47c10a4ef
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 4ac5a413-08aa-432e-a8da-25885041287d
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 6a2bb0eb-964c-46aa-a19c-1ffa11fc2128
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 701bb4ee-9905-4315-9466-260b334e1a29
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Cut Tree by Node 11 [701bb4ee-9905-4315-9466-260b334e1a29]
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=701bb4ee-9905-4315-9466-260b334e1a29, nodeName=11, parent=4ac5a413-08aa-432e-a8da-25885041287d, value=null} == TreeNode{uuid=701bb4ee-9905-4315-9466-260b334e1a29, nodeName=11, parent=4ac5a413-08aa-432e-a8da-25885041287d, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node 11 removed.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="pruneRoot" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 52239e0f-916e-42a4-898a-f1179f05c593
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [52239e0f-916e-42a4-898a-f1179f05c593] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: pruneRoot
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 061d68b0-6cc0-4d3b-bde5-e472fba7a957
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 9d141ebe-4e22-4b3b-abb4-8aa4d0b7fd9b
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 3512c780-12bb-4324-8674-3049746ea4c3
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 94632ffa-49a9-40f5-b0c8-5c33bf2cefb3
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 485b7093-85a2-4352-b0b0-484ec0340da3
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() bf78bad0-d22d-4db7-a858-43c8c5571208
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 56c718cb-77a0-4856-9f89-5c15fa20a929
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() a4ed3acd-1619-424c-8c9a-8e9423cb32d3
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 63ab7b52-54f6-4a99-a5bd-73cb4daca71d
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() bf04e322-b0b0-4cb5-a595-cd1d4a4a8111
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() c3956f19-83cf-4212-a4e4-532d942fd9b5
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Cut Tree by Node Root Node [52239e0f-916e-42a4-898a-f1179f05c593]
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=52239e0f-916e-42a4-898a-f1179f05c593, nodeName=Root Node, parent=-1, value=null} == TreeNode{uuid=52239e0f-916e-42a4-898a-f1179f05c593, nodeName=Root Node, parent=-1, value=null}
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="getNodeByUuid" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 5864920b-ede6-4d2a-8294-3fa7f787b12d
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [5864920b-ede6-4d2a-8294-3fa7f787b12d] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: getNodeByUuid
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 48672dd6-a15d-4013-8dbe-f6c71fdbbc66
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() cd1dc8be-ddff-4b61-a2a9-d666304868ef
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 94db0c75-6fe6-46b4-ab94-c04a03b6fa74
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() c30c9955-96eb-4ef1-ac9e-a3b44071260d
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 52689eb8-ab80-4134-926d-648674991e12
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() a409ca39-7cb9-4aa5-afc7-fd0442b17efb
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() b8f2b3b4-4eec-4406-a0ad-1bc972d149f4
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 28519a23-7e03-4957-8c46-58395420ac70
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 6d5910c4-60ae-4f55-8569-fe85f598fd9c
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 723f2226-70ca-46c6-bd5a-1cda9ec323a4
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() ab626a75-4ae9-468a-99ee-6fbd99625069
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="failPruneByEmptyNode" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() ec86ba08-304a-48b4-a23c-f2459617e4bb
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [ec86ba08-304a-48b4-a23c-f2459617e4bb] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failPruneByEmptyNode
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 703cb1fd-174f-4eb9-b089-02171ad78fe4
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() f9e55de0-9895-4aa8-b540-e4c463c256c8
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 3fae2e98-5bb7-45f4-9627-9eb7e74a4028
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 37c32b95-7f99-4ae7-8cbf-c7e5a45c39b5
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 43f7f0a2-94e9-428a-b97b-30b2fcbbf0a0
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 7d5acc40-41cd-40e2-a532-55dae158d003
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() e25ca095-7523-4304-833e-749eff952e4b
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 350c68cd-12e4-4054-b46d-c1bf2bcdd46f
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 50defbd2-db60-4799-9efe-11508e676062
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 28f2bf0f-d523-431e-bcda-0026590f2600
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() badf7792-83fc-4702-a097-f921dd68552d
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="failPruneByEmptyTree" classname="org.europa.together.application.ListTreeTest" time="0">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 0f675633-5aa2-4fbd-b396-6e3af7e1e653
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [0f675633-5aa2-4fbd-b396-6e3af7e1e653] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failPruneByEmptyTree
+ INFO 2022-10-29 18:22:07 org.europa.together.application.ListTree           | instance class
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() d2e20279-a9e2-4f96-b73a-df0448d078af
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Cut Tree by Node cut me [d2e20279-a9e2-4f96-b73a-df0448d078af]
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="failValidateTreeNodeWithEmptyParent" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 704c0916-f13d-4010-baa2-c9b3759ebea5
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [704c0916-f13d-4010-baa2-c9b3759ebea5] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failValidateTreeNodeWithEmptyParent
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 280fcf66-fa23-4d1a-bbcc-4633e6e7218e
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 4f0ed69c-10fa-490f-861b-79694c1cc89a
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 46f2c630-8efa-4b87-8dc5-08c969ea3cb7
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 58c342c7-38aa-4f7b-a071-d637ba7d8552
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 0166ca3b-a68a-4d44-956e-71509c0f26f9
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() affa3e0a-86ec-469f-b72c-bcfcde5157d1
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() f1f85227-461d-4608-897c-c86a518f8832
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 74575429-194d-4930-b46b-e778e2e017e2
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() f2b91a41-75c2-4c45-b050-394a554985b7
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 37455158-31a6-4bd1-b854-0ef6507b5795
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 4503c855-7dc3-483a-8c3b-b4e68c8a0a89
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 5cf7552a-717a-4b5f-9d5b-b16db2a82f8c
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [lost] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT element: Root Node
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (01) : 280fcf66-fa23-4d1a-bbcc-4633e6e7218e : (Root Node) -1
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=280fcf66-fa23-4d1a-bbcc-4633e6e7218e, nodeName=01, parent=704c0916-f13d-4010-baa2-c9b3759ebea5, value=null} == TreeNode{uuid=280fcf66-fa23-4d1a-bbcc-4633e6e7218e, nodeName=01, parent=704c0916-f13d-4010-baa2-c9b3759ebea5, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (02) : 4f0ed69c-10fa-490f-861b-79694c1cc89a : (Root Node) -1
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=4f0ed69c-10fa-490f-861b-79694c1cc89a, nodeName=02, parent=704c0916-f13d-4010-baa2-c9b3759ebea5, value=null} == TreeNode{uuid=4f0ed69c-10fa-490f-861b-79694c1cc89a, nodeName=02, parent=704c0916-f13d-4010-baa2-c9b3759ebea5, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (03) : 46f2c630-8efa-4b87-8dc5-08c969ea3cb7 : (Root Node) -1
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=46f2c630-8efa-4b87-8dc5-08c969ea3cb7, nodeName=03, parent=704c0916-f13d-4010-baa2-c9b3759ebea5, value=null} == TreeNode{uuid=46f2c630-8efa-4b87-8dc5-08c969ea3cb7, nodeName=03, parent=704c0916-f13d-4010-baa2-c9b3759ebea5, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (04) : 58c342c7-38aa-4f7b-a071-d637ba7d8552 : (01) 704c0916-f13d-4010-baa2-c9b3759ebea5
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=58c342c7-38aa-4f7b-a071-d637ba7d8552, nodeName=04, parent=280fcf66-fa23-4d1a-bbcc-4633e6e7218e, value=null} == TreeNode{uuid=58c342c7-38aa-4f7b-a071-d637ba7d8552, nodeName=04, parent=280fcf66-fa23-4d1a-bbcc-4633e6e7218e, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (05) : 0166ca3b-a68a-4d44-956e-71509c0f26f9 : (01) 704c0916-f13d-4010-baa2-c9b3759ebea5
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=0166ca3b-a68a-4d44-956e-71509c0f26f9, nodeName=05, parent=280fcf66-fa23-4d1a-bbcc-4633e6e7218e, value=null} == TreeNode{uuid=0166ca3b-a68a-4d44-956e-71509c0f26f9, nodeName=05, parent=280fcf66-fa23-4d1a-bbcc-4633e6e7218e, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (06) : affa3e0a-86ec-469f-b72c-bcfcde5157d1 : (02) 704c0916-f13d-4010-baa2-c9b3759ebea5
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=affa3e0a-86ec-469f-b72c-bcfcde5157d1, nodeName=06, parent=4f0ed69c-10fa-490f-861b-79694c1cc89a, value=null} == TreeNode{uuid=affa3e0a-86ec-469f-b72c-bcfcde5157d1, nodeName=06, parent=4f0ed69c-10fa-490f-861b-79694c1cc89a, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (07) : f1f85227-461d-4608-897c-c86a518f8832 : (03) 704c0916-f13d-4010-baa2-c9b3759ebea5
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=f1f85227-461d-4608-897c-c86a518f8832, nodeName=07, parent=46f2c630-8efa-4b87-8dc5-08c969ea3cb7, value=null} == TreeNode{uuid=f1f85227-461d-4608-897c-c86a518f8832, nodeName=07, parent=46f2c630-8efa-4b87-8dc5-08c969ea3cb7, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (08) : 74575429-194d-4930-b46b-e778e2e017e2 : (05) 280fcf66-fa23-4d1a-bbcc-4633e6e7218e
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=74575429-194d-4930-b46b-e778e2e017e2, nodeName=08, parent=0166ca3b-a68a-4d44-956e-71509c0f26f9, value=null} == TreeNode{uuid=74575429-194d-4930-b46b-e778e2e017e2, nodeName=08, parent=0166ca3b-a68a-4d44-956e-71509c0f26f9, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (09) : f2b91a41-75c2-4c45-b050-394a554985b7 : (07) 46f2c630-8efa-4b87-8dc5-08c969ea3cb7
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=f2b91a41-75c2-4c45-b050-394a554985b7, nodeName=09, parent=f1f85227-461d-4608-897c-c86a518f8832, value=null} == TreeNode{uuid=f2b91a41-75c2-4c45-b050-394a554985b7, nodeName=09, parent=f1f85227-461d-4608-897c-c86a518f8832, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (10) : 37455158-31a6-4bd1-b854-0ef6507b5795 : (07) 46f2c630-8efa-4b87-8dc5-08c969ea3cb7
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=37455158-31a6-4bd1-b854-0ef6507b5795, nodeName=10, parent=f1f85227-461d-4608-897c-c86a518f8832, value=null} == TreeNode{uuid=37455158-31a6-4bd1-b854-0ef6507b5795, nodeName=10, parent=f1f85227-461d-4608-897c-c86a518f8832, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (11) : 4503c855-7dc3-483a-8c3b-b4e68c8a0a89 : (09) f1f85227-461d-4608-897c-c86a518f8832
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=4503c855-7dc3-483a-8c3b-b4e68c8a0a89, nodeName=11, parent=f2b91a41-75c2-4c45-b050-394a554985b7, value=null} == TreeNode{uuid=4503c855-7dc3-483a-8c3b-b4e68c8a0a89, nodeName=11, parent=f2b91a41-75c2-4c45-b050-394a554985b7, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Element with empty parent: lost
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree has 1 disconnected Elemets.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="countNodesEmptyTree" classname="org.europa.together.application.ListTreeTest" time="0">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() e925d7c1-523b-4425-acca-319bfbbf2e4b
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [e925d7c1-523b-4425-acca-319bfbbf2e4b] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: countNodes
+ INFO 2022-10-29 18:22:07 org.europa.together.application.ListTree           | instance class
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="isNodeElementOfTree" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 0194805c-0d25-4c1c-b943-9ed179e4bec4
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [0194805c-0d25-4c1c-b943-9ed179e4bec4] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: isNodeElementOfTree
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 0acd7a4b-da34-4605-9044-14a5ddd01300
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() a56f22cf-7028-41ca-aac2-163a9ae468d1
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 2e040e25-6a21-40de-ab54-a8ec8d484194
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 8740d7a4-9cc3-4985-a3d4-5ceba669b844
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() c53d3152-54b7-42f1-bf08-65841e327be7
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 7bee580a-4876-4518-95fa-e23a6d4b2442
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 5aa2db6a-a838-4047-897d-550e45e306ba
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 3efc8ff5-6071-4b0a-a141-54549d697079
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 177eedeb-cd0d-4680-930f-276391d1a766
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() e847d4d3-5177-44d2-9243-9f7c37066dc7
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 75942220-dc5c-465f-a1a5-d7b3dc42de73
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=5aa2db6a-a838-4047-897d-550e45e306ba, nodeName=07, parent=2e040e25-6a21-40de-ab54-a8ec8d484194, value=null} == TreeNode{uuid=5aa2db6a-a838-4047-897d-550e45e306ba, nodeName=07, parent=2e040e25-6a21-40de-ab54-a8ec8d484194, value=null}
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="getLeafCount" classname="org.europa.together.application.ListTreeTest" time="0.002">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() fe83ed67-e116-485c-a861-341c3f024f28
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [fe83ed67-e116-485c-a861-341c3f024f28] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: getLeafCount
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() a9bbdea8-35c9-4b80-88fa-c40327ccde8f
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 7af3891c-d058-4a8a-b941-5076cfa355a4
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 33d18424-e487-48a1-8dfd-4a81770d50cf
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() e5bbb10d-4d27-4d8c-955a-4ff50820aca5
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 0bd5d039-9e6d-4e19-919e-a17b3fa9aa35
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() b3379dd7-472f-459a-808a-09be2b7da050
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 3298097f-3f0b-4fa0-b4b7-08bad2293291
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() a835ce32-1876-42c9-8d88-202904c2f30a
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() dc3aeb55-694d-485c-bd8a-d3c30f5c4185
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 8f171879-c879-4f9d-9316-5cad632fd522
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() b42239b6-c79d-4915-a42e-dc01726ffdee
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | 5 Leaf Nodes in the tree detected.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="failValidateTreeHasMulitpleRoot" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 542adc46-7f4d-480c-9df0-e442c2d92ba2
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [542adc46-7f4d-480c-9df0-e442c2d92ba2] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failValidateTreeHasMulitpleRoot
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() f5dd2b3e-5954-4a55-a6b1-8cddfcb6e4cb
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [second ROOT] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT element: Root Node
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT element: second ROOT
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree has muliple ROOT elements.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree has 1 disconnected Elemets.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="failGetRootNotExist" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() d12c5380-4a68-4e6d-b87b-8e433f173160
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [d12c5380-4a68-4e6d-b87b-8e433f173160] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failGetRoot
+ INFO 2022-10-29 18:22:07 org.europa.together.application.ListTree           | instance class
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="failAddNodeOfSameNameAndParent" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 5c0db342-b41e-4b01-8a60-45cfe61279de
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [5c0db342-b41e-4b01-8a60-45cfe61279de] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failAddNodeOfSameNameAndParent
+ INFO 2022-10-29 18:22:07 org.europa.together.application.ListTree           | instance class
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() b53d055b-dbe6-4e00-8258-0e0fcd32eb73
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 80a31d7c-ffe8-474d-84cc-8f81b2f089ce
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 98dcf76c-b844-47eb-8370-ed40a875c497
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [b53d055b-dbe6-4e00-8258-0e0fcd32eb73] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [Node] added.
+ WARN 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node with same name AND parent  already exist.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="failValidateByEmptyTree" classname="org.europa.together.application.ListTreeTest" time="0">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() d5285e7f-7d04-494a-b9ef-030dcfb068d4
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [d5285e7f-7d04-494a-b9ef-030dcfb068d4] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failValidateByTreeRemoveNode
+ INFO 2022-10-29 18:22:07 org.europa.together.application.ListTree           | instance class
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree has no ROOT element.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="isNameUnique" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 938e55c0-1d12-4926-8397-200e326e8b84
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [938e55c0-1d12-4926-8397-200e326e8b84] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: isNameUnique
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 04bf35ce-70c8-46a5-b35c-572ddde578c5
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 6da544aa-e5b3-4c08-b2a8-0848dc69b8c7
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() eec18360-fa30-418c-8cd1-0e85987552de
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() ac18b0d4-9fdb-477e-b1ea-1ee1524aa8c2
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 23feb1c5-ec40-4802-8160-56bb2480a1c1
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 2a60233e-ba1c-49e2-ab56-2288f22f6aba
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 384941fe-c810-4e24-8009-d53d82fb08ff
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 8e78a7d7-6bba-4d36-b508-b16f009cf4f4
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 31e776a3-718d-4fd8-9e13-3b9f9cbc5a17
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 892750f0-7a8f-4ad6-a65a-0ccf6a2b86db
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 2fc67f1f-4e52-43de-9c45-9b23405a5e6f
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() c76e0504-1cf8-4db7-9f01-3a32e3543d98
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="failValidateTreeRemoveNode" classname="org.europa.together.application.ListTreeTest" time="0.002">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 2672c024-bb7a-4186-95ed-54344c03569d
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [2672c024-bb7a-4186-95ed-54344c03569d] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: failValidateTreeRemoveNode
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 573f9345-f09b-4ba7-907c-7b39861696cf
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() ef8af6c1-5013-4238-abeb-9a69af4d58e0
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() aeca9a2d-5cf0-40a9-a166-d2f5c68bf7cd
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 5a302b1e-09c9-404c-abf7-18bbde047cf5
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 305fc3a4-b310-4c9b-b4b4-c9ce920c3219
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() c7c05f03-b357-4656-b22a-5c2c1462133c
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() ca545328-aa0c-48bf-afc5-e01b2817ec11
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() cfba7cfd-01f7-4acb-9749-0ad3cc5b26ff
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() e895e166-a74f-43c5-83ef-572866d49f08
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() cf77584a-e5a4-43d0-a68b-0bd43fda21fd
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() fd764d9f-8907-4121-8680-b91620a766b2
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+ WARN 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node 05 can't removed. First you need to remove all childe node(s)
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT element: Root Node
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (01) : 573f9345-f09b-4ba7-907c-7b39861696cf : (Root Node) -1
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=573f9345-f09b-4ba7-907c-7b39861696cf, nodeName=01, parent=2672c024-bb7a-4186-95ed-54344c03569d, value=null} == TreeNode{uuid=573f9345-f09b-4ba7-907c-7b39861696cf, nodeName=01, parent=2672c024-bb7a-4186-95ed-54344c03569d, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (02) : ef8af6c1-5013-4238-abeb-9a69af4d58e0 : (Root Node) -1
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=ef8af6c1-5013-4238-abeb-9a69af4d58e0, nodeName=02, parent=2672c024-bb7a-4186-95ed-54344c03569d, value=null} == TreeNode{uuid=ef8af6c1-5013-4238-abeb-9a69af4d58e0, nodeName=02, parent=2672c024-bb7a-4186-95ed-54344c03569d, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (03) : aeca9a2d-5cf0-40a9-a166-d2f5c68bf7cd : (Root Node) -1
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=aeca9a2d-5cf0-40a9-a166-d2f5c68bf7cd, nodeName=03, parent=2672c024-bb7a-4186-95ed-54344c03569d, value=null} == TreeNode{uuid=aeca9a2d-5cf0-40a9-a166-d2f5c68bf7cd, nodeName=03, parent=2672c024-bb7a-4186-95ed-54344c03569d, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (04) : 5a302b1e-09c9-404c-abf7-18bbde047cf5 : (01) 2672c024-bb7a-4186-95ed-54344c03569d
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=5a302b1e-09c9-404c-abf7-18bbde047cf5, nodeName=04, parent=573f9345-f09b-4ba7-907c-7b39861696cf, value=null} == TreeNode{uuid=5a302b1e-09c9-404c-abf7-18bbde047cf5, nodeName=04, parent=573f9345-f09b-4ba7-907c-7b39861696cf, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (05) : 305fc3a4-b310-4c9b-b4b4-c9ce920c3219 : (01) 2672c024-bb7a-4186-95ed-54344c03569d
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=305fc3a4-b310-4c9b-b4b4-c9ce920c3219, nodeName=05, parent=573f9345-f09b-4ba7-907c-7b39861696cf, value=null} == TreeNode{uuid=305fc3a4-b310-4c9b-b4b4-c9ce920c3219, nodeName=05, parent=573f9345-f09b-4ba7-907c-7b39861696cf, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (06) : c7c05f03-b357-4656-b22a-5c2c1462133c : (02) 2672c024-bb7a-4186-95ed-54344c03569d
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=c7c05f03-b357-4656-b22a-5c2c1462133c, nodeName=06, parent=ef8af6c1-5013-4238-abeb-9a69af4d58e0, value=null} == TreeNode{uuid=c7c05f03-b357-4656-b22a-5c2c1462133c, nodeName=06, parent=ef8af6c1-5013-4238-abeb-9a69af4d58e0, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (07) : ca545328-aa0c-48bf-afc5-e01b2817ec11 : (03) 2672c024-bb7a-4186-95ed-54344c03569d
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=ca545328-aa0c-48bf-afc5-e01b2817ec11, nodeName=07, parent=aeca9a2d-5cf0-40a9-a166-d2f5c68bf7cd, value=null} == TreeNode{uuid=ca545328-aa0c-48bf-afc5-e01b2817ec11, nodeName=07, parent=aeca9a2d-5cf0-40a9-a166-d2f5c68bf7cd, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (08) : cfba7cfd-01f7-4acb-9749-0ad3cc5b26ff : (05) 573f9345-f09b-4ba7-907c-7b39861696cf
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=cfba7cfd-01f7-4acb-9749-0ad3cc5b26ff, nodeName=08, parent=305fc3a4-b310-4c9b-b4b4-c9ce920c3219, value=null} == TreeNode{uuid=cfba7cfd-01f7-4acb-9749-0ad3cc5b26ff, nodeName=08, parent=305fc3a4-b310-4c9b-b4b4-c9ce920c3219, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (09) : e895e166-a74f-43c5-83ef-572866d49f08 : (07) aeca9a2d-5cf0-40a9-a166-d2f5c68bf7cd
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=e895e166-a74f-43c5-83ef-572866d49f08, nodeName=09, parent=ca545328-aa0c-48bf-afc5-e01b2817ec11, value=null} == TreeNode{uuid=e895e166-a74f-43c5-83ef-572866d49f08, nodeName=09, parent=ca545328-aa0c-48bf-afc5-e01b2817ec11, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (10) : cf77584a-e5a4-43d0-a68b-0bd43fda21fd : (07) aeca9a2d-5cf0-40a9-a166-d2f5c68bf7cd
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=cf77584a-e5a4-43d0-a68b-0bd43fda21fd, nodeName=10, parent=ca545328-aa0c-48bf-afc5-e01b2817ec11, value=null} == TreeNode{uuid=cf77584a-e5a4-43d0-a68b-0bd43fda21fd, nodeName=10, parent=ca545328-aa0c-48bf-afc5-e01b2817ec11, value=null}
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Parent of (11) : fd764d9f-8907-4121-8680-b91620a766b2 : (09) ca545328-aa0c-48bf-afc5-e01b2817ec11
+DEBUG 2022-10-29 18:22:07 org.europa.together.domain.TreeNode                | TreeNode{uuid=fd764d9f-8907-4121-8680-b91620a766b2, nodeName=11, parent=e895e166-a74f-43c5-83ef-572866d49f08, value=null} == TreeNode{uuid=fd764d9f-8907-4121-8680-b91620a766b2, nodeName=11, parent=e895e166-a74f-43c5-83ef-572866d49f08, value=null}
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+  <testcase name="getElementsByName" classname="org.europa.together.application.ListTreeTest" time="0.001">
+    <system-out><![CDATA[DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 0307fc2c-714e-4207-ae5e-3813c3a414c1
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | ROOT: [0307fc2c-714e-4207-ae5e-3813c3a414c1] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE: getElementsByName
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 32db38c1-243d-4553-972b-c9cb66fb2525
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [01] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() d1dc693b-cd2e-480a-b2f0-6d87308c8738
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [02] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 118e84cc-f679-4486-8073-65a5e362be2c
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [03] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 3a20e7a6-46c0-4b7e-9b87-e068903c99ee
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [04] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() e0d65295-e3ba-4960-98d7-754e915a7480
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 47a569b3-1eaa-4bc3-a179-c21d09909eb2
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [06] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 882b3c7f-b71c-4f48-b134-4afd63db28fd
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [07] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 6d683136-35c6-4277-81b0-57a4a75c4a91
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [08] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() 88c17c4d-02a0-487a-839c-3f860e3b7e59
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [09] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() dde7871b-4c52-45c8-821f-930e8d53912b
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [10] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() b4427e6c-df5d-4b1c-9923-a5e084d21922
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [11] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() f1fe9409-928d-4a4a-9dee-c3973eb0fc8f
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() b79d8c1e-f6ae-441d-8870-7a08baddbf0e
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+DEBUG 2022-10-29 18:22:07 org.europa.together.utils.StringUtils              | generateUUID() f9c75519-5fb0-4b7e-9e71-43a94bf38109
+DEBUG 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Node [05] added.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTree           | Tree successful reseted.
+TRACE 2022-10-29 18:22:07 org.europa.together.application.ListTreeTest       | TEST CASE TERMINATED.
+]]></system-out>
+  </testcase>
+</testsuite>

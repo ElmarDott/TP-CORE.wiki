@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>PropertyFileReader.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">CORE</a> &gt; <a href="index.source.html" class="el_package">org.europa.together.application</a> &gt; <span class="el_source">PropertyFileReader.java</span></div><h1>PropertyFileReader.java</h1><pre class="source lang-java linenums">/* $$ This file has been instrumented by Clover 4.4.1#2019101123313948 $$ */package org.europa.together.application;
+
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.io.UnsupportedEncodingException;
+import java.nio.file.Files;
+import java.nio.file.Paths;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.stream.Collectors;
+import java.util.stream.Stream;
+import org.europa.together.business.Logger;
+import org.europa.together.business.PropertyReader;
+import org.europa.together.domain.LogLevel;
+import org.europa.together.exceptions.MisconfigurationException;
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+import org.springframework.stereotype.Repository;
+
+/**
+ * Implementation of the Property Reader.
+ */
+@Repository
+<span class="nc bnc" id="L26" title="All 4 branches missed.">public class PropertyFileReader implements PropertyReader {public static class __CLR4_4_1w8w8l9ujsb75{public static com_atlassian_clover.CoverageRecorder R;public static com_atlassian_clover.CloverProfile[] profiles = { };@java.lang.SuppressWarnings(&quot;unchecked&quot;) public static &lt;I, T extends I&gt; I lambdaInc(final int i,final T l,final int si){java.lang.reflect.InvocationHandler h=new java.lang.reflect.InvocationHandler(){public java.lang.Object invoke(java.lang.Object p,java.lang.reflect.Method m,java.lang.Object[] a) throws Throwable{R.inc(i);R.inc(si);try{return m.invoke(l,a);}catch(java.lang.reflect.InvocationTargetException e){throw e.getCause()!=null?e.getCause():new RuntimeException(&quot;Clover failed to invoke instrumented lambda&quot;,e);}}};return (I)java.lang.reflect.Proxy.newProxyInstance(l.getClass().getClassLoader(),l.getClass().getInterfaces(),h);}static{com_atlassian_clover.CoverageRecorder _R=null;try{com_atlassian_clover.CloverVersionInfo.An_old_version_of_clover_is_on_your_compilation_classpath___Please_remove___Required_version_is___4_4_1();if(2019101123313948L!=com_atlassian_clover.CloverVersionInfo.getBuildStamp()){com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: The Clover version used in instrumentation does not match the runtime version. You need to run instrumented classes against the same version of Clover that you instrumented with.&quot;);com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: Instr=4.4.1#2019101123313948,Runtime=&quot;+com_atlassian_clover.CloverVersionInfo.getReleaseNum()+&quot;#&quot;+com_atlassian_clover.CloverVersionInfo.getBuildStamp());}R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getRecorder(&quot;\u002f\u006d\u0065\u0064\u0069\u0061\u002f\u0076\u0065\u0072\u0061\u0063\u0072\u0079\u0070\u0074\u0031\u002f\u0077\u006f\u0072\u006b\u0073\u0070\u0061\u0063\u0065\u002f\u0074\u006f\u0067\u0065\u0074\u0068\u0065\u0072\u0050\u006c\u0061\u0074\u0066\u006f\u0072\u006d\u002f\u006d\u006f\u0064\u0075\u006c\u0065\u0073\u002f\u0063\u006f\u0072\u0065\u002f\u0074\u0061\u0072\u0067\u0065\u0074\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002e\u0064\u0062&quot;,1667085705729L,8589935092L,1297,profiles,new java.lang.String[]{&quot;clover.distributed.coverage&quot;,null});}catch(java.lang.SecurityException e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because it has insufficient security privileges. Please consult the Clover documentation on the security policy file changes required. (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.NoClassDefFoundError e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised. Are you sure you have Clover in the runtime classpath? (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.Throwable t){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because of an unexpected error. (&quot;+t.getClass()+&quot;:&quot;+t.getMessage()+&quot;)&quot;);}R=_R;}}public static final com_atlassian_clover.TestNameSniffer __CLR4_4_1_TEST_NAME_SNIFFER=com_atlassian_clover.TestNameSniffer.NULL_INSTANCE;</span>
+
+    private static final long serialVersionUID = 4L;
+<span class="nc" id="L29">    private static final Logger LOGGER = new LogbackLogger(PropertyFileReader.class);</span>
+
+<span class="nc" id="L31">    private Map&lt;String, String&gt; propertyList = new HashMap&lt;&gt;();</span>
+
+    /**
+     * Constructor.
+     */
+<span class="nc" id="L36">    public PropertyFileReader() {try{__CLR4_4_1w8w8l9ujsb75.R.inc(1160);</span>
+<span class="nc" id="L37">        __CLR4_4_1w8w8l9ujsb75.R.inc(1161);LOGGER.log(&quot;instance class&quot;, LogLevel.INFO);</span>
+<span class="nc" id="L38">    }finally{__CLR4_4_1w8w8l9ujsb75.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L41">    public boolean addProperty(final String key, final String value) {try{__CLR4_4_1w8w8l9ujsb75.R.inc(1162);</span>
+<span class="nc" id="L42">        __CLR4_4_1w8w8l9ujsb75.R.inc(1163);boolean success = false;</span>
+<span class="nc" id="L43">        __CLR4_4_1w8w8l9ujsb75.R.inc(1164);try {</span>
+<span class="nc" id="L44">            __CLR4_4_1w8w8l9ujsb75.R.inc(1165);this.lookupForPropertyKey(key);</span>
+<span class="nc" id="L45">        } catch (Exception ex) {</span>
+<span class="nc" id="L46">            __CLR4_4_1w8w8l9ujsb75.R.inc(1166);propertyList.put(key, value);</span>
+<span class="nc" id="L47">            __CLR4_4_1w8w8l9ujsb75.R.inc(1167);LOGGER.catchException(ex);</span>
+<span class="nc" id="L48">            __CLR4_4_1w8w8l9ujsb75.R.inc(1168);success = true;</span>
+<span class="nc" id="L49">        }</span>
+<span class="nc" id="L50">        __CLR4_4_1w8w8l9ujsb75.R.inc(1169);return success;</span>
+<span class="nc" id="L51">    }finally{__CLR4_4_1w8w8l9ujsb75.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L54">    public boolean addPropertyList(final Map&lt;String, String&gt; resource) {try{__CLR4_4_1w8w8l9ujsb75.R.inc(1170);</span>
+<span class="nc" id="L55">        __CLR4_4_1w8w8l9ujsb75.R.inc(1171);boolean success = false;</span>
+<span class="nc" id="L56">        __CLR4_4_1w8w8l9ujsb75.R.inc(1172);int sizeOrginalList = propertyList.size();</span>
+<span class="nc" id="L57">        __CLR4_4_1w8w8l9ujsb75.R.inc(1173);int sizeNewList = resource.size();</span>
+<span class="nc" id="L58">        __CLR4_4_1w8w8l9ujsb75.R.inc(1174);int size = sizeOrginalList + sizeNewList;</span>
+<span class="nc" id="L59">        __CLR4_4_1w8w8l9ujsb75.R.inc(1175);propertyList.putAll(resource);</span>
+<span class="nc bnc" id="L60" title="All 10 branches missed.">        __CLR4_4_1w8w8l9ujsb75.R.inc(1176);if ((((size &gt; sizeOrginalList)&amp;&amp;(__CLR4_4_1w8w8l9ujsb75.R.iget(1177)!=0|true))||(__CLR4_4_1w8w8l9ujsb75.R.iget(1178)==0&amp;false))) {{</span>
+<span class="nc" id="L61">            __CLR4_4_1w8w8l9ujsb75.R.inc(1179);success = true;</span>
+<span class="nc" id="L62">            __CLR4_4_1w8w8l9ujsb75.R.inc(1180);LOGGER.log(sizeNewList + &quot; Properties appended.&quot;, LogLevel.DEBUG);</span>
+        } }else {{
+<span class="nc" id="L64">            __CLR4_4_1w8w8l9ujsb75.R.inc(1181);LOGGER.log(&quot;Could not append Properties. Size Original List: &quot;</span>
+                    + sizeOrginalList + &quot; : Size New List: &quot; + sizeNewList, LogLevel.WARN);
+        }
+<span class="nc" id="L67">        }__CLR4_4_1w8w8l9ujsb75.R.inc(1182);return success;</span>
+<span class="nc" id="L68">    }finally{__CLR4_4_1w8w8l9ujsb75.R.flushNeeded();}}</span>
+
+    @Override
+    public boolean appendPropertiesFromClasspath(final String resource)
+<span class="nc" id="L72">            throws UnsupportedEncodingException, IOException {try{__CLR4_4_1w8w8l9ujsb75.R.inc(1183);</span>
+<span class="nc" id="L73">        __CLR4_4_1w8w8l9ujsb75.R.inc(1184);boolean success = false;</span>
+<span class="nc" id="L74">        __CLR4_4_1w8w8l9ujsb75.R.inc(1185);ApplicationContext context = new ClassPathXmlApplicationContext();</span>
+<span class="nc" id="L75">        __CLR4_4_1w8w8l9ujsb75.R.inc(1186);BufferedReader reader = new BufferedReader(</span>
+                new InputStreamReader(
+<span class="nc" id="L77">                        context.getResource(resource).getInputStream(), &quot;UTF8&quot;)</span>
+        );
+<span class="nc" id="L79">        __CLR4_4_1w8w8l9ujsb75.R.inc(1187);String line;</span>
+<span class="nc" id="L80">        __CLR4_4_1w8w8l9ujsb75.R.inc(1188);int count = 1;</span>
+<span class="nc bnc" id="L81" title="All 2 branches missed.">        __CLR4_4_1w8w8l9ujsb75.R.inc(1189);while ((line = reader.readLine()) != null) {{</span>
+<span class="nc" id="L82">            __CLR4_4_1w8w8l9ujsb75.R.inc(1192);String test = line;</span>
+<span class="nc bnc" id="L83" title="All 12 branches missed.">            __CLR4_4_1w8w8l9ujsb75.R.inc(1193);if ((((test.isEmpty() || test.charAt(0) == '#')&amp;&amp;(__CLR4_4_1w8w8l9ujsb75.R.iget(1194)!=0|true))||(__CLR4_4_1w8w8l9ujsb75.R.iget(1195)==0&amp;false))) {{</span>
+<span class="nc" id="L84">                __CLR4_4_1w8w8l9ujsb75.R.inc(1196);continue;</span>
+            }
+<span class="nc" id="L86">            }__CLR4_4_1w8w8l9ujsb75.R.inc(1197);String[] parts = test.split(&quot;=&quot;);</span>
+<span class="nc" id="L87">            __CLR4_4_1w8w8l9ujsb75.R.inc(1198);String key = parts[0];</span>
+<span class="nc" id="L88">            __CLR4_4_1w8w8l9ujsb75.R.inc(1199);String value = &quot;&quot;;</span>
+<span class="nc bnc" id="L89" title="All 10 branches missed.">            __CLR4_4_1w8w8l9ujsb75.R.inc(1200);if ((((parts.length == 2)&amp;&amp;(__CLR4_4_1w8w8l9ujsb75.R.iget(1201)!=0|true))||(__CLR4_4_1w8w8l9ujsb75.R.iget(1202)==0&amp;false))) {{</span>
+<span class="nc" id="L90">                __CLR4_4_1w8w8l9ujsb75.R.inc(1203);value = parts[1];</span>
+            }
+<span class="nc" id="L92">            }__CLR4_4_1w8w8l9ujsb75.R.inc(1204);propertyList.put(key, value);</span>
+<span class="nc" id="L93">            __CLR4_4_1w8w8l9ujsb75.R.inc(1205);count++;</span>
+<span class="nc" id="L94">        }</span>
+<span class="nc" id="L95">        }__CLR4_4_1w8w8l9ujsb75.R.inc(1206);reader.close();</span>
+<span class="nc" id="L96">        __CLR4_4_1w8w8l9ujsb75.R.inc(1207);String logMsg = &quot;readPropertyFromClasspath(&quot; + resource + &quot;) &quot;</span>
+                + count + &quot; Properties read.&quot;;
+<span class="nc" id="L98">        __CLR4_4_1w8w8l9ujsb75.R.inc(1208);LOGGER.log(logMsg, LogLevel.DEBUG);</span>
+<span class="nc" id="L99">        __CLR4_4_1w8w8l9ujsb75.R.inc(1209);success = true;</span>
+<span class="nc" id="L100">        __CLR4_4_1w8w8l9ujsb75.R.inc(1210);this.printPropertyList();</span>
+<span class="nc" id="L101">        __CLR4_4_1w8w8l9ujsb75.R.inc(1211);return success;</span>
+<span class="nc" id="L102">    }finally{__CLR4_4_1w8w8l9ujsb75.R.flushNeeded();}}</span>
+
+    @Override
+    public boolean appendPropertiesFromFile(final String resource)
+<span class="nc" id="L106">            throws IOException {try{__CLR4_4_1w8w8l9ujsb75.R.inc(1212);</span>
+<span class="nc" id="L107">        __CLR4_4_1w8w8l9ujsb75.R.inc(1213);boolean success = false;</span>
+<span class="nc" id="L108">        __CLR4_4_1w8w8l9ujsb75.R.inc(1214);Stream&lt;String&gt; stream = Files.lines(Paths.get(resource));</span>
+<span class="nc" id="L109">        __CLR4_4_1w8w8l9ujsb75.R.inc(1215);List&lt;String&gt; content = stream</span>
+<span class="nc bnc" id="L110" title="All 2 branches missed.">                .filter(line -&gt; !line.startsWith(&quot;#&quot;))</span>
+<span class="nc bnc" id="L111" title="All 2 branches missed.">                .filter(line -&gt; !line.isEmpty())</span>
+<span class="nc" id="L112">                .collect(Collectors.toList());</span>
+<span class="nc" id="L113">        __CLR4_4_1w8w8l9ujsb75.R.inc(1216);int count = 1;</span>
+<span class="nc bnc" id="L114" title="All 2 branches missed.">        __CLR4_4_1w8w8l9ujsb75.R.inc(1217);for (String entry : content) {{</span>
+<span class="nc" id="L115">            __CLR4_4_1w8w8l9ujsb75.R.inc(1218);String[] parts = entry.split(&quot;=&quot;);</span>
+<span class="nc" id="L116">            __CLR4_4_1w8w8l9ujsb75.R.inc(1219);String key = parts[0];</span>
+<span class="nc" id="L117">            __CLR4_4_1w8w8l9ujsb75.R.inc(1220);String value = &quot;&quot;;</span>
+<span class="nc bnc" id="L118" title="All 10 branches missed.">            __CLR4_4_1w8w8l9ujsb75.R.inc(1221);if ((((parts.length == 2)&amp;&amp;(__CLR4_4_1w8w8l9ujsb75.R.iget(1222)!=0|true))||(__CLR4_4_1w8w8l9ujsb75.R.iget(1223)==0&amp;false))) {{</span>
+<span class="nc" id="L119">                __CLR4_4_1w8w8l9ujsb75.R.inc(1224);value = parts[1];</span>
+            }
+<span class="nc" id="L121">            }__CLR4_4_1w8w8l9ujsb75.R.inc(1225);propertyList.put(key, value);</span>
+<span class="nc" id="L122">            __CLR4_4_1w8w8l9ujsb75.R.inc(1226);count++;</span>
+        }
+<span class="nc" id="L124">        }__CLR4_4_1w8w8l9ujsb75.R.inc(1227);String logMsg = &quot;readPropertyFromFile(&quot; + resource + &quot;) &quot;</span>
+                + count + &quot; Properties read.&quot;;
+<span class="nc" id="L126">        __CLR4_4_1w8w8l9ujsb75.R.inc(1228);LOGGER.log(logMsg, LogLevel.DEBUG);</span>
+<span class="nc" id="L127">        __CLR4_4_1w8w8l9ujsb75.R.inc(1229);success = true;</span>
+<span class="nc" id="L128">        __CLR4_4_1w8w8l9ujsb75.R.inc(1230);this.printPropertyList();</span>
+<span class="nc" id="L129">        __CLR4_4_1w8w8l9ujsb75.R.inc(1231);return success;</span>
+<span class="nc" id="L130">    }finally{__CLR4_4_1w8w8l9ujsb75.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L133">    public boolean clear() {try{__CLR4_4_1w8w8l9ujsb75.R.inc(1232);</span>
+<span class="nc" id="L134">        __CLR4_4_1w8w8l9ujsb75.R.inc(1233);boolean success = false;</span>
+<span class="nc bnc" id="L135" title="All 10 branches missed.">        __CLR4_4_1w8w8l9ujsb75.R.inc(1234);if ((((propertyList.isEmpty())&amp;&amp;(__CLR4_4_1w8w8l9ujsb75.R.iget(1235)!=0|true))||(__CLR4_4_1w8w8l9ujsb75.R.iget(1236)==0&amp;false))) {{</span>
+<span class="nc" id="L136">            __CLR4_4_1w8w8l9ujsb75.R.inc(1237);LOGGER.log(&quot;PropertyList is EMPTY, nothing to remove.&quot;, LogLevel.WARN);</span>
+        } }else {{
+<span class="nc" id="L138">            __CLR4_4_1w8w8l9ujsb75.R.inc(1238);propertyList.clear();</span>
+<span class="nc" id="L139">            __CLR4_4_1w8w8l9ujsb75.R.inc(1239);success = true;</span>
+<span class="nc" id="L140">            __CLR4_4_1w8w8l9ujsb75.R.inc(1240);LOGGER.log(&quot;PropertyList cleaned.&quot;, LogLevel.TRACE);</span>
+        }
+<span class="nc" id="L142">        }__CLR4_4_1w8w8l9ujsb75.R.inc(1241);return success;</span>
+<span class="nc" id="L143">    }finally{__CLR4_4_1w8w8l9ujsb75.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L146">    public boolean removeProperty(final String key) {try{__CLR4_4_1w8w8l9ujsb75.R.inc(1242);</span>
+<span class="nc" id="L147">        __CLR4_4_1w8w8l9ujsb75.R.inc(1243);boolean success = false;</span>
+<span class="nc" id="L148">        __CLR4_4_1w8w8l9ujsb75.R.inc(1244);try {</span>
+<span class="nc" id="L149">            __CLR4_4_1w8w8l9ujsb75.R.inc(1245);this.lookupForPropertyKey(key);</span>
+<span class="nc" id="L150">            __CLR4_4_1w8w8l9ujsb75.R.inc(1246);propertyList.remove(key);</span>
+<span class="nc" id="L151">            __CLR4_4_1w8w8l9ujsb75.R.inc(1247);success = true;</span>
+<span class="nc" id="L152">            __CLR4_4_1w8w8l9ujsb75.R.inc(1248);LOGGER.log(key + &quot; successful removed.&quot;, LogLevel.DEBUG);</span>
+<span class="nc" id="L153">        } catch (Exception ex) {</span>
+<span class="nc" id="L154">            __CLR4_4_1w8w8l9ujsb75.R.inc(1249);LOGGER.catchException(ex);</span>
+<span class="nc" id="L155">        }</span>
+<span class="nc" id="L156">        __CLR4_4_1w8w8l9ujsb75.R.inc(1250);return success;</span>
+<span class="nc" id="L157">    }finally{__CLR4_4_1w8w8l9ujsb75.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L160">    public boolean updateProperty(final String key, final String value) {try{__CLR4_4_1w8w8l9ujsb75.R.inc(1251);</span>
+<span class="nc" id="L161">        __CLR4_4_1w8w8l9ujsb75.R.inc(1252);try {</span>
+<span class="nc" id="L162">            __CLR4_4_1w8w8l9ujsb75.R.inc(1253);this.lookupForPropertyKey(key);</span>
+<span class="nc" id="L163">            __CLR4_4_1w8w8l9ujsb75.R.inc(1254);propertyList.put(key, value);</span>
+<span class="nc" id="L164">            __CLR4_4_1w8w8l9ujsb75.R.inc(1255);LOGGER.log(&quot;Entry &quot; + key + &quot; will be updated.&quot;, LogLevel.INFO);</span>
+<span class="nc" id="L165">        } catch (Exception ex) {</span>
+<span class="nc" id="L166">            __CLR4_4_1w8w8l9ujsb75.R.inc(1256);LOGGER.catchException(ex);</span>
+<span class="nc" id="L167">            __CLR4_4_1w8w8l9ujsb75.R.inc(1257);propertyList.put(key, value);</span>
+<span class="nc" id="L168">        }</span>
+<span class="nc" id="L169">        __CLR4_4_1w8w8l9ujsb75.R.inc(1258);return true;</span>
+<span class="nc" id="L170">    }finally{__CLR4_4_1w8w8l9ujsb75.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L173">    public int count() {try{__CLR4_4_1w8w8l9ujsb75.R.inc(1259);</span>
+<span class="nc" id="L174">        __CLR4_4_1w8w8l9ujsb75.R.inc(1260);return propertyList.size();</span>
+<span class="nc" id="L175">    }finally{__CLR4_4_1w8w8l9ujsb75.R.flushNeeded();}}</span>
+
+    @Override
+    public Boolean getPropertyAsBoolean(final String key)
+<span class="nc" id="L179">            throws MisconfigurationException {try{__CLR4_4_1w8w8l9ujsb75.R.inc(1261);</span>
+<span class="nc" id="L180">        __CLR4_4_1w8w8l9ujsb75.R.inc(1262);this.lookupForPropertyKey(key);</span>
+<span class="nc bnc" id="L181" title="All 10 branches missed.">        __CLR4_4_1w8w8l9ujsb75.R.inc(1263);if ((((propertyList.get(key).matches(&quot;true|false|TRUE|FALSE|0&quot;))&amp;&amp;(__CLR4_4_1w8w8l9ujsb75.R.iget(1264)!=0|true))||(__CLR4_4_1w8w8l9ujsb75.R.iget(1265)==0&amp;false))) {{</span>
+<span class="nc" id="L182">            __CLR4_4_1w8w8l9ujsb75.R.inc(1266);return Boolean.parseBoolean(propertyList.get(key));</span>
+<span class="nc bnc" id="L183" title="All 10 branches missed.">        } }else {__CLR4_4_1w8w8l9ujsb75.R.inc(1267);if ((((propertyList.get(key).equals(&quot;1&quot;))&amp;&amp;(__CLR4_4_1w8w8l9ujsb75.R.iget(1268)!=0|true))||(__CLR4_4_1w8w8l9ujsb75.R.iget(1269)==0&amp;false))) {{</span>
+<span class="nc" id="L184">            __CLR4_4_1w8w8l9ujsb75.R.inc(1270);return true;</span>
+        } }else {{
+<span class="nc" id="L186">            __CLR4_4_1w8w8l9ujsb75.R.inc(1271);throw new MisconfigurationException(key + &quot; is not a Boolean value. (&quot;</span>
+<span class="nc" id="L187">                    + propertyList.get(key) + &quot;)&quot;);</span>
+        }
+<span class="nc" id="L189">    }}}finally{__CLR4_4_1w8w8l9ujsb75.R.flushNeeded();}}</span>
+
+    @Override
+    public Double getPropertyAsDouble(final String key)
+<span class="nc" id="L193">            throws MisconfigurationException {try{__CLR4_4_1w8w8l9ujsb75.R.inc(1272);</span>
+<span class="nc" id="L194">        __CLR4_4_1w8w8l9ujsb75.R.inc(1273);this.lookupForPropertyKey(key);</span>
+<span class="nc" id="L195">        __CLR4_4_1w8w8l9ujsb75.R.inc(1274);return Double.parseDouble(propertyList.get(key));</span>
+<span class="nc" id="L196">    }finally{__CLR4_4_1w8w8l9ujsb75.R.flushNeeded();}}</span>
+
+    @Override
+    public Float getPropertyAsFloat(final String key)
+<span class="nc" id="L200">            throws MisconfigurationException {try{__CLR4_4_1w8w8l9ujsb75.R.inc(1275);</span>
+<span class="nc" id="L201">        __CLR4_4_1w8w8l9ujsb75.R.inc(1276);this.lookupForPropertyKey(key);</span>
+<span class="nc" id="L202">        __CLR4_4_1w8w8l9ujsb75.R.inc(1277);return Float.parseFloat(propertyList.get(key));</span>
+<span class="nc" id="L203">    }finally{__CLR4_4_1w8w8l9ujsb75.R.flushNeeded();}}</span>
+
+    @Override
+    public Integer getPropertyAsInt(final String key)
+<span class="nc" id="L207">            throws MisconfigurationException {try{__CLR4_4_1w8w8l9ujsb75.R.inc(1278);</span>
+<span class="nc" id="L208">        __CLR4_4_1w8w8l9ujsb75.R.inc(1279);this.lookupForPropertyKey(key);</span>
+<span class="nc" id="L209">        __CLR4_4_1w8w8l9ujsb75.R.inc(1280);return Integer.parseInt(propertyList.get(key));</span>
+<span class="nc" id="L210">    }finally{__CLR4_4_1w8w8l9ujsb75.R.flushNeeded();}}</span>
+
+    @Override
+    public String getPropertyAsString(final String key)
+<span class="nc" id="L214">            throws MisconfigurationException {try{__CLR4_4_1w8w8l9ujsb75.R.inc(1281);</span>
+<span class="nc" id="L215">        __CLR4_4_1w8w8l9ujsb75.R.inc(1282);this.lookupForPropertyKey(key);</span>
+<span class="nc" id="L216">        __CLR4_4_1w8w8l9ujsb75.R.inc(1283);return propertyList.get(key);</span>
+<span class="nc" id="L217">    }finally{__CLR4_4_1w8w8l9ujsb75.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L220">    public Map&lt;String, String&gt; getPropertyList() {try{__CLR4_4_1w8w8l9ujsb75.R.inc(1284);</span>
+<span class="nc" id="L221">        __CLR4_4_1w8w8l9ujsb75.R.inc(1285);return Map.copyOf(propertyList);</span>
+<span class="nc" id="L222">    }finally{__CLR4_4_1w8w8l9ujsb75.R.flushNeeded();}}</span>
+
+<span class="nc" id="L224">    private void printPropertyList() {try{__CLR4_4_1w8w8l9ujsb75.R.inc(1286);</span>
+<span class="nc" id="L225">        __CLR4_4_1w8w8l9ujsb75.R.inc(1287);LOGGER.log(propertyList.toString(), LogLevel.TRACE);</span>
+<span class="nc" id="L226">    }finally{__CLR4_4_1w8w8l9ujsb75.R.flushNeeded();}}</span>
+
+    private boolean lookupForPropertyKey(final String key)
+<span class="nc" id="L229">            throws MisconfigurationException {try{__CLR4_4_1w8w8l9ujsb75.R.inc(1288);</span>
+<span class="nc" id="L230">        __CLR4_4_1w8w8l9ujsb75.R.inc(1289);boolean success = false;</span>
+<span class="nc bnc" id="L231" title="All 10 branches missed.">        __CLR4_4_1w8w8l9ujsb75.R.inc(1290);if ((((propertyList.containsKey(key))&amp;&amp;(__CLR4_4_1w8w8l9ujsb75.R.iget(1291)!=0|true))||(__CLR4_4_1w8w8l9ujsb75.R.iget(1292)==0&amp;false))) {{</span>
+<span class="nc" id="L232">            __CLR4_4_1w8w8l9ujsb75.R.inc(1293);success = true;</span>
+        } }else {{
+<span class="nc" id="L234">            __CLR4_4_1w8w8l9ujsb75.R.inc(1294);LOGGER.log(&quot;Property Entry &quot; + key + &quot; don't exist.&quot;, LogLevel.WARN);</span>
+<span class="nc" id="L235">            __CLR4_4_1w8w8l9ujsb75.R.inc(1295);throw new MisconfigurationException(</span>
+                    &quot;Configuration entry in property file not found.&quot;);
+        }
+<span class="nc" id="L238">        }__CLR4_4_1w8w8l9ujsb75.R.inc(1296);return success;</span>
+<span class="nc" id="L239">    }finally{__CLR4_4_1w8w8l9ujsb75.R.flushNeeded();}}</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>

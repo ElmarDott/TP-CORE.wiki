@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>Version.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">CORE</a> &gt; <a href="index.source.html" class="el_package">org.europa.together.domain</a> &gt; <span class="el_source">Version.java</span></div><h1>Version.java</h1><pre class="source lang-java linenums">/* $$ This file has been instrumented by Clover 4.4.1#2019101123313948 $$ */package org.europa.together.domain;
+
+import java.util.Objects;
+import org.europa.together.application.LogbackLogger;
+import org.europa.together.business.Logger;
+import org.europa.together.exceptions.MisconfigurationException;
+import org.europa.together.utils.StringUtils;
+import org.europa.together.utils.Validator;
+
+/**
+ * Data class for program version numbers, based on semantic versioning. This
+ * implementation allwos to compare and sort version numbers.&lt;br&gt;
+ * Pattern: Major.Minor.Patch-Label (Patch and Label are optional)&lt;br&gt;
+ * &lt;code&gt;
+ *  true:  equals(1.2.3-SNAPSHOT : 1.2.3-SNAPSHOT);
+ *  true:  equals(1.2.3-LABLE : 1.2.3-SNAPSHOT);
+ *  true:  equals(1.0 : 1.0.0);
+ *  false: equals(1.0 : 1.0.1);
+ *  false: equals(1.0-LABEL : 1.0);
+ *  A greater B: compareTo(2.0 : 1.0);
+ *  A greater B: compareTo(1.1 : 1.0);
+ *  A greater B: compareTo(1.0.1 : 1.0.0);
+ *  A greater B: compareTo(2.1 : 1.1);
+ *  A equal B:   compareTo(2.1.1 : 2.1.1-SNAPSHOT);
+ * &lt;/code&gt; The only recomennded label is SNAPSHOT, because labels are not part
+ * of comparing.
+ *
+ * &lt;b&gt;Definition:&lt;/b&gt;&lt;br&gt;
+ * A version of a software artifact is always uniqe. Artifacts can have
+ * different versions (1:n relation). That means when an artifact a exist two
+ * times and both are not identical, the first artifact has a different version
+ * than the second artifact. Both artifacts can not have the same version. If
+ * both artifacts with the same name have the same version it is impossible to
+ * distinguish them.
+ */
+<span class="nc bnc" id="L36" title="All 4 branches missed.">public class Version implements Comparable&lt;Version&gt; {public static class __CLR4_4_11iy1iyl9ujsbar{public static com_atlassian_clover.CoverageRecorder R;public static com_atlassian_clover.CloverProfile[] profiles = { };@java.lang.SuppressWarnings(&quot;unchecked&quot;) public static &lt;I, T extends I&gt; I lambdaInc(final int i,final T l,final int si){java.lang.reflect.InvocationHandler h=new java.lang.reflect.InvocationHandler(){public java.lang.Object invoke(java.lang.Object p,java.lang.reflect.Method m,java.lang.Object[] a) throws Throwable{R.inc(i);R.inc(si);try{return m.invoke(l,a);}catch(java.lang.reflect.InvocationTargetException e){throw e.getCause()!=null?e.getCause():new RuntimeException(&quot;Clover failed to invoke instrumented lambda&quot;,e);}}};return (I)java.lang.reflect.Proxy.newProxyInstance(l.getClass().getClassLoader(),l.getClass().getInterfaces(),h);}static{com_atlassian_clover.CoverageRecorder _R=null;try{com_atlassian_clover.CloverVersionInfo.An_old_version_of_clover_is_on_your_compilation_classpath___Please_remove___Required_version_is___4_4_1();if(2019101123313948L!=com_atlassian_clover.CloverVersionInfo.getBuildStamp()){com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: The Clover version used in instrumentation does not match the runtime version. You need to run instrumented classes against the same version of Clover that you instrumented with.&quot;);com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: Instr=4.4.1#2019101123313948,Runtime=&quot;+com_atlassian_clover.CloverVersionInfo.getReleaseNum()+&quot;#&quot;+com_atlassian_clover.CloverVersionInfo.getBuildStamp());}R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getRecorder(&quot;\u002f\u006d\u0065\u0064\u0069\u0061\u002f\u0076\u0065\u0072\u0061\u0063\u0072\u0079\u0070\u0074\u0031\u002f\u0077\u006f\u0072\u006b\u0073\u0070\u0061\u0063\u0065\u002f\u0074\u006f\u0067\u0065\u0074\u0068\u0065\u0072\u0050\u006c\u0061\u0074\u0066\u006f\u0072\u006d\u002f\u006d\u006f\u0064\u0075\u006c\u0065\u0073\u002f\u0063\u006f\u0072\u0065\u002f\u0074\u0061\u0072\u0067\u0065\u0074\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002e\u0064\u0062&quot;,1667085705729L,8589935092L,2081,profiles,new java.lang.String[]{&quot;clover.distributed.coverage&quot;,null});}catch(java.lang.SecurityException e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because it has insufficient security privileges. Please consult the Clover documentation on the security policy file changes required. (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.NoClassDefFoundError e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised. Are you sure you have Clover in the runtime classpath? (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.Throwable t){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because of an unexpected error. (&quot;+t.getClass()+&quot;:&quot;+t.getMessage()+&quot;)&quot;);}R=_R;}}public static final com_atlassian_clover.TestNameSniffer __CLR4_4_1_TEST_NAME_SNIFFER=com_atlassian_clover.TestNameSniffer.NULL_INSTANCE;</span>
+
+<span class="nc" id="L38">    private static final Logger LOGGER = new LogbackLogger(Version.class);</span>
+
+<span class="nc" id="L40">    private int major = -1;</span>
+<span class="nc" id="L41">    private int minor = -1;</span>
+<span class="nc" id="L42">    private int patch = -1;</span>
+<span class="nc" id="L43">    private String label = &quot;&quot;;</span>
+
+    /**
+     * Constructor.
+     *
+     * @param version as String
+     * @throws org.europa.together.exceptions.MisconfigurationException
+     */
+    public Version(final String version)
+<span class="nc" id="L52">            throws MisconfigurationException {try{__CLR4_4_11iy1iyl9ujsbar.R.inc(1978);</span>
+<span class="nc bnc" id="L53" title="All 10 branches missed.">        __CLR4_4_11iy1iyl9ujsbar.R.inc(1979);if ((((!Validator.validate(version, Validator.SEMANTIC_VERSION_NUMBER))&amp;&amp;(__CLR4_4_11iy1iyl9ujsbar.R.iget(1980)!=0|true))||(__CLR4_4_11iy1iyl9ujsbar.R.iget(1981)==0&amp;false))) {{</span>
+<span class="nc" id="L54">            __CLR4_4_11iy1iyl9ujsbar.R.inc(1982);String msg = &quot;The version number &quot; + version</span>
+                    + &quot; do not match the Pattern: [1].[2].[3]-[LABEL].&quot;;
+<span class="nc" id="L56">            __CLR4_4_11iy1iyl9ujsbar.R.inc(1983);throw new MisconfigurationException(msg);</span>
+        }
+<span class="nc" id="L58">        }__CLR4_4_11iy1iyl9ujsbar.R.inc(1984);String[] fragments = version.split(&quot;\\.&quot;);</span>
+<span class="nc" id="L59">        __CLR4_4_11iy1iyl9ujsbar.R.inc(1985);LOGGER.log(&quot;Fragments: &quot; + fragments.length, LogLevel.DEBUG);</span>
+
+<span class="nc" id="L61">        __CLR4_4_11iy1iyl9ujsbar.R.inc(1986);major = Integer.parseInt(fragments[0]);</span>
+<span class="nc bnc" id="L62" title="All 10 branches missed.">        __CLR4_4_11iy1iyl9ujsbar.R.inc(1987);if ((((fragments.length &gt; 1)&amp;&amp;(__CLR4_4_11iy1iyl9ujsbar.R.iget(1988)!=0|true))||(__CLR4_4_11iy1iyl9ujsbar.R.iget(1989)==0&amp;false))) {{</span>
+<span class="nc bnc" id="L63" title="All 10 branches missed.">            __CLR4_4_11iy1iyl9ujsbar.R.inc(1990);if ((((!fragments[1].contains(&quot;-&quot;))&amp;&amp;(__CLR4_4_11iy1iyl9ujsbar.R.iget(1991)!=0|true))||(__CLR4_4_11iy1iyl9ujsbar.R.iget(1992)==0&amp;false))) {{</span>
+<span class="nc" id="L64">                __CLR4_4_11iy1iyl9ujsbar.R.inc(1993);minor = Integer.parseInt(fragments[1]);</span>
+            } }else {{
+<span class="nc" id="L66">                __CLR4_4_11iy1iyl9ujsbar.R.inc(1994);LOGGER.log(&quot;Lable after minor.&quot;, LogLevel.DEBUG);</span>
+<span class="nc" id="L67">                __CLR4_4_11iy1iyl9ujsbar.R.inc(1995);String[] optional = fragments[1].split(&quot;-&quot;);</span>
+<span class="nc" id="L68">                __CLR4_4_11iy1iyl9ujsbar.R.inc(1996);minor = Integer.parseInt(optional[0]);</span>
+<span class="nc" id="L69">                __CLR4_4_11iy1iyl9ujsbar.R.inc(1997);label = optional[1];</span>
+            }
+        }}
+<span class="nc bnc" id="L72" title="All 10 branches missed.">        }__CLR4_4_11iy1iyl9ujsbar.R.inc(1998);if ((((fragments.length &gt; 2)&amp;&amp;(__CLR4_4_11iy1iyl9ujsbar.R.iget(1999)!=0|true))||(__CLR4_4_11iy1iyl9ujsbar.R.iget(2000)==0&amp;false))) {{</span>
+<span class="nc" id="L73">            __CLR4_4_11iy1iyl9ujsbar.R.inc(2001);String[] optional = fragments[2].split(&quot;-&quot;);</span>
+
+<span class="nc" id="L75">            __CLR4_4_11iy1iyl9ujsbar.R.inc(2002);patch = Integer.parseInt(optional[0]);</span>
+<span class="nc bnc" id="L76" title="All 10 branches missed.">            __CLR4_4_11iy1iyl9ujsbar.R.inc(2003);if ((((optional.length == 2)&amp;&amp;(__CLR4_4_11iy1iyl9ujsbar.R.iget(2004)!=0|true))||(__CLR4_4_11iy1iyl9ujsbar.R.iget(2005)==0&amp;false))) {{ //prevent index out of bound exception</span>
+<span class="nc" id="L77">                __CLR4_4_11iy1iyl9ujsbar.R.inc(2006);label = optional[1];</span>
+            }
+        }}
+<span class="nc" id="L80">        }__CLR4_4_11iy1iyl9ujsbar.R.inc(2007);LOGGER.log(&quot;Version: &quot; + toString(), LogLevel.DEBUG);</span>
+<span class="nc" id="L81">    }finally{__CLR4_4_11iy1iyl9ujsbar.R.flushNeeded();}}</span>
+
+    //&lt;editor-fold defaultstate=&quot;collapsed&quot; desc=&quot;Getter / Setter&quot;&gt;
+    /**
+     * Return the Major section of a version number as int. MANDANTORY.
+     *
+     * @return Major as int
+     */
+<span class="nc" id="L89">    public int getMajor() {try{__CLR4_4_11iy1iyl9ujsbar.R.inc(2008);</span>
+<span class="nc" id="L90">        __CLR4_4_11iy1iyl9ujsbar.R.inc(2009);return major;</span>
+<span class="nc" id="L91">    }finally{__CLR4_4_11iy1iyl9ujsbar.R.flushNeeded();}}</span>
+
+    /**
+     * Return the Minor section of a version number as int. MANDANTORY.
+     *
+     * @return Minor as int
+     */
+<span class="nc" id="L98">    public int getMinor() {try{__CLR4_4_11iy1iyl9ujsbar.R.inc(2010);</span>
+<span class="nc" id="L99">        __CLR4_4_11iy1iyl9ujsbar.R.inc(2011);return minor;</span>
+<span class="nc" id="L100">    }finally{__CLR4_4_11iy1iyl9ujsbar.R.flushNeeded();}}</span>
+
+    /**
+     * Return the Patch level section of a version number as int. OPTIONAL. If
+     * the patch level not exist the method return -1.
+     *
+     * @return Patch as int
+     */
+<span class="nc" id="L108">    public int getPatch() {try{__CLR4_4_11iy1iyl9ujsbar.R.inc(2012);</span>
+<span class="nc" id="L109">        __CLR4_4_11iy1iyl9ujsbar.R.inc(2013);return patch;</span>
+<span class="nc" id="L110">    }finally{__CLR4_4_11iy1iyl9ujsbar.R.flushNeeded();}}</span>
+
+    /**
+     * Return the Label section of a version number as String. OPTIONAL. If the
+     * label not exist the method return an empty String.
+     *
+     * @return Label as String
+     */
+<span class="nc" id="L118">    public String getLabel() {try{__CLR4_4_11iy1iyl9ujsbar.R.inc(2014);</span>
+<span class="nc" id="L119">        __CLR4_4_11iy1iyl9ujsbar.R.inc(2015);return label;</span>
+<span class="nc" id="L120">    }finally{__CLR4_4_11iy1iyl9ujsbar.R.flushNeeded();}}</span>
+
+    /**
+     * Return the whole version number as String.
+     *
+     * @return version as String
+     */
+<span class="nc" id="L127">    public String getVersion() {try{__CLR4_4_11iy1iyl9ujsbar.R.inc(2016);</span>
+<span class="nc" id="L128">        __CLR4_4_11iy1iyl9ujsbar.R.inc(2017);String version = Integer.toString(major);</span>
+<span class="nc bnc" id="L129" title="All 10 branches missed.">        __CLR4_4_11iy1iyl9ujsbar.R.inc(2018);if ((((minor != -1)&amp;&amp;(__CLR4_4_11iy1iyl9ujsbar.R.iget(2019)!=0|true))||(__CLR4_4_11iy1iyl9ujsbar.R.iget(2020)==0&amp;false))) {{</span>
+<span class="nc" id="L130">            __CLR4_4_11iy1iyl9ujsbar.R.inc(2021);version = version + &quot;.&quot; + minor;</span>
+        }
+<span class="nc bnc" id="L132" title="All 10 branches missed.">        }__CLR4_4_11iy1iyl9ujsbar.R.inc(2022);if ((((patch != -1)&amp;&amp;(__CLR4_4_11iy1iyl9ujsbar.R.iget(2023)!=0|true))||(__CLR4_4_11iy1iyl9ujsbar.R.iget(2024)==0&amp;false))) {{</span>
+<span class="nc" id="L133">            __CLR4_4_11iy1iyl9ujsbar.R.inc(2025);version = version + &quot;.&quot; + patch;</span>
+        }
+<span class="nc bnc" id="L135" title="All 10 branches missed.">        }__CLR4_4_11iy1iyl9ujsbar.R.inc(2026);if ((((!StringUtils.isEmpty(label))&amp;&amp;(__CLR4_4_11iy1iyl9ujsbar.R.iget(2027)!=0|true))||(__CLR4_4_11iy1iyl9ujsbar.R.iget(2028)==0&amp;false))) {{</span>
+<span class="nc" id="L136">            __CLR4_4_11iy1iyl9ujsbar.R.inc(2029);version = version + &quot;-&quot; + label;</span>
+        }
+<span class="nc" id="L138">        }__CLR4_4_11iy1iyl9ujsbar.R.inc(2030);return version;</span>
+<span class="nc" id="L139">    }finally{__CLR4_4_11iy1iyl9ujsbar.R.flushNeeded();}}</span>
+    //&lt;/editor-fold&gt;
+
+    @Override
+<span class="nc" id="L143">    public int compareTo(final Version o) {try{__CLR4_4_11iy1iyl9ujsbar.R.inc(2031);</span>
+        // -1:smaller | 0:equal | 1:greater
+<span class="nc" id="L145">        __CLR4_4_11iy1iyl9ujsbar.R.inc(2032);int compare;</span>
+<span class="nc bnc" id="L146" title="All 10 branches missed.">        __CLR4_4_11iy1iyl9ujsbar.R.inc(2033);if ((((this.major &gt; o.major)&amp;&amp;(__CLR4_4_11iy1iyl9ujsbar.R.iget(2034)!=0|true))||(__CLR4_4_11iy1iyl9ujsbar.R.iget(2035)==0&amp;false))) {{</span>
+<span class="nc" id="L147">            __CLR4_4_11iy1iyl9ujsbar.R.inc(2036);compare = 1;</span>
+<span class="nc bnc" id="L148" title="All 10 branches missed.">        } }else {__CLR4_4_11iy1iyl9ujsbar.R.inc(2037);if ((((this.major &lt; o.major)&amp;&amp;(__CLR4_4_11iy1iyl9ujsbar.R.iget(2038)!=0|true))||(__CLR4_4_11iy1iyl9ujsbar.R.iget(2039)==0&amp;false))) {{</span>
+<span class="nc" id="L149">            __CLR4_4_11iy1iyl9ujsbar.R.inc(2040);compare = -1;</span>
+        } }else {{
+<span class="nc bnc" id="L151" title="All 10 branches missed.">            __CLR4_4_11iy1iyl9ujsbar.R.inc(2041);if ((((this.minor &gt; o.minor)&amp;&amp;(__CLR4_4_11iy1iyl9ujsbar.R.iget(2042)!=0|true))||(__CLR4_4_11iy1iyl9ujsbar.R.iget(2043)==0&amp;false))) {{</span>
+<span class="nc" id="L152">                __CLR4_4_11iy1iyl9ujsbar.R.inc(2044);compare = 1;</span>
+<span class="nc bnc" id="L153" title="All 10 branches missed.">            } }else {__CLR4_4_11iy1iyl9ujsbar.R.inc(2045);if ((((this.minor &lt; o.minor)&amp;&amp;(__CLR4_4_11iy1iyl9ujsbar.R.iget(2046)!=0|true))||(__CLR4_4_11iy1iyl9ujsbar.R.iget(2047)==0&amp;false))) {{</span>
+<span class="nc" id="L154">                __CLR4_4_11iy1iyl9ujsbar.R.inc(2048);compare = -1;</span>
+            } }else {{
+
+<span class="nc bnc" id="L157" title="All 10 branches missed.">                __CLR4_4_11iy1iyl9ujsbar.R.inc(2049);if ((((this.patch &gt; o.patch)&amp;&amp;(__CLR4_4_11iy1iyl9ujsbar.R.iget(2050)!=0|true))||(__CLR4_4_11iy1iyl9ujsbar.R.iget(2051)==0&amp;false))) {{</span>
+<span class="nc" id="L158">                    __CLR4_4_11iy1iyl9ujsbar.R.inc(2052);compare = 1;</span>
+<span class="nc bnc" id="L159" title="All 10 branches missed.">                } }else {__CLR4_4_11iy1iyl9ujsbar.R.inc(2053);if ((((this.patch &lt; o.patch)&amp;&amp;(__CLR4_4_11iy1iyl9ujsbar.R.iget(2054)!=0|true))||(__CLR4_4_11iy1iyl9ujsbar.R.iget(2055)==0&amp;false))) {{</span>
+<span class="nc" id="L160">                    __CLR4_4_11iy1iyl9ujsbar.R.inc(2056);compare = -1;</span>
+                } }else {{
+<span class="nc" id="L162">                    __CLR4_4_11iy1iyl9ujsbar.R.inc(2057);compare = 0;</span>
+                }
+            }}}
+        }}}
+<span class="nc" id="L166">        }}__CLR4_4_11iy1iyl9ujsbar.R.inc(2058);return compare;</span>
+<span class="nc" id="L167">    }finally{__CLR4_4_11iy1iyl9ujsbar.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L170">    public boolean equals(final Object object) {try{__CLR4_4_11iy1iyl9ujsbar.R.inc(2059);</span>
+<span class="nc" id="L171">        __CLR4_4_11iy1iyl9ujsbar.R.inc(2060);boolean success = false;</span>
+<span class="nc bnc" id="L172" title="All 12 branches missed.">        __CLR4_4_11iy1iyl9ujsbar.R.inc(2061);if ((((object != null &amp;&amp; object instanceof Version)&amp;&amp;(__CLR4_4_11iy1iyl9ujsbar.R.iget(2062)!=0|true))||(__CLR4_4_11iy1iyl9ujsbar.R.iget(2063)==0&amp;false))) {{</span>
+<span class="nc bnc" id="L173" title="All 10 branches missed.">            __CLR4_4_11iy1iyl9ujsbar.R.inc(2064);if ((((this == object)&amp;&amp;(__CLR4_4_11iy1iyl9ujsbar.R.iget(2065)!=0|true))||(__CLR4_4_11iy1iyl9ujsbar.R.iget(2066)==0&amp;false))) {{</span>
+<span class="nc" id="L174">                __CLR4_4_11iy1iyl9ujsbar.R.inc(2067);success = true;</span>
+            } }else {{
+<span class="nc" id="L176">                __CLR4_4_11iy1iyl9ujsbar.R.inc(2068);final Version other = (Version) object;</span>
+<span class="nc bnc" id="L177" title="All 2 branches missed.">                __CLR4_4_11iy1iyl9ujsbar.R.inc(2069);if ((((Objects.equals(this.major, other.major)</span>
+<span class="nc bnc" id="L178" title="All 10 branches missed.">                        &amp;&amp; Objects.equals(this.minor, other.minor)</span>
+                        &amp;&amp; ((this.patch == -1 || this.patch == 0)
+                        &amp;&amp; (other.patch == -1 || other.patch == 0)
+<span class="nc bnc" id="L181" title="All 10 branches missed.">                        || Objects.equals(this.patch, other.patch)))&amp;&amp;(__CLR4_4_11iy1iyl9ujsbar.R.iget(2070)!=0|true))||(__CLR4_4_11iy1iyl9ujsbar.R.iget(2071)==0&amp;false))) {{</span>
+<span class="nc" id="L182">                    __CLR4_4_11iy1iyl9ujsbar.R.inc(2072);success = true;</span>
+                }
+            }}
+        }}
+<span class="nc" id="L186">        }__CLR4_4_11iy1iyl9ujsbar.R.inc(2073);return success;</span>
+<span class="nc" id="L187">    }finally{__CLR4_4_11iy1iyl9ujsbar.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L190">    public int hashCode() {try{__CLR4_4_11iy1iyl9ujsbar.R.inc(2074);</span>
+<span class="nc" id="L191">        __CLR4_4_11iy1iyl9ujsbar.R.inc(2075);int hash = Objects.hashCode(this.major);</span>
+<span class="nc" id="L192">        __CLR4_4_11iy1iyl9ujsbar.R.inc(2076);hash += Objects.hashCode(this.minor);</span>
+<span class="nc" id="L193">        __CLR4_4_11iy1iyl9ujsbar.R.inc(2077);hash += Objects.hashCode(this.patch);</span>
+<span class="nc" id="L194">        __CLR4_4_11iy1iyl9ujsbar.R.inc(2078);return hash;</span>
+<span class="nc" id="L195">    }finally{__CLR4_4_11iy1iyl9ujsbar.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L198">    public String toString() {try{__CLR4_4_11iy1iyl9ujsbar.R.inc(2079);</span>
+<span class="nc" id="L199">        __CLR4_4_11iy1iyl9ujsbar.R.inc(2080);return &quot;Version{&quot; + getVersion() + &quot;}&quot;;</span>
+<span class="nc" id="L200">    }finally{__CLR4_4_11iy1iyl9ujsbar.R.flushNeeded();}}</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>

@@ -1,0 +1,1 @@
+jgivenReport.setMetaData({"created":"Oct 29, 2022, 6:20:01 PM","version":"1.2.4-a40a80ce","title":"together Platform [Module:core] - JGiven Behavior Driven Design Report (BDD)","data":["data0.js"],"showThumbnails":true} );

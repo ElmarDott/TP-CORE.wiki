@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>JakartaMailClient.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">CORE</a> &gt; <a href="index.source.html" class="el_package">org.europa.together.application</a> &gt; <span class="el_source">JakartaMailClient.java</span></div><h1>JakartaMailClient.java</h1><pre class="source lang-java linenums">/* $$ This file has been instrumented by Clover 4.4.1#2019101123313948 $$ */package org.europa.together.application;
+
+import jakarta.activation.DataHandler;
+import jakarta.activation.DataSource;
+import jakarta.mail.MessagingException;
+import jakarta.mail.Multipart;
+import jakarta.mail.NoSuchProviderException;
+import jakarta.mail.PasswordAuthentication;
+import jakarta.mail.Session;
+import jakarta.mail.internet.InternetAddress;
+import jakarta.mail.internet.MimeBodyPart;
+import jakarta.mail.internet.MimeMessage;
+import jakarta.mail.internet.MimeMultipart;
+import java.io.IOException;
+import java.util.Date;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Properties;
+import jakarta.activation.FileDataSource;
+import org.europa.together.business.ConfigurationDAO;
+import org.europa.together.business.CryptoTools;
+import org.europa.together.business.Logger;
+import org.europa.together.business.MailClient;
+import org.europa.together.business.PropertyReader;
+import org.europa.together.domain.ConfigurationDO;
+import org.europa.together.domain.HashAlgorithm;
+import org.europa.together.domain.LogLevel;
+import org.europa.together.domain.Mail;
+import org.europa.together.utils.Constraints;
+import org.europa.together.utils.StringUtils;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Repository;
+
+/**
+ * Implementation of a simple SMTP Mailer.
+ */
+@Repository
+<span class="nc bnc" id="L39" title="All 4 branches missed.">public class JakartaMailClient implements MailClient {public static class __CLR4_4_1ckckl9ujsb5e{public static com_atlassian_clover.CoverageRecorder R;public static com_atlassian_clover.CloverProfile[] profiles = { };@java.lang.SuppressWarnings(&quot;unchecked&quot;) public static &lt;I, T extends I&gt; I lambdaInc(final int i,final T l,final int si){java.lang.reflect.InvocationHandler h=new java.lang.reflect.InvocationHandler(){public java.lang.Object invoke(java.lang.Object p,java.lang.reflect.Method m,java.lang.Object[] a) throws Throwable{R.inc(i);R.inc(si);try{return m.invoke(l,a);}catch(java.lang.reflect.InvocationTargetException e){throw e.getCause()!=null?e.getCause():new RuntimeException(&quot;Clover failed to invoke instrumented lambda&quot;,e);}}};return (I)java.lang.reflect.Proxy.newProxyInstance(l.getClass().getClassLoader(),l.getClass().getInterfaces(),h);}static{com_atlassian_clover.CoverageRecorder _R=null;try{com_atlassian_clover.CloverVersionInfo.An_old_version_of_clover_is_on_your_compilation_classpath___Please_remove___Required_version_is___4_4_1();if(2019101123313948L!=com_atlassian_clover.CloverVersionInfo.getBuildStamp()){com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: The Clover version used in instrumentation does not match the runtime version. You need to run instrumented classes against the same version of Clover that you instrumented with.&quot;);com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: Instr=4.4.1#2019101123313948,Runtime=&quot;+com_atlassian_clover.CloverVersionInfo.getReleaseNum()+&quot;#&quot;+com_atlassian_clover.CloverVersionInfo.getBuildStamp());}R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getRecorder(&quot;\u002f\u006d\u0065\u0064\u0069\u0061\u002f\u0076\u0065\u0072\u0061\u0063\u0072\u0079\u0070\u0074\u0031\u002f\u0077\u006f\u0072\u006b\u0073\u0070\u0061\u0063\u0065\u002f\u0074\u006f\u0067\u0065\u0074\u0068\u0065\u0072\u0050\u006c\u0061\u0074\u0066\u006f\u0072\u006d\u002f\u006d\u006f\u0064\u0075\u006c\u0065\u0073\u002f\u0063\u006f\u0072\u0065\u002f\u0074\u0061\u0072\u0067\u0065\u0074\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002e\u0064\u0062&quot;,1667085705729L,8589935092L,609,profiles,new java.lang.String[]{&quot;clover.distributed.coverage&quot;,null});}catch(java.lang.SecurityException e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because it has insufficient security privileges. Please consult the Clover documentation on the security policy file changes required. (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.NoClassDefFoundError e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised. Are you sure you have Clover in the runtime classpath? (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.Throwable t){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because of an unexpected error. (&quot;+t.getClass()+&quot;:&quot;+t.getMessage()+&quot;)&quot;);}R=_R;}}public static final com_atlassian_clover.TestNameSniffer __CLR4_4_1_TEST_NAME_SNIFFER=com_atlassian_clover.TestNameSniffer.NULL_INSTANCE;</span>
+
+    private static final long serialVersionUID = 6L;
+<span class="nc" id="L42">    private static final Logger LOGGER = new LogbackLogger(JakartaMailClient.class);</span>
+
+    @Autowired
+    private ConfigurationDAO configurationDAO;
+    @Autowired
+    private CryptoTools cryptoTools;
+    @Autowired
+    private PropertyReader propertyReader;
+
+    private Map&lt;String, String&gt; configuration;
+    private MimeMessage message;
+    private Mail email;
+    private int configMaximumMailBulk;
+    private long configCountWaitTime;
+
+    /**
+     * Constructor.
+     */
+<span class="nc" id="L60">    public JakartaMailClient() {try{__CLR4_4_1ckckl9ujsb5e.R.inc(452);</span>
+<span class="nc" id="L61">        __CLR4_4_1ckckl9ujsb5e.R.inc(453);initConfig();</span>
+<span class="nc" id="L62">        __CLR4_4_1ckckl9ujsb5e.R.inc(454);configMaximumMailBulk = -1;</span>
+<span class="nc" id="L63">        __CLR4_4_1ckckl9ujsb5e.R.inc(455);configCountWaitTime = -1;</span>
+<span class="nc" id="L64">        __CLR4_4_1ckckl9ujsb5e.R.inc(456);LOGGER.log(&quot;instance class&quot;, LogLevel.INFO);</span>
+<span class="nc" id="L65">    }finally{__CLR4_4_1ckckl9ujsb5e.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L68">    public Map&lt;String, String&gt; getDebugActiveConfiguration() {try{__CLR4_4_1ckckl9ujsb5e.R.inc(457);</span>
+<span class="nc" id="L69">        __CLR4_4_1ckckl9ujsb5e.R.inc(458);return Map.copyOf(configuration);</span>
+<span class="nc" id="L70">    }finally{__CLR4_4_1ckckl9ujsb5e.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L73">    public void clearConfiguration() {try{__CLR4_4_1ckckl9ujsb5e.R.inc(459);</span>
+<span class="nc" id="L74">        __CLR4_4_1ckckl9ujsb5e.R.inc(460);configuration.clear();</span>
+<span class="nc" id="L75">    }finally{__CLR4_4_1ckckl9ujsb5e.R.flushNeeded();}}</span>
+
+    @Override
+    public boolean loadConfigurationFromProperties(final String resource)
+<span class="nc" id="L79">            throws IOException {try{__CLR4_4_1ckckl9ujsb5e.R.inc(461);</span>
+<span class="nc" id="L80">        __CLR4_4_1ckckl9ujsb5e.R.inc(462);boolean success = true;</span>
+<span class="nc" id="L81">        __CLR4_4_1ckckl9ujsb5e.R.inc(463);Map&lt;String, String&gt; properties = new HashMap&lt;&gt;();</span>
+<span class="nc" id="L82">        __CLR4_4_1ckckl9ujsb5e.R.inc(464);try {</span>
+<span class="nc" id="L83">            __CLR4_4_1ckckl9ujsb5e.R.inc(465);propertyReader.appendPropertiesFromClasspath(resource);</span>
+<span class="nc" id="L84">            __CLR4_4_1ckckl9ujsb5e.R.inc(466);properties = propertyReader.getPropertyList();</span>
+<span class="nc" id="L85">        } catch (Exception ex) {</span>
+<span class="nc" id="L86">            __CLR4_4_1ckckl9ujsb5e.R.inc(467);success = false;</span>
+<span class="nc" id="L87">            __CLR4_4_1ckckl9ujsb5e.R.inc(468);LOGGER.catchException(ex);</span>
+<span class="nc" id="L88">        }</span>
+
+<span class="nc" id="L90">        __CLR4_4_1ckckl9ujsb5e.R.inc(469);try {</span>
+<span class="nc" id="L91">            __CLR4_4_1ckckl9ujsb5e.R.inc(470);propertyReader.appendPropertiesFromFile(resource);</span>
+<span class="nc" id="L92">            __CLR4_4_1ckckl9ujsb5e.R.inc(471);properties = propertyReader.getPropertyList();</span>
+<span class="nc" id="L93">        } catch (Exception ex) {</span>
+<span class="nc" id="L94">            __CLR4_4_1ckckl9ujsb5e.R.inc(472);success = false;</span>
+<span class="nc" id="L95">            __CLR4_4_1ckckl9ujsb5e.R.inc(473);LOGGER.catchException(ex);</span>
+<span class="nc" id="L96">        }</span>
+
+<span class="nc bnc" id="L98" title="All 10 branches missed.">        __CLR4_4_1ckckl9ujsb5e.R.inc(474);if ((((!properties.isEmpty())&amp;&amp;(__CLR4_4_1ckckl9ujsb5e.R.iget(475)!=0|true))||(__CLR4_4_1ckckl9ujsb5e.R.iget(476)==0&amp;false))) {{</span>
+<span class="nc" id="L99">            __CLR4_4_1ckckl9ujsb5e.R.inc(477);configuration.putAll(properties);</span>
+        } }else {{
+<span class="nc" id="L101">            __CLR4_4_1ckckl9ujsb5e.R.inc(478);success = false;</span>
+<span class="nc" id="L102">            __CLR4_4_1ckckl9ujsb5e.R.inc(479);throw new IOException(&quot;Could not load &quot; + resource + &quot; from file system or classpath.&quot;);</span>
+        }
+<span class="nc" id="L104">        }__CLR4_4_1ckckl9ujsb5e.R.inc(480);return success;</span>
+<span class="nc" id="L105">    }finally{__CLR4_4_1ckckl9ujsb5e.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L108">    public boolean loadConfigurationFromDatabase() {try{__CLR4_4_1ckckl9ujsb5e.R.inc(481);</span>
+<span class="nc" id="L109">        __CLR4_4_1ckckl9ujsb5e.R.inc(482);boolean success = false;</span>
+<span class="nc" id="L110">        __CLR4_4_1ckckl9ujsb5e.R.inc(483);LOGGER.log(&quot;Load all configuration sets of: &quot; + CONFIG_SET</span>
+                + &quot; - Version: &quot; + CONFIG_VERSION
+                + &quot; - Module: &quot; + Constraints.MODULE_NAME, LogLevel.DEBUG);
+<span class="nc" id="L113">        __CLR4_4_1ckckl9ujsb5e.R.inc(484);List&lt;ConfigurationDO&gt; configurationEntries</span>
+<span class="nc" id="L114">                = configurationDAO.getAllConfigurationSetEntries(Constraints.MODULE_NAME,</span>
+                        CONFIG_VERSION, CONFIG_SET);
+<span class="nc" id="L116">        __CLR4_4_1ckckl9ujsb5e.R.inc(485);LOGGER.log(&quot;Size of config SET: &quot; + configurationEntries.size(), LogLevel.DEBUG);</span>
+<span class="nc bnc" id="L117" title="All 10 branches missed.">        __CLR4_4_1ckckl9ujsb5e.R.inc(486);if ((((configurationEntries.size() &gt; 0)&amp;&amp;(__CLR4_4_1ckckl9ujsb5e.R.iget(487)!=0|true))||(__CLR4_4_1ckckl9ujsb5e.R.iget(488)==0&amp;false))) {{</span>
+<span class="nc" id="L118">            __CLR4_4_1ckckl9ujsb5e.R.inc(489);processConfiguration(configurationEntries);</span>
+<span class="nc" id="L119">            __CLR4_4_1ckckl9ujsb5e.R.inc(490);success = true;</span>
+        }
+<span class="nc" id="L121">        }__CLR4_4_1ckckl9ujsb5e.R.inc(491);return success;</span>
+<span class="nc" id="L122">    }finally{__CLR4_4_1ckckl9ujsb5e.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L125">    public int getBulkMailLimiter() {try{__CLR4_4_1ckckl9ujsb5e.R.inc(492);</span>
+<span class="nc" id="L126">        __CLR4_4_1ckckl9ujsb5e.R.inc(493);return this.configMaximumMailBulk;</span>
+<span class="nc" id="L127">    }finally{__CLR4_4_1ckckl9ujsb5e.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L130">    public long getWaitTime() {try{__CLR4_4_1ckckl9ujsb5e.R.inc(494);</span>
+<span class="nc" id="L131">        __CLR4_4_1ckckl9ujsb5e.R.inc(495);return this.configCountWaitTime;</span>
+<span class="nc" id="L132">    }finally{__CLR4_4_1ckckl9ujsb5e.R.flushNeeded();}}</span>
+
+    @Override
+    public void composeMail(final Mail email)
+<span class="nc" id="L136">            throws MessagingException {try{__CLR4_4_1ckckl9ujsb5e.R.inc(496);</span>
+<span class="nc" id="L137">        __CLR4_4_1ckckl9ujsb5e.R.inc(497);MimeMessage mimeMessage = null;</span>
+<span class="nc" id="L138">        __CLR4_4_1ckckl9ujsb5e.R.inc(498);LOGGER.log(&quot;Compose E-Mail&quot;, LogLevel.DEBUG);</span>
+<span class="nc" id="L139">        __CLR4_4_1ckckl9ujsb5e.R.inc(499);mimeMessage = new MimeMessage(getSession());</span>
+        //HEADER - EVENLOPE
+<span class="nc" id="L141">        __CLR4_4_1ckckl9ujsb5e.R.inc(500);mimeMessage.setHeader(&quot;From: &quot;, configuration.get(&quot;mailer.sender&quot;));</span>
+<span class="nc" id="L142">        __CLR4_4_1ckckl9ujsb5e.R.inc(501);mimeMessage.setHeader(&quot;Return-Path: &quot;, configuration.get(&quot;mailer.sender&quot;));</span>
+<span class="nc" id="L143">        __CLR4_4_1ckckl9ujsb5e.R.inc(502);mimeMessage.setSentDate(new Date());</span>
+<span class="nc" id="L144">        __CLR4_4_1ckckl9ujsb5e.R.inc(503);mimeMessage.setSubject(email.getSubject());</span>
+<span class="nc" id="L145">        __CLR4_4_1ckckl9ujsb5e.R.inc(504);mimeMessage.setFrom(new InternetAddress(configuration.get(&quot;mailer.sender&quot;)));</span>
+<span class="nc" id="L146">        __CLR4_4_1ckckl9ujsb5e.R.inc(505);mimeMessage.setSender(new InternetAddress(configuration.get(&quot;mailer.sender&quot;)));</span>
+        // CONTENT
+<span class="nc" id="L148">        __CLR4_4_1ckckl9ujsb5e.R.inc(506);MimeBodyPart bodypart = new MimeBodyPart();</span>
+<span class="nc bnc" id="L149" title="All 10 branches missed.">        __CLR4_4_1ckckl9ujsb5e.R.inc(507);if ((((email.getMimeType().equals(&quot;html&quot;))&amp;&amp;(__CLR4_4_1ckckl9ujsb5e.R.iget(508)!=0|true))||(__CLR4_4_1ckckl9ujsb5e.R.iget(509)==0&amp;false))) {{</span>
+<span class="nc" id="L150">            __CLR4_4_1ckckl9ujsb5e.R.inc(510);bodypart.setContent(email.getMessage(), &quot;text/html; charset=utf-8&quot;);</span>
+        } }else {{
+<span class="nc" id="L152">            __CLR4_4_1ckckl9ujsb5e.R.inc(511);bodypart.setText(email.getMessage(), &quot;utf-8&quot;);</span>
+        }
+        // ATTACHMENTS : http://www.jguru.com/faq/view.jsp?EID=30251
+<span class="nc" id="L155">        }__CLR4_4_1ckckl9ujsb5e.R.inc(512);Multipart multipart = new MimeMultipart();</span>
+<span class="nc" id="L156">        __CLR4_4_1ckckl9ujsb5e.R.inc(513);multipart.addBodyPart(bodypart);</span>
+<span class="nc bnc" id="L157" title="All 10 branches missed.">        __CLR4_4_1ckckl9ujsb5e.R.inc(514);if ((((!email.getAttachmentList().isEmpty())&amp;&amp;(__CLR4_4_1ckckl9ujsb5e.R.iget(515)!=0|true))||(__CLR4_4_1ckckl9ujsb5e.R.iget(516)==0&amp;false))) {{</span>
+<span class="nc bnc" id="L158" title="All 2 branches missed.">            __CLR4_4_1ckckl9ujsb5e.R.inc(517);for (FileDataSource file : email.getAttachmentList()) {{</span>
+<span class="nc" id="L159">                __CLR4_4_1ckckl9ujsb5e.R.inc(518);DataSource source = file;</span>
+<span class="nc" id="L160">                __CLR4_4_1ckckl9ujsb5e.R.inc(519);bodypart.setDataHandler(new DataHandler(source));</span>
+<span class="nc" id="L161">                __CLR4_4_1ckckl9ujsb5e.R.inc(520);bodypart.setFileName(file.getName());</span>
+<span class="nc" id="L162">                __CLR4_4_1ckckl9ujsb5e.R.inc(521);multipart.addBodyPart(bodypart);</span>
+            }
+<span class="nc" id="L164">        }}</span>
+<span class="nc" id="L165">        }__CLR4_4_1ckckl9ujsb5e.R.inc(522);mimeMessage.setContent(multipart);</span>
+<span class="nc" id="L166">        __CLR4_4_1ckckl9ujsb5e.R.inc(523);this.message = mimeMessage;</span>
+<span class="nc" id="L167">        __CLR4_4_1ckckl9ujsb5e.R.inc(524);this.email = email;</span>
+<span class="nc" id="L168">    }finally{__CLR4_4_1ckckl9ujsb5e.R.flushNeeded();}}</span>
+
+    @Override
+    public Session getSession()
+<span class="nc" id="L172">            throws NoSuchProviderException {try{__CLR4_4_1ckckl9ujsb5e.R.inc(525);</span>
+<span class="nc" id="L173">        __CLR4_4_1ckckl9ujsb5e.R.inc(526);Session connection = Session.getInstance(wireConfigurationEntries(),</span>
+<span class="nc" id="L174">                new jakarta.mail.Authenticator() {</span>
+            @Override
+<span class="nc" id="L176">            protected PasswordAuthentication getPasswordAuthentication() {try{__CLR4_4_1ckckl9ujsb5e.R.inc(527);</span>
+<span class="nc" id="L177">                __CLR4_4_1ckckl9ujsb5e.R.inc(528);return new PasswordAuthentication(</span>
+<span class="nc" id="L178">                        configuration.get(&quot;mailer.user&quot;),</span>
+<span class="nc" id="L179">                        configuration.get(&quot;mailer.password&quot;)</span>
+                );
+<span class="nc" id="L181">            }finally{__CLR4_4_1ckckl9ujsb5e.R.flushNeeded();}}</span>
+        });
+<span class="nc" id="L183">        __CLR4_4_1ckckl9ujsb5e.R.inc(529);connection.setDebug(Boolean.valueOf(configuration.get(&quot;mailer.debug&quot;)));</span>
+<span class="nc" id="L184">        __CLR4_4_1ckckl9ujsb5e.R.inc(530);return connection;</span>
+<span class="nc" id="L185">    }finally{__CLR4_4_1ckckl9ujsb5e.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L188">    public Mail getMailObject() {try{__CLR4_4_1ckckl9ujsb5e.R.inc(531);</span>
+<span class="nc" id="L189">        __CLR4_4_1ckckl9ujsb5e.R.inc(532);return email;</span>
+<span class="nc" id="L190">    }finally{__CLR4_4_1ckckl9ujsb5e.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L193">    public MimeMessage getMimeMessage() {try{__CLR4_4_1ckckl9ujsb5e.R.inc(533);</span>
+<span class="nc" id="L194">        __CLR4_4_1ckckl9ujsb5e.R.inc(534);return message;</span>
+<span class="nc" id="L195">    }finally{__CLR4_4_1ckckl9ujsb5e.R.flushNeeded();}}</span>
+
+<span class="nc" id="L197">    private void initConfig() {try{__CLR4_4_1ckckl9ujsb5e.R.inc(535);</span>
+<span class="nc" id="L198">        __CLR4_4_1ckckl9ujsb5e.R.inc(536);this.configuration = new HashMap&lt;&gt;();</span>
+<span class="nc" id="L199">        __CLR4_4_1ckckl9ujsb5e.R.inc(537);configuration.put(&quot;mailer.host&quot;, &quot;mailer.host&quot;);</span>
+<span class="nc" id="L200">        __CLR4_4_1ckckl9ujsb5e.R.inc(538);configuration.put(&quot;mailer.port&quot;, &quot;mailer.port&quot;);</span>
+<span class="nc" id="L201">        __CLR4_4_1ckckl9ujsb5e.R.inc(539);configuration.put(&quot;mailer.sender&quot;, &quot;mailer.sender&quot;);</span>
+<span class="nc" id="L202">        __CLR4_4_1ckckl9ujsb5e.R.inc(540);configuration.put(&quot;mailer.user&quot;, &quot;mailer.user&quot;);</span>
+<span class="nc" id="L203">        __CLR4_4_1ckckl9ujsb5e.R.inc(541);configuration.put(&quot;mailer.password&quot;, &quot;mailer.password&quot;);</span>
+<span class="nc" id="L204">        __CLR4_4_1ckckl9ujsb5e.R.inc(542);configuration.put(&quot;mailer.ssl&quot;, &quot;mailer.ssl&quot;);</span>
+<span class="nc" id="L205">        __CLR4_4_1ckckl9ujsb5e.R.inc(543);configuration.put(&quot;mailer.tls&quot;, &quot;mailer.tls&quot;);</span>
+<span class="nc" id="L206">        __CLR4_4_1ckckl9ujsb5e.R.inc(544);configuration.put(&quot;mailer.debug&quot;, &quot;false&quot;);</span>
+<span class="nc" id="L207">        __CLR4_4_1ckckl9ujsb5e.R.inc(545);configuration.put(&quot;mailer.count&quot;, &quot;-1&quot;);</span>
+<span class="nc" id="L208">        __CLR4_4_1ckckl9ujsb5e.R.inc(546);configuration.put(&quot;mailer.wait&quot;, &quot;-1&quot;);</span>
+<span class="nc" id="L209">    }finally{__CLR4_4_1ckckl9ujsb5e.R.flushNeeded();}}</span>
+
+<span class="nc" id="L211">    private void processConfiguration(final List&lt;ConfigurationDO&gt; configurationEntries) {try{__CLR4_4_1ckckl9ujsb5e.R.inc(547);</span>
+<span class="nc" id="L212">        __CLR4_4_1ckckl9ujsb5e.R.inc(548);LOGGER.log(&quot;Process E-Mail Configuration  (&quot; + configurationEntries.size() + &quot;)&quot;,</span>
+                LogLevel.DEBUG);
+<span class="nc bnc" id="L214" title="All 2 branches missed.">        __CLR4_4_1ckckl9ujsb5e.R.inc(549);for (ConfigurationDO entry : configurationEntries) {{</span>
+<span class="nc" id="L215">            __CLR4_4_1ckckl9ujsb5e.R.inc(550);String value;</span>
+<span class="nc bnc" id="L216" title="All 10 branches missed.">            __CLR4_4_1ckckl9ujsb5e.R.inc(551);if ((((StringUtils.isEmpty(entry.getValue()))&amp;&amp;(__CLR4_4_1ckckl9ujsb5e.R.iget(552)!=0|true))||(__CLR4_4_1ckckl9ujsb5e.R.iget(553)==0&amp;false))) {{</span>
+<span class="nc" id="L217">                __CLR4_4_1ckckl9ujsb5e.R.inc(554);value = entry.getDefaultValue();</span>
+            } }else {{
+<span class="nc" id="L219">                __CLR4_4_1ckckl9ujsb5e.R.inc(555);value = entry.getValue();</span>
+            }
+<span class="nc" id="L221">            }__CLR4_4_1ckckl9ujsb5e.R.inc(556);if ((((entry.getKey()</span>
+<span class="nc bnc" id="L222" title="All 2 branches missed.">                    .equals(cryptoTools.calculateHash(&quot;mailer.host&quot;,</span>
+<span class="nc bnc" id="L223" title="All 8 branches missed.">                            HashAlgorithm.SHA256)))&amp;&amp;(__CLR4_4_1ckckl9ujsb5e.R.iget(557)!=0|true))||(__CLR4_4_1ckckl9ujsb5e.R.iget(558)==0&amp;false))) {{</span>
+<span class="nc" id="L224">                __CLR4_4_1ckckl9ujsb5e.R.inc(559);configuration.replace(&quot;mailer.host&quot;, value);</span>
+<span class="nc" id="L225">            } }else {__CLR4_4_1ckckl9ujsb5e.R.inc(560);if ((((entry.getKey()</span>
+<span class="nc bnc" id="L226" title="All 2 branches missed.">                    .equals(cryptoTools.calculateHash(&quot;mailer.port&quot;,</span>
+<span class="nc bnc" id="L227" title="All 8 branches missed.">                            HashAlgorithm.SHA256)))&amp;&amp;(__CLR4_4_1ckckl9ujsb5e.R.iget(561)!=0|true))||(__CLR4_4_1ckckl9ujsb5e.R.iget(562)==0&amp;false))) {{</span>
+<span class="nc" id="L228">                __CLR4_4_1ckckl9ujsb5e.R.inc(563);configuration.replace(&quot;mailer.port&quot;, value);</span>
+<span class="nc" id="L229">            } }else {__CLR4_4_1ckckl9ujsb5e.R.inc(564);if ((((entry.getKey()</span>
+<span class="nc bnc" id="L230" title="All 2 branches missed.">                    .equals(cryptoTools.calculateHash(&quot;mailer.sender&quot;,</span>
+<span class="nc bnc" id="L231" title="All 8 branches missed.">                            HashAlgorithm.SHA256)))&amp;&amp;(__CLR4_4_1ckckl9ujsb5e.R.iget(565)!=0|true))||(__CLR4_4_1ckckl9ujsb5e.R.iget(566)==0&amp;false))) {{</span>
+<span class="nc" id="L232">                __CLR4_4_1ckckl9ujsb5e.R.inc(567);configuration.replace(&quot;mailer.sender&quot;, value);</span>
+<span class="nc" id="L233">            } }else {__CLR4_4_1ckckl9ujsb5e.R.inc(568);if ((((entry.getKey()</span>
+<span class="nc bnc" id="L234" title="All 2 branches missed.">                    .equals(cryptoTools.calculateHash(&quot;mailer.user&quot;,</span>
+<span class="nc bnc" id="L235" title="All 8 branches missed.">                            HashAlgorithm.SHA256)))&amp;&amp;(__CLR4_4_1ckckl9ujsb5e.R.iget(569)!=0|true))||(__CLR4_4_1ckckl9ujsb5e.R.iget(570)==0&amp;false))) {{</span>
+<span class="nc" id="L236">                __CLR4_4_1ckckl9ujsb5e.R.inc(571);configuration.replace(&quot;mailer.user&quot;, value);</span>
+<span class="nc" id="L237">            } }else {__CLR4_4_1ckckl9ujsb5e.R.inc(572);if ((((entry.getKey()</span>
+<span class="nc bnc" id="L238" title="All 2 branches missed.">                    .equals(cryptoTools.calculateHash(&quot;mailer.password&quot;,</span>
+<span class="nc bnc" id="L239" title="All 8 branches missed.">                            HashAlgorithm.SHA256)))&amp;&amp;(__CLR4_4_1ckckl9ujsb5e.R.iget(573)!=0|true))||(__CLR4_4_1ckckl9ujsb5e.R.iget(574)==0&amp;false))) {{</span>
+<span class="nc" id="L240">                __CLR4_4_1ckckl9ujsb5e.R.inc(575);configuration.replace(&quot;mailer.password&quot;, value);</span>
+<span class="nc" id="L241">            } }else {__CLR4_4_1ckckl9ujsb5e.R.inc(576);if ((((entry.getKey()</span>
+<span class="nc bnc" id="L242" title="All 2 branches missed.">                    .equals(cryptoTools.calculateHash(&quot;mailer.ssl&quot;,</span>
+<span class="nc bnc" id="L243" title="All 8 branches missed.">                            HashAlgorithm.SHA256)))&amp;&amp;(__CLR4_4_1ckckl9ujsb5e.R.iget(577)!=0|true))||(__CLR4_4_1ckckl9ujsb5e.R.iget(578)==0&amp;false))) {{</span>
+<span class="nc" id="L244">                __CLR4_4_1ckckl9ujsb5e.R.inc(579);configuration.replace(&quot;mailer.ssl&quot;, value);</span>
+<span class="nc" id="L245">            } }else {__CLR4_4_1ckckl9ujsb5e.R.inc(580);if ((((entry.getKey()</span>
+<span class="nc bnc" id="L246" title="All 2 branches missed.">                    .equals(cryptoTools.calculateHash(&quot;mailer.tls&quot;,</span>
+<span class="nc bnc" id="L247" title="All 8 branches missed.">                            HashAlgorithm.SHA256)))&amp;&amp;(__CLR4_4_1ckckl9ujsb5e.R.iget(581)!=0|true))||(__CLR4_4_1ckckl9ujsb5e.R.iget(582)==0&amp;false))) {{</span>
+<span class="nc" id="L248">                __CLR4_4_1ckckl9ujsb5e.R.inc(583);configuration.replace(&quot;mailer.tls&quot;, value);</span>
+<span class="nc" id="L249">            } }else {__CLR4_4_1ckckl9ujsb5e.R.inc(584);if ((((entry.getKey()</span>
+<span class="nc bnc" id="L250" title="All 2 branches missed.">                    .equals(cryptoTools.calculateHash(&quot;mailer.debug&quot;,</span>
+<span class="nc bnc" id="L251" title="All 8 branches missed.">                            HashAlgorithm.SHA256)))&amp;&amp;(__CLR4_4_1ckckl9ujsb5e.R.iget(585)!=0|true))||(__CLR4_4_1ckckl9ujsb5e.R.iget(586)==0&amp;false))) {{</span>
+<span class="nc" id="L252">                __CLR4_4_1ckckl9ujsb5e.R.inc(587);configuration.replace(&quot;mailer.debug&quot;, value);</span>
+<span class="nc" id="L253">            } }else {__CLR4_4_1ckckl9ujsb5e.R.inc(588);if ((((entry.getKey()</span>
+<span class="nc bnc" id="L254" title="All 2 branches missed.">                    .equals(cryptoTools.calculateHash(&quot;mailer.count&quot;,</span>
+<span class="nc bnc" id="L255" title="All 8 branches missed.">                            HashAlgorithm.SHA256)))&amp;&amp;(__CLR4_4_1ckckl9ujsb5e.R.iget(589)!=0|true))||(__CLR4_4_1ckckl9ujsb5e.R.iget(590)==0&amp;false))) {{</span>
+<span class="nc" id="L256">                __CLR4_4_1ckckl9ujsb5e.R.inc(591);configuration.replace(&quot;mailer.count&quot;, value);</span>
+<span class="nc" id="L257">            } }else {__CLR4_4_1ckckl9ujsb5e.R.inc(592);if ((((entry.getKey()</span>
+<span class="nc bnc" id="L258" title="All 2 branches missed.">                    .equals(cryptoTools.calculateHash(&quot;mailer.wait&quot;,</span>
+<span class="nc bnc" id="L259" title="All 8 branches missed.">                            HashAlgorithm.SHA256)))&amp;&amp;(__CLR4_4_1ckckl9ujsb5e.R.iget(593)!=0|true))||(__CLR4_4_1ckckl9ujsb5e.R.iget(594)==0&amp;false))) {{</span>
+<span class="nc" id="L260">                __CLR4_4_1ckckl9ujsb5e.R.inc(595);configuration.replace(&quot;mailer.wait&quot;, value);</span>
+            }
+        }}}}}}}}}}}
+<span class="nc" id="L263">    }}finally{__CLR4_4_1ckckl9ujsb5e.R.flushNeeded();}}</span>
+
+<span class="nc" id="L265">    private Properties wireConfigurationEntries() {try{__CLR4_4_1ckckl9ujsb5e.R.inc(596);</span>
+<span class="nc" id="L266">        __CLR4_4_1ckckl9ujsb5e.R.inc(597);configCountWaitTime = Long.parseLong(configuration.get(&quot;mailer.wait&quot;));</span>
+<span class="nc" id="L267">        __CLR4_4_1ckckl9ujsb5e.R.inc(598);configMaximumMailBulk = Integer.parseInt(configuration.get(&quot;mailer.count&quot;));</span>
+<span class="nc" id="L268">        __CLR4_4_1ckckl9ujsb5e.R.inc(599);Properties props = new Properties();</span>
+<span class="nc" id="L269">        __CLR4_4_1ckckl9ujsb5e.R.inc(600);props.put(&quot;mail.smtp.host&quot;, configuration.get(&quot;mailer.host&quot;));</span>
+<span class="nc" id="L270">        __CLR4_4_1ckckl9ujsb5e.R.inc(601);props.put(&quot;mail.smtp.port&quot;, configuration.get(&quot;mailer.port&quot;));</span>
+<span class="nc" id="L271">        __CLR4_4_1ckckl9ujsb5e.R.inc(602);props.put(&quot;mail.smtp.auth&quot;, &quot;true&quot;);</span>
+<span class="nc" id="L272">        __CLR4_4_1ckckl9ujsb5e.R.inc(603);props.put(&quot;mail.smtp.starttls.enable&quot;, configuration.get(&quot;mailer.tls&quot;));</span>
+<span class="nc" id="L273">        __CLR4_4_1ckckl9ujsb5e.R.inc(604);props.put(&quot;mail.smtp.ssl.enable&quot;, configuration.get(&quot;mailer.ssl&quot;));</span>
+<span class="nc" id="L274">        __CLR4_4_1ckckl9ujsb5e.R.inc(605);props.put(&quot;mail.smtp.socketFactory.class&quot;, &quot;javax.net.ssl.SSLSocketFactory&quot;);</span>
+<span class="nc" id="L275">        __CLR4_4_1ckckl9ujsb5e.R.inc(606);props.put(&quot;mail.smtp.socketFactory.port&quot;, configuration.get(&quot;mailer.port&quot;));</span>
+<span class="nc" id="L276">        __CLR4_4_1ckckl9ujsb5e.R.inc(607);props.put(&quot;mail.smtp.socketFactory.fallback&quot;, &quot;false&quot;);</span>
+<span class="nc" id="L277">        __CLR4_4_1ckckl9ujsb5e.R.inc(608);return props;</span>
+<span class="nc" id="L278">    }finally{__CLR4_4_1ckckl9ujsb5e.R.flushNeeded();}}</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>

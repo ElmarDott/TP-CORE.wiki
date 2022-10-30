@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>ZxingGenerator.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">CORE</a> &gt; <a href="index.source.html" class="el_package">org.europa.together.application</a> &gt; <span class="el_source">ZxingGenerator.java</span></div><h1>ZxingGenerator.java</h1><pre class="source lang-java linenums">/* $$ This file has been instrumented by Clover 4.4.1#2019101123313948 $$ */package org.europa.together.application;
+
+import com.google.zxing.BarcodeFormat;
+import com.google.zxing.BinaryBitmap;
+import com.google.zxing.EncodeHintType;
+import com.google.zxing.MultiFormatReader;
+import com.google.zxing.MultiFormatWriter;
+import com.google.zxing.client.j2se.BufferedImageLuminanceSource;
+import com.google.zxing.client.j2se.MatrixToImageWriter;
+import com.google.zxing.common.BitMatrix;
+import com.google.zxing.common.HybridBinarizer;
+import com.google.zxing.qrcode.decoder.ErrorCorrectionLevel;
+import java.io.File;
+import java.io.FileInputStream;
+import java.nio.file.Paths;
+import java.time.LocalDateTime;
+import java.time.ZonedDateTime;
+import java.time.format.DateTimeFormatter;
+import java.util.HashMap;
+import java.util.Map;
+import javax.imageio.ImageIO;
+import org.europa.together.business.Logger;
+import org.europa.together.business.QrCodeGenerator;
+import org.europa.together.domain.LogLevel;
+import org.springframework.stereotype.Repository;
+
+/**
+ * Implementation of the QR Code Generator.
+ */
+@Repository
+<span class="nc bnc" id="L31" title="All 4 branches missed.">public class ZxingGenerator implements QrCodeGenerator {public static class __CLR4_4_113t13tl9ujsb80{public static com_atlassian_clover.CoverageRecorder R;public static com_atlassian_clover.CloverProfile[] profiles = { };@java.lang.SuppressWarnings(&quot;unchecked&quot;) public static &lt;I, T extends I&gt; I lambdaInc(final int i,final T l,final int si){java.lang.reflect.InvocationHandler h=new java.lang.reflect.InvocationHandler(){public java.lang.Object invoke(java.lang.Object p,java.lang.reflect.Method m,java.lang.Object[] a) throws Throwable{R.inc(i);R.inc(si);try{return m.invoke(l,a);}catch(java.lang.reflect.InvocationTargetException e){throw e.getCause()!=null?e.getCause():new RuntimeException(&quot;Clover failed to invoke instrumented lambda&quot;,e);}}};return (I)java.lang.reflect.Proxy.newProxyInstance(l.getClass().getClassLoader(),l.getClass().getInterfaces(),h);}static{com_atlassian_clover.CoverageRecorder _R=null;try{com_atlassian_clover.CloverVersionInfo.An_old_version_of_clover_is_on_your_compilation_classpath___Please_remove___Required_version_is___4_4_1();if(2019101123313948L!=com_atlassian_clover.CloverVersionInfo.getBuildStamp()){com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: The Clover version used in instrumentation does not match the runtime version. You need to run instrumented classes against the same version of Clover that you instrumented with.&quot;);com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: Instr=4.4.1#2019101123313948,Runtime=&quot;+com_atlassian_clover.CloverVersionInfo.getReleaseNum()+&quot;#&quot;+com_atlassian_clover.CloverVersionInfo.getBuildStamp());}R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getRecorder(&quot;\u002f\u006d\u0065\u0064\u0069\u0061\u002f\u0076\u0065\u0072\u0061\u0063\u0072\u0079\u0070\u0074\u0031\u002f\u0077\u006f\u0072\u006b\u0073\u0070\u0061\u0063\u0065\u002f\u0074\u006f\u0067\u0065\u0074\u0068\u0065\u0072\u0050\u006c\u0061\u0074\u0066\u006f\u0072\u006d\u002f\u006d\u006f\u0064\u0075\u006c\u0065\u0073\u002f\u0063\u006f\u0072\u0065\u002f\u0074\u0061\u0072\u0067\u0065\u0074\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002e\u0064\u0062&quot;,1667085705729L,8589935092L,1474,profiles,new java.lang.String[]{&quot;clover.distributed.coverage&quot;,null});}catch(java.lang.SecurityException e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because it has insufficient security privileges. Please consult the Clover documentation on the security policy file changes required. (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.NoClassDefFoundError e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised. Are you sure you have Clover in the runtime classpath? (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.Throwable t){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because of an unexpected error. (&quot;+t.getClass()+&quot;:&quot;+t.getMessage()+&quot;)&quot;);}R=_R;}}public static final com_atlassian_clover.TestNameSniffer __CLR4_4_1_TEST_NAME_SNIFFER=com_atlassian_clover.TestNameSniffer.NULL_INSTANCE;</span>
+
+    private static final long serialVersionUID = 7L;
+<span class="nc" id="L34">    private static final Logger LOGGER = new LogbackLogger(ZxingGenerator.class);</span>
+
+    private final String charset;
+    private int dimensionHeight;
+    private int dimensionWidth;
+    private String fileOutputPath;
+<span class="nc" id="L40">    private final Map&lt;EncodeHintType, Object&gt; errorMap = new HashMap&lt;&gt;();</span>
+
+    /**
+     * Constructor.
+     */
+<span class="nc" id="L45">    public ZxingGenerator() {try{__CLR4_4_113t13tl9ujsb80.R.inc(1433);</span>
+<span class="nc" id="L46">        __CLR4_4_113t13tl9ujsb80.R.inc(1434);errorMap.put(EncodeHintType.ERROR_CORRECTION, ErrorCorrectionLevel.L);</span>
+<span class="nc" id="L47">        __CLR4_4_113t13tl9ujsb80.R.inc(1435);charset = &quot;UTF-8&quot;;</span>
+<span class="nc" id="L48">        __CLR4_4_113t13tl9ujsb80.R.inc(1436);LOGGER.log(&quot;instance class&quot;, LogLevel.INFO);</span>
+<span class="nc" id="L49">    }finally{__CLR4_4_113t13tl9ujsb80.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L52">    public void setup(final String fileOutputPath, final int dimensions) {try{__CLR4_4_113t13tl9ujsb80.R.inc(1437);</span>
+<span class="nc" id="L53">        __CLR4_4_113t13tl9ujsb80.R.inc(1438);this.dimensionHeight = dimensions;</span>
+<span class="nc" id="L54">        __CLR4_4_113t13tl9ujsb80.R.inc(1439);this.dimensionWidth = dimensions;</span>
+<span class="nc" id="L55">        __CLR4_4_113t13tl9ujsb80.R.inc(1440);this.fileOutputPath = fileOutputPath;</span>
+<span class="nc" id="L56">    }finally{__CLR4_4_113t13tl9ujsb80.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L59">    public String generateDataForvCard(final Map&lt;String, String&gt; contact) {try{__CLR4_4_113t13tl9ujsb80.R.inc(1441);</span>
+<span class="nc" id="L60">        __CLR4_4_113t13tl9ujsb80.R.inc(1442);String data = null;</span>
+<span class="nc bnc" id="L61" title="All 12 branches missed.">        __CLR4_4_113t13tl9ujsb80.R.inc(1443);if ((((contact == null || contact.isEmpty())&amp;&amp;(__CLR4_4_113t13tl9ujsb80.R.iget(1444)!=0|true))||(__CLR4_4_113t13tl9ujsb80.R.iget(1445)==0&amp;false))) {{</span>
+<span class="nc" id="L62">            __CLR4_4_113t13tl9ujsb80.R.inc(1446);LOGGER.log(&quot;Contact information are empty.&quot;, LogLevel.WARN);</span>
+        } }else {{
+<span class="nc" id="L64">            __CLR4_4_113t13tl9ujsb80.R.inc(1447);LocalDateTime now = LocalDateTime.now();</span>
+<span class="nc" id="L65">            __CLR4_4_113t13tl9ujsb80.R.inc(1448);String dateStr</span>
+<span class="nc" id="L66">                    = now.format(DateTimeFormatter.ofPattern(&quot;yyyy-mm-dd hh:mm:ss&quot;));</span>
+<span class="nc" id="L67">            __CLR4_4_113t13tl9ujsb80.R.inc(1449);data = &quot;BEGIN:VCARD\n VERSION:3.0\n PROFILE:VCARD\n&quot;</span>
+<span class="nc" id="L68">                    + &quot;N:&quot; + contact.get(&quot;name&quot;) + &quot;;&quot;</span>
+<span class="nc" id="L69">                    + contact.get(&quot;surname&quot;) + &quot;;;&quot; + contact.get(&quot;gender&quot;) + &quot;;\n&quot;</span>
+<span class="nc" id="L70">                    + &quot;FN:&quot; + contact.get(&quot;surname&quot;) + &quot; &quot; + contact.get(&quot;name&quot;) + &quot;\n&quot;</span>
+<span class="nc" id="L71">                    + &quot;ORG:&quot; + contact.get(&quot;organization&quot;) + &quot;\n&quot;</span>
+<span class="nc" id="L72">                    + &quot;TITLE:&quot; + contact.get(&quot;title&quot;) + &quot;\n&quot;</span>
+<span class="nc" id="L73">                    + &quot;TEL;TYPE=WORK,CELL:&quot; + contact.get(&quot;work-mobile&quot;) + &quot;\n&quot;</span>
+<span class="nc" id="L74">                    + &quot;TEL;TYPE=WORK,VOICE:&quot; + contact.get(&quot;work-phone&quot;) + &quot;\n&quot;</span>
+<span class="nc" id="L75">                    + &quot;TEL;TYPE=HOME,CELL:&quot; + contact.get(&quot;home-mobile&quot;) + &quot;\n&quot;</span>
+<span class="nc" id="L76">                    + &quot;TEL;TYPE=HOME,VOICE:&quot; + contact.get(&quot;home-phone&quot;) + &quot;\n&quot;</span>
+<span class="nc" id="L77">                    + &quot;ADR;TYPE=WORK,PREF:;;&quot; + contact.get(&quot;home-street&quot;) + &quot;;&quot;</span>
+<span class="nc" id="L78">                    + contact.get(&quot;home-city&quot;) + &quot;;&quot; + contact.get(&quot;home-state&quot;) + &quot;;&quot;</span>
+<span class="nc" id="L79">                    + contact.get(&quot;home-zipcode&quot;) + &quot;;&quot; + contact.get(&quot;home-country&quot;) + &quot;\n&quot;</span>
+<span class="nc" id="L80">                    + &quot;LABEL;TYPE=WORK,PREF:&quot; + contact.get(&quot;work-street&quot;) + &quot;\\n&quot;</span>
+<span class="nc" id="L81">                    + contact.get(&quot;work-city&quot;) + &quot;\\, &quot; + contact.get(&quot;work-state&quot;) + &quot; &quot;</span>
+<span class="nc" id="L82">                    + contact.get(&quot;work-zipcode&quot;) + &quot;\\n &quot; + contact.get(&quot;work-country&quot;) + &quot;\n&quot;</span>
+<span class="nc" id="L83">                    + &quot;ADR;TYPE=WORK,PREF:;;&quot; + contact.get(&quot;work-street&quot;) + &quot;;&quot;</span>
+<span class="nc" id="L84">                    + contact.get(&quot;work-city&quot;) + &quot;;&quot; + contact.get(&quot;work-state&quot;) + &quot;;&quot;</span>
+<span class="nc" id="L85">                    + contact.get(&quot;work-zipcode&quot;) + &quot;;&quot; + contact.get(&quot;work-country&quot;) + &quot;\n&quot;</span>
+<span class="nc" id="L86">                    + &quot;ADR;TYPE=HOME:;;&quot; + contact.get(&quot;home-street&quot;) + &quot;;&quot;</span>
+<span class="nc" id="L87">                    + contact.get(&quot;home-city&quot;) + &quot;;&quot; + contact.get(&quot;home-state&quot;) + &quot;;&quot;</span>
+<span class="nc" id="L88">                    + contact.get(&quot;home-zipcode&quot;) + &quot;;&quot; + contact.get(&quot;home-country&quot;) + &quot;\n&quot;</span>
+<span class="nc" id="L89">                    + &quot;LABEL;TYPE=HOME:&quot; + contact.get(&quot;home-street&quot;) + &quot;\\n&quot;</span>
+<span class="nc" id="L90">                    + contact.get(&quot;home-city&quot;) + &quot;\\, &quot; + contact.get(&quot;home-state&quot;) + &quot; &quot;</span>
+<span class="nc" id="L91">                    + contact.get(&quot;home-zipcode&quot;) + &quot;\\n &quot; + contact.get(&quot;home-country&quot;) + &quot;\n&quot;</span>
+<span class="nc" id="L92">                    + &quot;URL:&quot; + contact.get(&quot;homepage&quot;) + &quot;\n&quot;</span>
+<span class="nc" id="L93">                    + &quot;EMAIL:&quot; + contact.get(&quot;e-mail&quot;) + &quot;\n&quot;</span>
+                    + &quot;REV:&quot; + dateStr + &quot;\nEND:VCARD&quot;;
+        }
+<span class="nc" id="L96">        }__CLR4_4_113t13tl9ujsb80.R.inc(1450);return data;</span>
+<span class="nc" id="L97">    }finally{__CLR4_4_113t13tl9ujsb80.R.flushNeeded();}}</span>
+
+    @Override
+    public String generateDataForCalendarEvent(final String event,
+<span class="nc" id="L101">            final ZonedDateTime start, final ZonedDateTime end) {try{__CLR4_4_113t13tl9ujsb80.R.inc(1451);</span>
+<span class="nc" id="L102">        __CLR4_4_113t13tl9ujsb80.R.inc(1452);String data = &quot;BEGIN:VEVENT\n&quot;</span>
+                + &quot;SUMMARY:&quot; + event
+<span class="nc" id="L104">                + &quot;\n DTSTART:&quot; + start.format(DateTimeFormatter.ofPattern(&quot;yyyy-mm-dd hh:mm:ss&quot;))</span>
+<span class="nc" id="L105">                + &quot;\n DTEND: &quot; + end.format(DateTimeFormatter.ofPattern(&quot;yyyy-mm-dd hh:mm:ss&quot;))</span>
+                + &quot;\n END:VEVENT&quot;;
+<span class="nc" id="L107">        __CLR4_4_113t13tl9ujsb80.R.inc(1453);return data;</span>
+<span class="nc" id="L108">    }finally{__CLR4_4_113t13tl9ujsb80.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L111">    public String generateDataForUrl(final String url) {try{__CLR4_4_113t13tl9ujsb80.R.inc(1454);</span>
+<span class="nc" id="L112">        __CLR4_4_113t13tl9ujsb80.R.inc(1455);String data = url.replace(&quot;//&quot;, &quot;&quot;);</span>
+<span class="nc" id="L113">        __CLR4_4_113t13tl9ujsb80.R.inc(1456);return &quot;URLTO:&quot; + data;</span>
+<span class="nc" id="L114">    }finally{__CLR4_4_113t13tl9ujsb80.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L117">    public String generateDataForGeoLocation(final String latitude, final String longitude) {try{__CLR4_4_113t13tl9ujsb80.R.inc(1457);</span>
+<span class="nc" id="L118">        __CLR4_4_113t13tl9ujsb80.R.inc(1458);return &quot;geo:&quot; + latitude + &quot;,&quot; + longitude + &quot;,100&quot;;</span>
+<span class="nc" id="L119">    }finally{__CLR4_4_113t13tl9ujsb80.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L122">    public boolean encode(final String data) {try{__CLR4_4_113t13tl9ujsb80.R.inc(1459);</span>
+<span class="nc" id="L123">        __CLR4_4_113t13tl9ujsb80.R.inc(1460);boolean success = false;</span>
+<span class="nc" id="L124">        __CLR4_4_113t13tl9ujsb80.R.inc(1461);try {</span>
+<span class="nc" id="L125">            __CLR4_4_113t13tl9ujsb80.R.inc(1462);BitMatrix matrix = new MultiFormatWriter().encode(</span>
+<span class="nc" id="L126">                    new String(data.getBytes(charset), charset),</span>
+                    BarcodeFormat.QR_CODE,
+                    dimensionWidth,
+                    dimensionHeight,
+                    errorMap);
+<span class="nc" id="L131">            __CLR4_4_113t13tl9ujsb80.R.inc(1463);MatrixToImageWriter.writeToPath(matrix, &quot;png&quot;, Paths.get(fileOutputPath));</span>
+<span class="nc" id="L132">            __CLR4_4_113t13tl9ujsb80.R.inc(1464);success = true;</span>
+<span class="nc" id="L133">        } catch (Exception ex) {</span>
+<span class="nc" id="L134">            __CLR4_4_113t13tl9ujsb80.R.inc(1465);LOGGER.catchException(ex);</span>
+<span class="nc" id="L135">        }</span>
+<span class="nc" id="L136">        __CLR4_4_113t13tl9ujsb80.R.inc(1466);return success;</span>
+<span class="nc" id="L137">    }finally{__CLR4_4_113t13tl9ujsb80.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L140">    public String decode(final File qrCode) {try{__CLR4_4_113t13tl9ujsb80.R.inc(1467);</span>
+<span class="nc" id="L141">        __CLR4_4_113t13tl9ujsb80.R.inc(1468);String decode = null;</span>
+<span class="nc" id="L142">        __CLR4_4_113t13tl9ujsb80.R.inc(1469);try {</span>
+<span class="nc" id="L143">            __CLR4_4_113t13tl9ujsb80.R.inc(1470);BinaryBitmap binaryBitmap</span>
+                    = new BinaryBitmap(
+                            new HybridBinarizer(
+                                    new BufferedImageLuminanceSource(
+<span class="nc" id="L147">                                            ImageIO.read(new FileInputStream(qrCode)))));</span>
+<span class="nc" id="L148">            __CLR4_4_113t13tl9ujsb80.R.inc(1471);decode = new MultiFormatReader().decode(binaryBitmap).getText();</span>
+<span class="nc" id="L149">        } catch (Exception ex) {</span>
+<span class="nc" id="L150">            __CLR4_4_113t13tl9ujsb80.R.inc(1472);LOGGER.catchException(ex);</span>
+<span class="nc" id="L151">        }</span>
+<span class="nc" id="L152">        __CLR4_4_113t13tl9ujsb80.R.inc(1473);return decode;</span>
+<span class="nc" id="L153">    }finally{__CLR4_4_113t13tl9ujsb80.R.flushNeeded();}}</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>

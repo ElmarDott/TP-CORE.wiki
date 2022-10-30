@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>GenericHbmDAO.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">CORE</a> &gt; <a href="index.source.html" class="el_package">org.europa.together.application</a> &gt; <span class="el_source">GenericHbmDAO.java</span></div><h1>GenericHbmDAO.java</h1><pre class="source lang-java linenums">/* $$ This file has been instrumented by Clover 4.4.1#2019101123313948 $$ */package org.europa.together.application;
+
+import java.io.Serializable;
+import java.lang.reflect.ParameterizedType;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+import javax.persistence.EntityManager;
+import javax.persistence.PersistenceContext;
+import javax.persistence.criteria.CriteriaBuilder;
+import javax.persistence.criteria.CriteriaQuery;
+import javax.persistence.criteria.Predicate;
+import javax.persistence.criteria.Root;
+import org.europa.together.business.GenericDAO;
+import org.europa.together.business.JsonTools;
+import org.europa.together.business.Logger;
+import org.europa.together.domain.LogLevel;
+import org.europa.together.domain.JpaPagination;
+import org.europa.together.exceptions.DAOException;
+import org.europa.together.exceptions.JsonProcessingException;
+import org.europa.together.utils.StringUtils;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Repository;
+import org.springframework.transaction.annotation.Transactional;
+
+/**
+ * Abstract implementation of Domain Access Object (DAO) Pattern.
+ *
+ * @param &lt;T&gt; as template.
+ * @param &lt;PK&gt; as PrimaryKey
+ */
+@SuppressWarnings(&quot;unchecked&quot;)
+@Repository
+@Transactional
+public abstract class GenericHbmDAO&lt;T, PK extends Serializable&gt;
+<span class="nc bnc" id="L36" title="All 4 branches missed.">        implements GenericDAO&lt;T, PK&gt; {public static class __CLR4_4_14e4el9ujsb4d{public static com_atlassian_clover.CoverageRecorder R;public static com_atlassian_clover.CloverProfile[] profiles = { };@java.lang.SuppressWarnings(&quot;unchecked&quot;) public static &lt;I, T extends I&gt; I lambdaInc(final int i,final T l,final int si){java.lang.reflect.InvocationHandler h=new java.lang.reflect.InvocationHandler(){public java.lang.Object invoke(java.lang.Object p,java.lang.reflect.Method m,java.lang.Object[] a) throws Throwable{R.inc(i);R.inc(si);try{return m.invoke(l,a);}catch(java.lang.reflect.InvocationTargetException e){throw e.getCause()!=null?e.getCause():new RuntimeException(&quot;Clover failed to invoke instrumented lambda&quot;,e);}}};return (I)java.lang.reflect.Proxy.newProxyInstance(l.getClass().getClassLoader(),l.getClass().getInterfaces(),h);}static{com_atlassian_clover.CoverageRecorder _R=null;try{com_atlassian_clover.CloverVersionInfo.An_old_version_of_clover_is_on_your_compilation_classpath___Please_remove___Required_version_is___4_4_1();if(2019101123313948L!=com_atlassian_clover.CloverVersionInfo.getBuildStamp()){com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: The Clover version used in instrumentation does not match the runtime version. You need to run instrumented classes against the same version of Clover that you instrumented with.&quot;);com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: Instr=4.4.1#2019101123313948,Runtime=&quot;+com_atlassian_clover.CloverVersionInfo.getReleaseNum()+&quot;#&quot;+com_atlassian_clover.CloverVersionInfo.getBuildStamp());}R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getRecorder(&quot;\u002f\u006d\u0065\u0064\u0069\u0061\u002f\u0076\u0065\u0072\u0061\u0063\u0072\u0079\u0070\u0074\u0031\u002f\u0077\u006f\u0072\u006b\u0073\u0070\u0061\u0063\u0065\u002f\u0074\u006f\u0067\u0065\u0074\u0068\u0065\u0072\u0050\u006c\u0061\u0074\u0066\u006f\u0072\u006d\u002f\u006d\u006f\u0064\u0075\u006c\u0065\u0073\u002f\u0063\u006f\u0072\u0065\u002f\u0074\u0061\u0072\u0067\u0065\u0074\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002e\u0064\u0062&quot;,1667085705729L,8589935092L,272,profiles,new java.lang.String[]{&quot;clover.distributed.coverage&quot;,null});}catch(java.lang.SecurityException e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because it has insufficient security privileges. Please consult the Clover documentation on the security policy file changes required. (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.NoClassDefFoundError e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised. Are you sure you have Clover in the runtime classpath? (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.Throwable t){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because of an unexpected error. (&quot;+t.getClass()+&quot;:&quot;+t.getMessage()+&quot;)&quot;);}R=_R;}}public static final com_atlassian_clover.TestNameSniffer __CLR4_4_1_TEST_NAME_SNIFFER=com_atlassian_clover.TestNameSniffer.NULL_INSTANCE;</span>
+
+    private static final long serialVersionUID = 2L;
+<span class="nc" id="L39">    private static final Logger LOGGER = new LogbackLogger(GenericHbmDAO.class);</span>
+
+    /**
+     * JPA Entity Manager for Transactions.
+     */
+    @PersistenceContext
+    @SuppressWarnings(&quot;checkstyle:visibilitymodifier&quot;)
+    public transient EntityManager mainEntityManagerFactory;
+
+    @Autowired
+    private JsonTools&lt;T&gt; jsonTools;
+
+    private final Class&lt;T&gt; genericType;
+
+    /**
+     * Constructor.
+     */
+<span class="nc" id="L56">    public GenericHbmDAO() {try{__CLR4_4_14e4el9ujsb4d.R.inc(158);</span>
+<span class="nc" id="L57">        __CLR4_4_14e4el9ujsb4d.R.inc(159);ParameterizedType clazz = (ParameterizedType) getClass().getGenericSuperclass();</span>
+<span class="nc" id="L58">        __CLR4_4_14e4el9ujsb4d.R.inc(160);genericType = (Class&lt;T&gt;) clazz.getActualTypeArguments()[0];</span>
+<span class="nc" id="L59">        __CLR4_4_14e4el9ujsb4d.R.inc(161);LOGGER.log(&quot;instance class&quot;, LogLevel.INFO);</span>
+<span class="nc" id="L60">    }finally{__CLR4_4_14e4el9ujsb4d.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L63">    public boolean create(final T object) {try{__CLR4_4_14e4el9ujsb4d.R.inc(162);</span>
+<span class="nc" id="L64">        __CLR4_4_14e4el9ujsb4d.R.inc(163);boolean success = false;</span>
+<span class="nc bnc" id="L65" title="All 10 branches missed.">        __CLR4_4_14e4el9ujsb4d.R.inc(164);if ((((object != null)&amp;&amp;(__CLR4_4_14e4el9ujsb4d.R.iget(165)!=0|true))||(__CLR4_4_14e4el9ujsb4d.R.iget(166)==0&amp;false))) {{</span>
+<span class="nc" id="L66">            __CLR4_4_14e4el9ujsb4d.R.inc(167);mainEntityManagerFactory.persist(object);</span>
+<span class="nc" id="L67">            __CLR4_4_14e4el9ujsb4d.R.inc(168);success = true;</span>
+        }
+<span class="nc" id="L69">        }__CLR4_4_14e4el9ujsb4d.R.inc(169);return success;</span>
+<span class="nc" id="L70">    }finally{__CLR4_4_14e4el9ujsb4d.R.flushNeeded();}}</span>
+
+    @Override
+    public void delete(final PK id)
+<span class="nc" id="L74">            throws DAOException {try{__CLR4_4_14e4el9ujsb4d.R.inc(170);</span>
+<span class="nc" id="L75">        __CLR4_4_14e4el9ujsb4d.R.inc(171);T foundObject = find(id);</span>
+<span class="nc bnc" id="L76" title="All 10 branches missed.">        __CLR4_4_14e4el9ujsb4d.R.inc(172);if ((((foundObject != null)&amp;&amp;(__CLR4_4_14e4el9ujsb4d.R.iget(173)!=0|true))||(__CLR4_4_14e4el9ujsb4d.R.iget(174)==0&amp;false))) {{</span>
+<span class="nc" id="L77">            __CLR4_4_14e4el9ujsb4d.R.inc(175);mainEntityManagerFactory.remove(foundObject);</span>
+        } }else {{
+<span class="nc" id="L79">            __CLR4_4_14e4el9ujsb4d.R.inc(176);throw new DAOException(&quot;delete:&quot; + id.toString());</span>
+        }
+<span class="nc" id="L81">    }}finally{__CLR4_4_14e4el9ujsb4d.R.flushNeeded();}}</span>
+
+    @Override
+    public void update(final PK id, final T object)
+<span class="nc" id="L85">            throws DAOException {try{__CLR4_4_14e4el9ujsb4d.R.inc(177);</span>
+<span class="nc bnc" id="L86" title="All 12 branches missed.">        __CLR4_4_14e4el9ujsb4d.R.inc(178);if ((((object != null &amp;&amp; this.find(id) != null)&amp;&amp;(__CLR4_4_14e4el9ujsb4d.R.iget(179)!=0|true))||(__CLR4_4_14e4el9ujsb4d.R.iget(180)==0&amp;false))) {{</span>
+<span class="nc" id="L87">            __CLR4_4_14e4el9ujsb4d.R.inc(181);mainEntityManagerFactory.merge(object);</span>
+<span class="nc" id="L88">            __CLR4_4_14e4el9ujsb4d.R.inc(182);LOGGER.log(&quot;DAO (&quot; + object.getClass().getSimpleName() + &quot;) update&quot;,</span>
+                    LogLevel.TRACE);
+        } }else {{
+<span class="nc" id="L91">            __CLR4_4_14e4el9ujsb4d.R.inc(183);String message = &quot;update faild. -&gt; &quot;;</span>
+<span class="nc bnc" id="L92" title="All 10 branches missed.">            __CLR4_4_14e4el9ujsb4d.R.inc(184);if ((((id != null)&amp;&amp;(__CLR4_4_14e4el9ujsb4d.R.iget(185)!=0|true))||(__CLR4_4_14e4el9ujsb4d.R.iget(186)==0&amp;false))) {{</span>
+<span class="nc" id="L93">                __CLR4_4_14e4el9ujsb4d.R.inc(187);message += id.toString();</span>
+            }
+<span class="nc bnc" id="L95" title="All 10 branches missed.">            }__CLR4_4_14e4el9ujsb4d.R.inc(188);if ((((object != null)&amp;&amp;(__CLR4_4_14e4el9ujsb4d.R.iget(189)!=0|true))||(__CLR4_4_14e4el9ujsb4d.R.iget(190)==0&amp;false))) {{</span>
+<span class="nc" id="L96">                __CLR4_4_14e4el9ujsb4d.R.inc(191);message += &quot; : &quot; + object.toString();</span>
+            }
+<span class="nc" id="L98">            }__CLR4_4_14e4el9ujsb4d.R.inc(192);throw new DAOException(message);</span>
+        }
+<span class="nc" id="L100">    }}finally{__CLR4_4_14e4el9ujsb4d.R.flushNeeded();}}</span>
+
+    @Override
+    @Transactional(readOnly = true)
+<span class="nc" id="L104">    public long countAllElements() {try{__CLR4_4_14e4el9ujsb4d.R.inc(193);</span>
+<span class="nc" id="L105">        __CLR4_4_14e4el9ujsb4d.R.inc(194);CriteriaBuilder builder = mainEntityManagerFactory.getCriteriaBuilder();</span>
+<span class="nc" id="L106">        __CLR4_4_14e4el9ujsb4d.R.inc(195);CriteriaQuery&lt;T&gt; query = builder.createQuery(genericType);</span>
+        // create Criteria
+<span class="nc" id="L108">        __CLR4_4_14e4el9ujsb4d.R.inc(196);query.from(genericType);</span>
+<span class="nc" id="L109">        __CLR4_4_14e4el9ujsb4d.R.inc(197);return mainEntityManagerFactory.createQuery(query).getResultList().size();</span>
+<span class="nc" id="L110">    }finally{__CLR4_4_14e4el9ujsb4d.R.flushNeeded();}}</span>
+
+    @Override
+    @Transactional(readOnly = true)
+<span class="nc" id="L114">    public List&lt;T&gt; listAllElements(final JpaPagination pivotElement) {try{__CLR4_4_14e4el9ujsb4d.R.inc(198);</span>
+<span class="nc" id="L115">        __CLR4_4_14e4el9ujsb4d.R.inc(199);LOGGER.log(&quot;GenericDAO: &quot; + pivotElement.toString(), LogLevel.DEBUG);</span>
+<span class="nc" id="L116">        __CLR4_4_14e4el9ujsb4d.R.inc(200);CriteriaBuilder builder = mainEntityManagerFactory.getCriteriaBuilder();</span>
+<span class="nc" id="L117">        __CLR4_4_14e4el9ujsb4d.R.inc(201);CriteriaQuery&lt;T&gt; query = builder.createQuery(genericType);</span>
+<span class="nc" id="L118">        __CLR4_4_14e4el9ujsb4d.R.inc(202);Root&lt;T&gt; root = query.from(genericType);</span>
+<span class="nc" id="L119">        __CLR4_4_14e4el9ujsb4d.R.inc(203);int limit = pivotElement.getPageSize();</span>
+        // skip pagination
+<span class="nc" id="L121">        __CLR4_4_14e4el9ujsb4d.R.inc(204);int countedResults = mainEntityManagerFactory.createQuery(query).getResultList().size();</span>
+<span class="nc bnc" id="L122" title="All 12 branches missed.">        __CLR4_4_14e4el9ujsb4d.R.inc(205);if ((((limit == 0 || limit &gt;= countedResults)&amp;&amp;(__CLR4_4_14e4el9ujsb4d.R.iget(206)!=0|true))||(__CLR4_4_14e4el9ujsb4d.R.iget(207)==0&amp;false))) {{</span>
+<span class="nc" id="L123">            __CLR4_4_14e4el9ujsb4d.R.inc(208);limit = countedResults;</span>
+        }
+        // order the result set
+<span class="nc bnc" id="L126" title="All 10 branches missed.">        }__CLR4_4_14e4el9ujsb4d.R.inc(209);if ((((pivotElement.getSorting().equals(JpaPagination.ORDER_ASC))&amp;&amp;(__CLR4_4_14e4el9ujsb4d.R.iget(210)!=0|true))||(__CLR4_4_14e4el9ujsb4d.R.iget(211)==0&amp;false))) {{</span>
+<span class="nc" id="L127">            __CLR4_4_14e4el9ujsb4d.R.inc(212);query.orderBy(builder.asc(root.get(pivotElement.getPrimaryKey())));</span>
+        } }else {{
+<span class="nc" id="L129">            __CLR4_4_14e4el9ujsb4d.R.inc(213);query.orderBy(builder.desc(root.get(pivotElement.getPrimaryKey())));</span>
+        }
+<span class="nc bnc" id="L131" title="All 10 branches missed.">        }__CLR4_4_14e4el9ujsb4d.R.inc(214);if ((((!StringUtils.isEmpty(pivotElement.getAdditionalOrdering()))&amp;&amp;(__CLR4_4_14e4el9ujsb4d.R.iget(215)!=0|true))||(__CLR4_4_14e4el9ujsb4d.R.iget(216)==0&amp;false))) {{</span>
+<span class="nc" id="L132">            __CLR4_4_14e4el9ujsb4d.R.inc(217);query.orderBy(builder.asc(root.get(pivotElement.getAdditionalOrdering())));</span>
+        }
+        // put everything together
+<span class="nc" id="L135">        }__CLR4_4_14e4el9ujsb4d.R.inc(218);List&lt;Predicate&gt; filters = calculatePredicates(builder, root, pivotElement);</span>
+<span class="nc bnc" id="L136" title="All 10 branches missed.">        __CLR4_4_14e4el9ujsb4d.R.inc(219);if ((((!filters.isEmpty())&amp;&amp;(__CLR4_4_14e4el9ujsb4d.R.iget(220)!=0|true))||(__CLR4_4_14e4el9ujsb4d.R.iget(221)==0&amp;false))) {{</span>
+<span class="nc" id="L137">            __CLR4_4_14e4el9ujsb4d.R.inc(222);query.where(filters.toArray(new Predicate[filters.size()]));</span>
+        }
+<span class="nc" id="L139">        }__CLR4_4_14e4el9ujsb4d.R.inc(223);List&lt;T&gt; results = mainEntityManagerFactory.createQuery(query)</span>
+<span class="nc" id="L140">                .setMaxResults(limit).getResultList();</span>
+<span class="nc" id="L141">        __CLR4_4_14e4el9ujsb4d.R.inc(224);return results;</span>
+<span class="nc" id="L142">    }finally{__CLR4_4_14e4el9ujsb4d.R.flushNeeded();}}</span>
+
+    @Override
+    @Transactional(readOnly = true)
+<span class="nc" id="L146">    public PK getPrimaryKeyOfObject(final T object) {try{__CLR4_4_14e4el9ujsb4d.R.inc(225);</span>
+<span class="nc" id="L147">        __CLR4_4_14e4el9ujsb4d.R.inc(226);PK returnVal = null;</span>
+<span class="nc bnc" id="L148" title="All 10 branches missed.">        __CLR4_4_14e4el9ujsb4d.R.inc(227);if ((((object != null)&amp;&amp;(__CLR4_4_14e4el9ujsb4d.R.iget(228)!=0|true))||(__CLR4_4_14e4el9ujsb4d.R.iget(229)==0&amp;false))) {{</span>
+<span class="nc" id="L149">            __CLR4_4_14e4el9ujsb4d.R.inc(230);returnVal = (PK) mainEntityManagerFactory.getEntityManagerFactory()</span>
+<span class="nc" id="L150">                    .getPersistenceUnitUtil().getIdentifier(object);</span>
+<span class="nc" id="L151">            __CLR4_4_14e4el9ujsb4d.R.inc(231);LOGGER.log(&quot;DAO (&quot; + object.getClass().getSimpleName() + &quot;) IDX=&quot;</span>
+                    + returnVal, LogLevel.TRACE);
+        } }else {{
+<span class="nc" id="L154">            __CLR4_4_14e4el9ujsb4d.R.inc(232);LOGGER.log(&quot;getPrimaryKeyOfObject() : Object is null.&quot;, LogLevel.WARN);</span>
+        }
+<span class="nc" id="L156">        }__CLR4_4_14e4el9ujsb4d.R.inc(233);return returnVal;</span>
+<span class="nc" id="L157">    }finally{__CLR4_4_14e4el9ujsb4d.R.flushNeeded();}}</span>
+
+    @Override
+    public String serializeAsJson(final T object)
+<span class="nc" id="L161">            throws JsonProcessingException {try{__CLR4_4_14e4el9ujsb4d.R.inc(234);</span>
+<span class="nc" id="L162">        __CLR4_4_14e4el9ujsb4d.R.inc(235);return jsonTools.serializeAsJsonObject(object);</span>
+<span class="nc" id="L163">    }finally{__CLR4_4_14e4el9ujsb4d.R.flushNeeded();}}</span>
+
+    @Override
+    public T deserializeJsonAsObject(final String json, final Class&lt;T&gt; object)
+<span class="nc" id="L167">            throws JsonProcessingException, ClassNotFoundException {try{__CLR4_4_14e4el9ujsb4d.R.inc(236);</span>
+<span class="nc" id="L168">        __CLR4_4_14e4el9ujsb4d.R.inc(237);return jsonTools.deserializeJsonAsObject(json, object);</span>
+<span class="nc" id="L169">    }finally{__CLR4_4_14e4el9ujsb4d.R.flushNeeded();}}</span>
+
+    @Override
+    public List&lt;T&gt; deserializeJsonAsList(final String json)
+<span class="nc" id="L173">            throws JsonProcessingException, ClassNotFoundException {try{__CLR4_4_14e4el9ujsb4d.R.inc(238);</span>
+<span class="nc" id="L174">        __CLR4_4_14e4el9ujsb4d.R.inc(239);return jsonTools.deserializeJsonAsList(json);</span>
+<span class="nc" id="L175">    }finally{__CLR4_4_14e4el9ujsb4d.R.flushNeeded();}}</span>
+
+    @Override
+    @Transactional(readOnly = true)
+<span class="nc" id="L179">    public T find(final PK id) {try{__CLR4_4_14e4el9ujsb4d.R.inc(240);</span>
+<span class="nc" id="L180">        __CLR4_4_14e4el9ujsb4d.R.inc(241);T retVal = mainEntityManagerFactory.find(genericType, id);</span>
+<span class="nc" id="L181">        __CLR4_4_14e4el9ujsb4d.R.inc(242);return retVal;</span>
+<span class="nc" id="L182">    }finally{__CLR4_4_14e4el9ujsb4d.R.flushNeeded();}}</span>
+
+    //### ######################################################################
+    private List&lt;Predicate&gt; calculatePredicates(final CriteriaBuilder builder, final Root&lt;T&gt; root,
+<span class="nc" id="L186">            final JpaPagination pivotElement) {try{__CLR4_4_14e4el9ujsb4d.R.inc(243);</span>
+<span class="nc" id="L187">        __CLR4_4_14e4el9ujsb4d.R.inc(244);List&lt;Predicate&gt; filters = new ArrayList&lt;&gt;();</span>
+        // get the break element
+<span class="nc bnc" id="L189" title="All 10 branches missed.">        __CLR4_4_14e4el9ujsb4d.R.inc(245);if ((((!StringUtils.isEmpty(pivotElement.getPageBreak()))&amp;&amp;(__CLR4_4_14e4el9ujsb4d.R.iget(246)!=0|true))||(__CLR4_4_14e4el9ujsb4d.R.iget(247)==0&amp;false))) {{</span>
+<span class="nc bnc" id="L190" title="All 10 branches missed.">            __CLR4_4_14e4el9ujsb4d.R.inc(248);if ((((pivotElement.getPaging().equals(JpaPagination.PAGING_FOREWARD))&amp;&amp;(__CLR4_4_14e4el9ujsb4d.R.iget(249)!=0|true))||(__CLR4_4_14e4el9ujsb4d.R.iget(250)==0&amp;false))) {{</span>
+<span class="nc" id="L191">                __CLR4_4_14e4el9ujsb4d.R.inc(251);filters.add(builder.greaterThanOrEqualTo(root.get(pivotElement.getPrimaryKey()),</span>
+<span class="nc" id="L192">                        pivotElement.getPageBreak()</span>
+                ));
+            } }else {{
+<span class="nc" id="L195">                __CLR4_4_14e4el9ujsb4d.R.inc(252);filters.add(builder.lessThanOrEqualTo(root.get(pivotElement.getPrimaryKey()),</span>
+<span class="nc" id="L196">                        pivotElement.getPageBreak()</span>
+                ));
+            }
+        }}
+<span class="nc bnc" id="L200" title="All 10 branches missed.">        }__CLR4_4_14e4el9ujsb4d.R.inc(253);if ((((!pivotElement.getFilterStringCriteria().isEmpty())&amp;&amp;(__CLR4_4_14e4el9ujsb4d.R.iget(254)!=0|true))||(__CLR4_4_14e4el9ujsb4d.R.iget(255)==0&amp;false))) {{</span>
+<span class="nc" id="L201">            __CLR4_4_14e4el9ujsb4d.R.inc(256);for (Map.Entry&lt;String, String&gt; entry</span>
+<span class="nc bnc" id="L202" title="All 2 branches missed.">                    : pivotElement.getFilterStringCriteria().entrySet()) {{</span>
+<span class="nc" id="L203">                __CLR4_4_14e4el9ujsb4d.R.inc(257);filters.add(</span>
+<span class="nc" id="L204">                        builder.equal(root.get(entry.getKey()), entry.getValue()));</span>
+            }
+<span class="nc" id="L206">        }} }else {{</span>
+<span class="nc" id="L207">            __CLR4_4_14e4el9ujsb4d.R.inc(258);LOGGER.log(&quot;No String based filters are set.&quot;, LogLevel.DEBUG);</span>
+        }
+<span class="nc bnc" id="L209" title="All 10 branches missed.">        }__CLR4_4_14e4el9ujsb4d.R.inc(259);if ((((!pivotElement.getFilterBooleanCriteria().isEmpty())&amp;&amp;(__CLR4_4_14e4el9ujsb4d.R.iget(260)!=0|true))||(__CLR4_4_14e4el9ujsb4d.R.iget(261)==0&amp;false))) {{</span>
+<span class="nc" id="L210">            __CLR4_4_14e4el9ujsb4d.R.inc(262);for (Map.Entry&lt;String, Boolean&gt; entry</span>
+<span class="nc bnc" id="L211" title="All 2 branches missed.">                    : pivotElement.getFilterBooleanCriteria().entrySet()) {{</span>
+<span class="nc" id="L212">                __CLR4_4_14e4el9ujsb4d.R.inc(263);filters.add(</span>
+<span class="nc" id="L213">                        builder.equal(root.get(entry.getKey()), entry.getValue()));</span>
+            }
+<span class="nc" id="L215">        }} }else {{</span>
+<span class="nc" id="L216">            __CLR4_4_14e4el9ujsb4d.R.inc(264);LOGGER.log(&quot;No Boolean based filters are set.&quot;, LogLevel.DEBUG);</span>
+        }
+<span class="nc bnc" id="L218" title="All 10 branches missed.">        }__CLR4_4_14e4el9ujsb4d.R.inc(265);if ((((!pivotElement.getFilterIntegerCriteria().isEmpty())&amp;&amp;(__CLR4_4_14e4el9ujsb4d.R.iget(266)!=0|true))||(__CLR4_4_14e4el9ujsb4d.R.iget(267)==0&amp;false))) {{</span>
+<span class="nc" id="L219">            __CLR4_4_14e4el9ujsb4d.R.inc(268);for (Map.Entry&lt;String, Integer&gt; entry</span>
+<span class="nc bnc" id="L220" title="All 2 branches missed.">                    : pivotElement.getFilterIntegerCriteria().entrySet()) {{</span>
+<span class="nc" id="L221">                __CLR4_4_14e4el9ujsb4d.R.inc(269);filters.add(</span>
+<span class="nc" id="L222">                        builder.equal(root.get(entry.getKey()), entry.getValue()));</span>
+            }
+<span class="nc" id="L224">        }} }else {{</span>
+<span class="nc" id="L225">            __CLR4_4_14e4el9ujsb4d.R.inc(270);LOGGER.log(&quot;No Integer based filters are set.&quot;, LogLevel.DEBUG);</span>
+        }
+<span class="nc" id="L227">        }__CLR4_4_14e4el9ujsb4d.R.inc(271);return filters;</span>
+<span class="nc" id="L228">    }finally{__CLR4_4_14e4el9ujsb4d.R.flushNeeded();}}</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>

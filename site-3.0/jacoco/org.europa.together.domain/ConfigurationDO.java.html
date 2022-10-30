@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>ConfigurationDO.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">CORE</a> &gt; <a href="index.source.html" class="el_package">org.europa.together.domain</a> &gt; <span class="el_source">ConfigurationDO.java</span></div><h1>ConfigurationDO.java</h1><pre class="source lang-java linenums">/* $$ This file has been instrumented by Clover 4.4.1#2019101123313948 $$ */package org.europa.together.domain;
+
+import java.io.Serializable;
+import java.util.Objects;
+import javax.persistence.Column;
+import javax.persistence.Entity;
+import javax.persistence.Id;
+import javax.persistence.Index;
+import javax.persistence.PrePersist;
+import javax.persistence.Table;
+import javax.persistence.UniqueConstraint;
+import org.europa.together.application.LogbackLogger;
+import org.europa.together.business.Logger;
+import org.europa.together.utils.StringUtils;
+
+/**
+ * Application wide configuration with key=value entries. For an easier
+ * maintenance are entries with module-name, module-version and a deprecated
+ * marker extended.
+ */
+@Entity
+@Table(name = &quot;APP_CONFIG&quot;,
+        //CHECKSTYLE:OFF
+        indexes = {
+            @Index(columnList = &quot;CONF_KEY&quot;, name = &quot;configuration_key&quot;),
+            @Index(columnList = &quot;MODUL_NAME&quot;, name = &quot;modul_name&quot;),
+            @Index(columnList = &quot;CONF_SET&quot;, name = &quot;configuration_set&quot;)
+        },
+        //CHECKSTYLE:ON
+        uniqueConstraints = {
+            @UniqueConstraint(columnNames
+                    = {&quot;MODUL_NAME&quot;, &quot;SERVICE_VERSION&quot;, &quot;CONF_KEY&quot;})
+        }
+)
+<span class="nc bnc" id="L35" title="All 4 branches missed.">public class ConfigurationDO implements Serializable {public static class __CLR4_4_11bb1bbl9ujsba4{public static com_atlassian_clover.CoverageRecorder R;public static com_atlassian_clover.CloverProfile[] profiles = { };@java.lang.SuppressWarnings(&quot;unchecked&quot;) public static &lt;I, T extends I&gt; I lambdaInc(final int i,final T l,final int si){java.lang.reflect.InvocationHandler h=new java.lang.reflect.InvocationHandler(){public java.lang.Object invoke(java.lang.Object p,java.lang.reflect.Method m,java.lang.Object[] a) throws Throwable{R.inc(i);R.inc(si);try{return m.invoke(l,a);}catch(java.lang.reflect.InvocationTargetException e){throw e.getCause()!=null?e.getCause():new RuntimeException(&quot;Clover failed to invoke instrumented lambda&quot;,e);}}};return (I)java.lang.reflect.Proxy.newProxyInstance(l.getClass().getClassLoader(),l.getClass().getInterfaces(),h);}static{com_atlassian_clover.CoverageRecorder _R=null;try{com_atlassian_clover.CloverVersionInfo.An_old_version_of_clover_is_on_your_compilation_classpath___Please_remove___Required_version_is___4_4_1();if(2019101123313948L!=com_atlassian_clover.CloverVersionInfo.getBuildStamp()){com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: The Clover version used in instrumentation does not match the runtime version. You need to run instrumented classes against the same version of Clover that you instrumented with.&quot;);com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: Instr=4.4.1#2019101123313948,Runtime=&quot;+com_atlassian_clover.CloverVersionInfo.getReleaseNum()+&quot;#&quot;+com_atlassian_clover.CloverVersionInfo.getBuildStamp());}R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getRecorder(&quot;\u002f\u006d\u0065\u0064\u0069\u0061\u002f\u0076\u0065\u0072\u0061\u0063\u0072\u0079\u0070\u0074\u0031\u002f\u0077\u006f\u0072\u006b\u0073\u0070\u0061\u0063\u0065\u002f\u0074\u006f\u0067\u0065\u0074\u0068\u0065\u0072\u0050\u006c\u0061\u0074\u0066\u006f\u0072\u006d\u002f\u006d\u006f\u0064\u0075\u006c\u0065\u0073\u002f\u0063\u006f\u0072\u0065\u002f\u0074\u0061\u0072\u0067\u0065\u0074\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002e\u0064\u0062&quot;,1667085705729L,8589935092L,1784,profiles,new java.lang.String[]{&quot;clover.distributed.coverage&quot;,null});}catch(java.lang.SecurityException e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because it has insufficient security privileges. Please consult the Clover documentation on the security policy file changes required. (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.NoClassDefFoundError e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised. Are you sure you have Clover in the runtime classpath? (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.Throwable t){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because of an unexpected error. (&quot;+t.getClass()+&quot;:&quot;+t.getMessage()+&quot;)&quot;);}R=_R;}}public static final com_atlassian_clover.TestNameSniffer __CLR4_4_1_TEST_NAME_SNIFFER=com_atlassian_clover.TestNameSniffer.NULL_INSTANCE;</span>
+
+    private static final long serialVersionUID = 102L;
+<span class="nc" id="L38">    private static final Logger LOGGER = new LogbackLogger(ConfigurationDO.class);</span>
+
+    /**
+     * The name of the used database table for this domain object.
+     */
+    public static final String TABLE_NAME = &quot;APP_CONFIG&quot;;
+
+    @Id //validate uuid
+    @Column(name = &quot;IDX&quot;)
+    private String uuid;
+
+    @Column(name = &quot;CONF_KEY&quot;, nullable = false)
+    private String key;
+
+    @Column(name = &quot;CONF_VALUE&quot;)
+    private String value;
+
+    @Column(name = &quot;DEFAULT_VALUE&quot;, nullable = false)
+    private String defaultValue;
+
+    @Column(name = &quot;MODUL_NAME&quot;, nullable = false)
+    private String modulName;
+
+    @Column(name = &quot;SERVICE_VERSION&quot;, nullable = false)
+    private String version;
+
+    @Column(name = &quot;CONF_SET&quot;, nullable = false)
+    private String configurationSet;
+
+    @Column(name = &quot;DEPRECATED&quot;, nullable = false)
+    private boolean deprecated;
+
+    @Column(name = &quot;MANDATORY&quot;, nullable = false)
+    private boolean mandatory;
+
+    @Column(name = &quot;COMMENT&quot;)
+    private String comment;
+
+    /**
+     * Constructor.
+     */
+<span class="nc" id="L79">    public ConfigurationDO() {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1703);</span>
+        //PreSet
+<span class="nc" id="L81">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1704);this.uuid = StringUtils.generateUUID();</span>
+<span class="nc" id="L82">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Constructor.
+     *
+     * @param key as String
+     * @param value as String
+     * @param modulName as String
+     * @param version as String
+     */
+    public ConfigurationDO(final String key, final String value, final String modulName,
+<span class="nc" id="L93">            final String version) {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1705);</span>
+        //PreSet
+<span class="nc" id="L95">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1706);this.uuid = StringUtils.generateUUID();</span>
+        //mandatory
+<span class="nc" id="L97">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1707);this.modulName = modulName;</span>
+<span class="nc" id="L98">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1708);this.version = version;</span>
+<span class="nc" id="L99">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1709);this.key = key;</span>
+<span class="nc" id="L100">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1710);this.value = value;</span>
+        //optional
+<span class="nc" id="L102">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1711);this.configurationSet = &quot;default&quot;;</span>
+<span class="nc" id="L103">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1712);this.defaultValue = &quot;NIL&quot;;</span>
+<span class="nc" id="L104">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1713);this.deprecated = false;</span>
+<span class="nc" id="L105">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1714);this.mandatory = false;</span>
+<span class="nc" id="L106">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1715);this.comment = &quot;&quot;;</span>
+<span class="nc" id="L107">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Actions who have to performed before objects get persisted. e.g. cerate
+     * default entries in the database.
+     */
+    @PrePersist
+<span class="nc" id="L114">    public void prePersist() {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1716);</span>
+<span class="nc" id="L115">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1717);this.configurationSet = &quot;default&quot;;</span>
+<span class="nc" id="L116">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1718);this.defaultValue = &quot;NIL&quot;;</span>
+<span class="nc" id="L117">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1719);this.deprecated = false;</span>
+<span class="nc" id="L118">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1720);this.mandatory = false;</span>
+<span class="nc" id="L119">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1721);LOGGER.log(&quot;@PrePersist [ConfigurationDO]&quot;, LogLevel.INFO);</span>
+<span class="nc" id="L120">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    //&lt;editor-fold defaultstate=&quot;collapsed&quot; desc=&quot;Getter / Setter&quot;&gt;
+    /**
+     * Show if entry is deprecated.
+     *
+     * @return true if is deprecated
+     */
+<span class="nc" id="L128">    public boolean isDeprecated() {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1722);</span>
+<span class="nc" id="L129">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1723);return deprecated;</span>
+<span class="nc" id="L130">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Mark if an configuration entry is mandatory.
+     *
+     * @return true if is mandatory
+     */
+<span class="nc" id="L137">    public boolean isMandatory() {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1724);</span>
+<span class="nc" id="L138">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1725);return mandatory;</span>
+<span class="nc" id="L139">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Set the comment.
+     *
+     * @param comment as String
+     */
+<span class="nc" id="L146">    public void setComment(final String comment) {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1726);</span>
+<span class="nc" id="L147">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1727);this.comment = comment;</span>
+<span class="nc" id="L148">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Set the configuration set.
+     *
+     * @param configurationSet as String
+     */
+<span class="nc" id="L155">    public void setConfigurationSet(final String configurationSet) {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1728);</span>
+<span class="nc" id="L156">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1729);this.configurationSet = configurationSet;</span>
+<span class="nc" id="L157">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Set the default value.
+     *
+     * @param defaultValue as String
+     */
+<span class="nc" id="L164">    public void setDefaultValue(final String defaultValue) {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1730);</span>
+<span class="nc" id="L165">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1731);this.defaultValue = defaultValue;</span>
+<span class="nc" id="L166">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Set if a entry is deprecated.
+     *
+     * @param deprecated as boolean
+     */
+<span class="nc" id="L173">    public void setDeprecated(final boolean deprecated) {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1732);</span>
+<span class="nc" id="L174">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1733);this.deprecated = deprecated;</span>
+<span class="nc" id="L175">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Set if a entry is mandatory.
+     *
+     * @param mandatory as boolean
+     */
+<span class="nc" id="L182">    public void setMandatory(final boolean mandatory) {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1734);</span>
+<span class="nc" id="L183">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1735);this.mandatory = mandatory;</span>
+<span class="nc" id="L184">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Set key.
+     *
+     * @param key as String
+     */
+<span class="nc" id="L191">    public void setKey(final String key) {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1736);</span>
+<span class="nc" id="L192">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1737);this.key = key;</span>
+<span class="nc" id="L193">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Set module\u00b4name.
+     *
+     * @param modulName as String
+     */
+<span class="nc" id="L200">    public void setModulName(final String modulName) {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1738);</span>
+<span class="nc" id="L201">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1739);this.modulName = modulName;</span>
+<span class="nc" id="L202">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Set the UUID.
+     *
+     * @param uuid as String
+     */
+<span class="nc" id="L209">    public void setUuid(final String uuid) {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1740);</span>
+<span class="nc" id="L210">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1741);this.uuid = uuid;</span>
+<span class="nc" id="L211">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Set value.
+     *
+     * @param value as String
+     */
+<span class="nc" id="L218">    public void setValue(final String value) {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1742);</span>
+<span class="nc" id="L219">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1743);this.value = value;</span>
+<span class="nc" id="L220">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Set version of module.
+     *
+     * @param version as String
+     */
+<span class="nc" id="L227">    public void setVersion(final String version) {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1744);</span>
+<span class="nc" id="L228">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1745);this.version = version;</span>
+<span class="nc" id="L229">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Get the comment.
+     *
+     * @return comment as String
+     */
+<span class="nc" id="L236">    public String getComment() {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1746);</span>
+<span class="nc" id="L237">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1747);return comment;</span>
+<span class="nc" id="L238">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Get the configuration set.
+     *
+     * @return ConfigurationSet as String.
+     */
+<span class="nc" id="L245">    public String getConfigurationSet() {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1748);</span>
+<span class="nc" id="L246">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1749);return configurationSet;</span>
+<span class="nc" id="L247">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Get the default value.
+     *
+     * @return dafaultValue as String
+     */
+<span class="nc" id="L254">    public String getDefaultValue() {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1750);</span>
+<span class="nc" id="L255">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1751);return defaultValue;</span>
+<span class="nc" id="L256">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Get the key.
+     *
+     * @return key as String
+     */
+<span class="nc" id="L263">    public String getKey() {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1752);</span>
+<span class="nc" id="L264">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1753);return key;</span>
+<span class="nc" id="L265">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Get Modulename.
+     *
+     * @return modulename as String
+     */
+<span class="nc" id="L272">    public String getModulName() {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1754);</span>
+<span class="nc" id="L273">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1755);return modulName;</span>
+<span class="nc" id="L274">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Get the UUID.
+     *
+     * @return UUID as String
+     */
+<span class="nc" id="L281">    public String getUuid() {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1756);</span>
+<span class="nc" id="L282">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1757);return uuid;</span>
+<span class="nc" id="L283">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Get value.
+     *
+     * @return value as String
+     */
+<span class="nc" id="L290">    public String getValue() {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1758);</span>
+<span class="nc" id="L291">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1759);return value;</span>
+<span class="nc" id="L292">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    /**
+     * Get module version.
+     *
+     * @return moduleversion as String
+     */
+<span class="nc" id="L299">    public String getVersion() {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1760);</span>
+<span class="nc" id="L300">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1761);return version;</span>
+<span class="nc" id="L301">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+    //&lt;/editor-fold&gt;
+
+    @Override
+<span class="nc" id="L305">    public boolean equals(final Object obj) {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1762);</span>
+
+<span class="nc" id="L307">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1763);boolean success = false;</span>
+<span class="nc bnc" id="L308" title="All 12 branches missed.">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1764);if ((((obj != null &amp;&amp; obj instanceof ConfigurationDO)&amp;&amp;(__CLR4_4_11bb1bbl9ujsba4.R.iget(1765)!=0|true))||(__CLR4_4_11bb1bbl9ujsba4.R.iget(1766)==0&amp;false))) {{</span>
+
+<span class="nc bnc" id="L310" title="All 10 branches missed.">            __CLR4_4_11bb1bbl9ujsba4.R.inc(1767);if ((((this == obj)&amp;&amp;(__CLR4_4_11bb1bbl9ujsba4.R.iget(1768)!=0|true))||(__CLR4_4_11bb1bbl9ujsba4.R.iget(1769)==0&amp;false))) {{</span>
+<span class="nc" id="L311">                __CLR4_4_11bb1bbl9ujsba4.R.inc(1770);success = true;</span>
+            } }else {{
+
+<span class="nc" id="L314">                __CLR4_4_11bb1bbl9ujsba4.R.inc(1771);final ConfigurationDO other = (ConfigurationDO) obj;</span>
+<span class="nc bnc" id="L315" title="All 2 branches missed.">                __CLR4_4_11bb1bbl9ujsba4.R.inc(1772);if ((((Objects.equals(this.key, other.key)</span>
+<span class="nc bnc" id="L316" title="All 2 branches missed.">                        &amp;&amp; Objects.equals(this.modulName, other.modulName)</span>
+<span class="nc bnc" id="L317" title="All 10 branches missed.">                        &amp;&amp; Objects.equals(this.version, other.version))&amp;&amp;(__CLR4_4_11bb1bbl9ujsba4.R.iget(1773)!=0|true))||(__CLR4_4_11bb1bbl9ujsba4.R.iget(1774)==0&amp;false))) {{</span>
+<span class="nc" id="L318">                    __CLR4_4_11bb1bbl9ujsba4.R.inc(1775);success = true;</span>
+                }
+            }}
+        }}
+<span class="nc" id="L322">        }__CLR4_4_11bb1bbl9ujsba4.R.inc(1776);return success;</span>
+<span class="nc" id="L323">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L326">    public int hashCode() {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1777);</span>
+<span class="nc" id="L327">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1778);int hash = Objects.hashCode(this.key);</span>
+<span class="nc" id="L328">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1779);hash += Objects.hashCode(this.modulName);</span>
+<span class="nc" id="L329">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1780);hash += Objects.hashCode(this.version);</span>
+<span class="nc" id="L330">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1781);return hash;</span>
+<span class="nc" id="L331">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+
+    @Override
+<span class="nc" id="L334">    public String toString() {try{__CLR4_4_11bb1bbl9ujsba4.R.inc(1782);</span>
+<span class="nc" id="L335">        __CLR4_4_11bb1bbl9ujsba4.R.inc(1783);return &quot;ConfigurationDO{&quot; + &quot;uuid=&quot; + uuid</span>
+                + &quot;, key=&quot; + key
+                + &quot;, value=&quot; + value
+                + &quot;, defaultValue=&quot; + defaultValue
+                + &quot;, modulName=&quot; + modulName
+                + &quot;, configurationSet=&quot; + configurationSet
+                + &quot;, version=&quot; + version
+                + &quot;, deprecated=&quot; + deprecated
+                + &quot;, mandatory=&quot; + mandatory
+                + &quot;, comment=&quot; + comment + '}';
+<span class="nc" id="L345">    }finally{__CLR4_4_11bb1bbl9ujsba4.R.flushNeeded();}}</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>

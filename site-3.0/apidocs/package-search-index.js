@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"org.europa.together.application"},{"l":"org.europa.together.application.internal"},{"l":"org.europa.together.business"},{"l":"org.europa.together.domain"},{"l":"org.europa.together.exceptions"},{"l":"org.europa.together.service"},{"l":"org.europa.together.utils"}];updateSearchResults();

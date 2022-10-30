@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+
+    
+    
+    <link rel="SHORTCUT ICON" href="img/clover.ico" />
+
+    <link rel="stylesheet" href="aui/css/aui.min.css" media="all"/>
+    <link rel="stylesheet" href="aui/css/aui-experimental.min.css" media="all"/>
+    <!--[if IE 9]><link rel="stylesheet" href="aui/css/aui-ie9.min.css" media="all"/><![endif]-->
+
+    <style type="text/css" media="all">
+        @import url('style.css');
+        @import url('tree.css');
+        
+    </style>
+
+    <script src="jquery-1.8.3.min.js" type="text/javascript"></script>
+    <script src="aui/js/aui.min.js" type="text/javascript"></script>
+    <script src="aui/js/aui-experimental.min.js" type="text/javascript"></script>
+    <script src="aui/js/aui-soy.min.js" type="text/javascript"></script>
+
+    <script src="package-nodes-tree.js" type="text/javascript"></script>
+    <script src="clover-tree.js" type="text/javascript"></script>
+    <script src="clover.js" type="text/javascript"></script>
+    <script src="clover-descriptions.js" type="text/javascript"></script>
+    <script src="cloud.js" type="text/javascript"></script>
+
+            <title>together Platform [Module:core] - Coverage Report</title>
+    </head>
+
+<body  >
+    <div id="page">
+        
+        
+
+
+<header id="header" role="banner">
+    <nav class="aui-header aui-dropdown2-trigger-group" role="navigation">
+        <div class="aui-header-inner">
+            <div class="aui-header-primary">
+                <h1 id="logo" class="aui-header-logo aui-header-logo-clover">
+                    <a href="http://openclover.org" title="Visit OpenClover home page"><span class="aui-header-logo-device">OpenClover</span></a>
+                </h1>
+                                <ul class="aui-nav">
+                    <li>
+                        <a href="#dropdown2-jira3" aria-owns="dropdown2-jira3" aria-haspopup="true"
+                           class="aui-dropdown2-trigger" aria-controls="dropdown2-header7">
+                            Linked reports
+                            <span class="aui-icon-dropdown"></span>
+                        </a>
+
+                        <div class="aui-dropdown2 aui-style-default aui-dropdown2-in-header" id="dropdown2-jira3"
+                             style="display: none; top: 40px; min-width: 160px; left: 1213px; " aria-hidden="true">
+                            <div class="aui-dropdown2-section">
+                                <ul>
+                                                                                                                <li><a href="index.html">together&#160;Platform&#160;[Module:core]&#160;-&#160;Coverage&#160;Report</a></li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+                            </div>
+            <div class="aui-header-secondary">
+                <ul class="aui-nav">
+                    <li id="system-help-menu">
+                        <a class="aui-nav-link" title="Open online documentation" target="_blank"
+                           href="http://openclover.org/documentation">
+                            <span class="aui-icon aui-icon-small aui-iconfont-help">&#160;Help</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+        
+        <div class="aui-page-panel">
+            <div class="aui-page-panel-inner">
+                <div class="aui-page-panel-nav aui-page-panel-nav-clover">
+                    
+
+<div class="aui-page-header-inner" style="margin-bottom: 20px;">
+    <div class="aui-page-header-image">
+                    <a href="https://elmar-dott.com" target="_top">
+                <div class="aui-avatar aui-avatar-large aui-avatar-project">
+            <div class="aui-avatar-inner">
+                                    <img src="img/clover_logo_large.png" alt="Clover icon"/>
+                            </div>
+        </div>
+                    </a>
+            </div>
+    <div class="aui-page-header-main" >
+        <h1>
+                            <a href="https://elmar-dott.com" target="_top">
+                                        together Platform [Module:core] - Coverage Report
+                                        </a>
+                    </h1>
+    </div>
+</div>
+
+<nav class="aui-navgroup aui-navgroup-vertical">
+    <div class="aui-navgroup-inner">
+        
+        
+                    <ul class="aui-nav">
+                                    <li>
+                        <a href="#coverage-overview">Coverage overview</a>
+                    </li>
+                                <li>
+                    <a href="#added-classes">Added classes</a>
+                </li>
+                <li>
+                    <a href="#changed-classes">Changed classes</a>
+                </li>
+                <li>
+                    <a href="#charts">Charts</a>
+                </li>
+            </ul>
+            </div>
+</nav>                </div>
+                <section class="aui-page-panel-content">
+                    <div class="aui-page-panel-content-clover">
+
+                    
+                    <ol class="aui-nav aui-nav-breadcrumbs">
+    </ol>
+    
+<h1>Historical coverage report</h1>
+
+<div class="aui-group">
+    <div class="aui-item">
+        <div class="dashboard-widget">
+            <header class="dashboard-widget-header">
+                <h3>Date range</h3>
+            </header>
+                <p><b>From:</b>&#160;Sat Oct 29 2022 14:45:16 CDT</p>
+                <p><b>To:</b>&#160;Sat Oct 29 2022 18:22:28 CDT</p>
+            </div>
+    </div>
+    <div class="aui-item">
+                    <div class="dashboard-widget">
+        <header class="dashboard-widget-header">
+            <h3>Code metrics</h3>
+        </header>
+        <div class="dashboard-widget-content">
+                        
+
+<div id="td-header-stats" class="aui-item" style="display: ">
+<div style="display: table">
+    <div class="stats-box">
+        <div class="stats-box-label"><label title="Total number of branches in this project">Branches:</label></div>
+        <div class="stats-box-value">458</div>
+    </div>
+    <div class="stats-box">
+        <div class="stats-box-label"><label title="Total number of statements in this project">Statements:</label></div>
+        <div class="stats-box-value">2,045</div>
+    </div>
+    <div class="stats-box">
+        <div class="stats-box-label"><label title="Total number of methods in this project">Methods:</label></div>
+        <div class="stats-box-value">431</div>
+    </div>
+    <div class="stats-box">
+        <div class="stats-box-label"><label title="Total number of classes in this project">Classes:</label></div>
+        <div class="stats-box-value">71</div>
+    </div>
+            <div class="stats-box">
+            <div class="stats-box-label"><label title="Total number of files in this project">Files:</label></div>
+            <div class="stats-box-value">71</div>
+        </div>
+                <div class="stats-box">
+            <div class="stats-box-label"><label title="Total number of packages in this project">Packages:</label></div>
+            <div class="stats-box-value">7</div>
+        </div>
+        <div class="stats-box">
+        <div class="stats-box-label"><label title="Total number of lines of code in this project">LOC:</label></div>
+        <div class="stats-box-value">9,200</div>
+    </div>
+    <div class="stats-box">
+        <div class="stats-box-label"><label title="Total number of non-comment lines of code in this project">NCLOC:</label></div>
+        <div class="stats-box-value">5,724</div>
+    </div>
+    <div class="stats-box">
+        <div class="stats-box-label"><label title="Cyclomatic complexity is the number of paths in this project">Total complexity:</label></div>
+        <div class="stats-box-value">800</div>
+    </div>
+    <div class="stats-box">
+        <div class="stats-box-label">
+            <label title="Complexity density is the complexity divided by the number of statements in this project">Complexity density:</label>
+        </div>
+        <div class="stats-box-value">0.39</div>
+    </div>
+    <div class="stats-box">
+        <div class="stats-box-label"><label title="Number of statements per method.">Statements/Method:</label></div>
+        <div class="stats-box-value">4.74</div>
+    </div>
+    <div class="stats-box">
+        <div class="stats-box-label"><label title="Number of methods per class.">Methods/Class:</label></div>
+        <div class="stats-box-value">6.07</div>
+    </div>
+            <div class="stats-box">
+            <div class="stats-box-label"><label title="Number of classes per package.">Classes/Package:</label></div>
+            <div class="stats-box-value">10.14</div>
+        </div>
+        <div class="stats-box">
+        <div class="stats-box-label"><label title="Complexity divided by the number of methods in this project">Average method complexity:</label></div>
+        <div class="stats-box-value">1.86</div>
+    </div>
+</div>
+
+</div>
+                        
+
+<div id="td-filtered-header-stats" class="aui-item" style="display: none">
+<div style="display: table">
+    <div class="stats-box">
+        <div class="stats-box-label"><label title="Total number of branches in this project">Branches:</label></div>
+        <div class="stats-box-value">458</div>
+    </div>
+    <div class="stats-box">
+        <div class="stats-box-label"><label title="Total number of statements in this project">Statements:</label></div>
+        <div class="stats-box-value">2,045</div>
+    </div>
+    <div class="stats-box">
+        <div class="stats-box-label"><label title="Total number of methods in this project">Methods:</label></div>
+        <div class="stats-box-value">431</div>
+    </div>
+    <div class="stats-box">
+        <div class="stats-box-label"><label title="Total number of classes in this project">Classes:</label></div>
+        <div class="stats-box-value">71</div>
+    </div>
+            <div class="stats-box">
+            <div class="stats-box-label"><label title="Total number of files in this project">Files:</label></div>
+            <div class="stats-box-value">71</div>
+        </div>
+                <div class="stats-box">
+            <div class="stats-box-label"><label title="Total number of packages in this project">Packages:</label></div>
+            <div class="stats-box-value">7</div>
+        </div>
+        <div class="stats-box">
+        <div class="stats-box-label"><label title="Total number of lines of code in this project">LOC:</label></div>
+        <div class="stats-box-value">9,200</div>
+    </div>
+    <div class="stats-box">
+        <div class="stats-box-label"><label title="Total number of non-comment lines of code in this project">NCLOC:</label></div>
+        <div class="stats-box-value">5,724</div>
+    </div>
+    <div class="stats-box">
+        <div class="stats-box-label"><label title="Cyclomatic complexity is the number of paths in this project">Total complexity:</label></div>
+        <div class="stats-box-value">800</div>
+    </div>
+    <div class="stats-box">
+        <div class="stats-box-label">
+            <label title="Complexity density is the complexity divided by the number of statements in this project">Complexity density:</label>
+        </div>
+        <div class="stats-box-value">0.39</div>
+    </div>
+    <div class="stats-box">
+        <div class="stats-box-label"><label title="Number of statements per method.">Statements/Method:</label></div>
+        <div class="stats-box-value">4.74</div>
+    </div>
+    <div class="stats-box">
+        <div class="stats-box-label"><label title="Number of methods per class.">Methods/Class:</label></div>
+        <div class="stats-box-value">6.07</div>
+    </div>
+            <div class="stats-box">
+            <div class="stats-box-label"><label title="Number of classes per package.">Classes/Package:</label></div>
+            <div class="stats-box-value">10.14</div>
+        </div>
+        <div class="stats-box">
+        <div class="stats-box-label"><label title="Complexity divided by the number of methods in this project">Average method complexity:</label></div>
+        <div class="stats-box-value">1.86</div>
+    </div>
+</div>
+
+</div>        </div>
+    </div>
+    </div>
+</div>
+
+
+
+
+
+        
+    <a name="coverage-overview"></a><h2>Coverage overview</h2>
+    <table class="aui">
+    <thead>
+        <tr>
+            <th><b>&#160;</b></th>
+            <th>Conditionals</th>
+            <th>Statements</th>
+            <th>Methods</th>
+            <th colspan="2"><b>TOTAL</b></th>
+        </tr>
+    </thead>
+
+
+<tbody>
+    <tr>
+        <td>
+          <a title="Project"
+                      >Project</a>
+        </td>
+
+        <td>89.1%</td>
+        <td>89.5%</td>
+        <td>91.2%</td>
+        <td>
+                            <div style="display: table; width: 100%">
+<div class="barGraphValue"><span class="sortValue">$sortValue</span>89.7%</div><div style="display: table-cell">
+ <div title="89.7% Covered"  style="min-width:100px;" class="barNegative contribBarNegative $customBarNegative"><div class="barPositive contribBarPositive $customBarPositive" style="width:89.7%"></div></div></div></div>                    </td>
+    </tr>
+</tbody>
+</table>
+<a name="added-classes"></a><h2>Added classes</h2>
+
+            
+<p>
+    <small>
+                    Table shows classes which have been added over the last <b>2 hours</b>.
+                    Actual interval (based on timestamps of history points) is <b>2 hours</b>.
+            Showing maximum <b>5</b> classes.
+            Metric used: <b>% TOTAL Coverage</b>, max value is <b>100</b>.
+    </small>
+</p>
+
+            <table class="aui">
+            <thead>
+            <tr>
+                <th>Class</th>
+                <th>% TOTAL Coverage</th>
+            </tr>
+            </thead>
+            <tbody>
+                                    
+
+    <tr>
+        <td class="graphItemGainer" title="org.europa.together.exceptions.JsonProcessingException">
+                            <a target="classPane"  href="org/europa/together/exceptions/JsonProcessingException.html" >
+                        org.europa.together.exceptions.JsonProcessingException
+                            </a>
+                    </td>
+        <td>
+            <table class="barGraph" cellspacing="0">
+                <tr>
+                                            <td>
+                            <div title="0 less than Maximum" class="barNegative" style="width: 300px">
+                                <div title="100% (% TOTAL Coverage)" class="barPositive" style="width: 300px"/>
+                            </div>
+                        </td>
+                        <td class="gainerBarGraphFigure">
+                            (100%)
+                        </td>
+                                    </tr>
+            </table>
+        </td>
+    </tr>
+
+                                    
+
+    <tr>
+        <td class="graphItemGainer" title="org.europa.together.domain.JacksonObjectTest">
+                            <a target="classPane"  href="org/europa/together/domain/JacksonObjectTest.html" >
+                        org.europa.together.domain.JacksonObjectTest
+                            </a>
+                    </td>
+        <td>
+            <table class="barGraph" cellspacing="0">
+                <tr>
+                                            <td>
+                            <div title="0 less than Maximum" class="barNegative" style="width: 300px">
+                                <div title="100% (% TOTAL Coverage)" class="barPositive" style="width: 300px"/>
+                            </div>
+                        </td>
+                        <td class="gainerBarGraphFigure">
+                            (100%)
+                        </td>
+                                    </tr>
+            </table>
+        </td>
+    </tr>
+
+                                    
+
+    <tr>
+        <td class="graphItemGainer" title="org.europa.together.application.PaginationTestHbmDAO">
+                            <a target="classPane"  href="org/europa/together/application/PaginationTestHbmDAO.html" >
+                        org.europa.together.application.PaginationTestHbmDAO
+                            </a>
+                    </td>
+        <td>
+            <table class="barGraph" cellspacing="0">
+                <tr>
+                                            <td>
+                            <div title="0 less than Maximum" class="barNegative" style="width: 300px">
+                                <div title="100% (% TOTAL Coverage)" class="barPositive" style="width: 300px"/>
+                            </div>
+                        </td>
+                        <td class="gainerBarGraphFigure">
+                            (100%)
+                        </td>
+                                    </tr>
+            </table>
+        </td>
+    </tr>
+
+                                    
+
+    <tr>
+        <td class="graphItemGainer" title="org.europa.together.application.FeatureFlagsFF4j">
+                            <a target="classPane"  href="org/europa/together/application/FeatureFlagsFF4j.html" >
+                        org.europa.together.application.FeatureFlagsFF4j
+                            </a>
+                    </td>
+        <td>
+            <table class="barGraph" cellspacing="0">
+                <tr>
+                                            <td>
+                            <div title="1.4 less than Maximum" class="barNegative" style="width: 300px">
+                                <div title="98.6% (% TOTAL Coverage)" class="barPositive" style="width: 295px"/>
+                            </div>
+                        </td>
+                        <td class="gainerBarGraphFigure">
+                            (98.6%)
+                        </td>
+                                    </tr>
+            </table>
+        </td>
+    </tr>
+
+                                    
+
+    <tr>
+        <td class="graphItemGainer" title="org.europa.together.application.JakartaMailClient">
+                            <a target="classPane"  href="org/europa/together/application/JakartaMailClient.html" >
+                        org.europa.together.application.JakartaMailClient
+                            </a>
+                    </td>
+        <td>
+            <table class="barGraph" cellspacing="0">
+                <tr>
+                                            <td>
+                            <div title="1.9 less than Maximum" class="barNegative" style="width: 300px">
+                                <div title="98.1% (% TOTAL Coverage)" class="barPositive" style="width: 294px"/>
+                            </div>
+                        </td>
+                        <td class="gainerBarGraphFigure">
+                            (98.1%)
+                        </td>
+                                    </tr>
+            </table>
+        </td>
+    </tr>
+
+                                    
+
+    <tr>
+        <td class="graphItemGainer" title="org.europa.together.domain.PaginationTestDO">
+                            <a target="classPane"  href="org/europa/together/domain/PaginationTestDO.html" >
+                        org.europa.together.domain.PaginationTestDO
+                            </a>
+                    </td>
+        <td>
+            <table class="barGraph" cellspacing="0">
+                <tr>
+                                            <td>
+                            <div title="89.5 less than Maximum" class="barNegative" style="width: 300px">
+                                <div title="10.5% (% TOTAL Coverage)" class="barPositive" style="width: 31px"/>
+                            </div>
+                        </td>
+                        <td class="gainerBarGraphFigure">
+                            (10.5%)
+                        </td>
+                                    </tr>
+            </table>
+        </td>
+    </tr>
+
+                                    
+
+    <tr>
+        <td class="graphItemGainer" title="org.europa.together.application.JacksonJsonTools">
+                            <a target="classPane"  href="org/europa/together/application/JacksonJsonTools.html" >
+                        org.europa.together.application.JacksonJsonTools
+                            </a>
+                    </td>
+        <td>
+            <table class="barGraph" cellspacing="0">
+                <tr>
+                                            <td>
+                            <div title="10.5 less than Maximum" class="barNegative" style="width: 300px">
+                                <div title="89.5% (% TOTAL Coverage)" class="barPositive" style="width: 268px"/>
+                            </div>
+                        </td>
+                        <td class="gainerBarGraphFigure">
+                            (89.5%)
+                        </td>
+                                    </tr>
+            </table>
+        </td>
+    </tr>
+
+                            </tbody>
+        </table>
+        
+<a name="changed-classes"></a><h2>Changed classes</h2>
+
+            
+<p>
+    <small>
+                    Table shows classes for which metric has changed (increased or decreased) above the threshold
+            (<b>+/-1</b>) over the last <b>2 hours</b>.
+                    Actual interval (based on timestamps of history points) is <b>2 hours</b>.
+            Showing maximum <b>5</b> classes.
+            Metric used: <b>% TOTAL Coverage</b>, max value is <b>100</b>.
+    </small>
+</p>
+
+                        <h3>Gainers</h3>
+            <table class="aui">
+            <thead>
+                <tr>
+                    <th>Class</th>
+                    <th>% TOTAL Coverage</th>
+                </tr>
+            </thead>
+            <tbody>
+                            
+
+    <tr>
+        <td class="graphItemGainer" title="org.europa.together.service.ConfigurationServiceAction">
+                            <a target="classPane"  href="org/europa/together/service/ConfigurationServiceAction.html" >
+                        org.europa.together.service.ConfigurationServiceAction
+                            </a>
+                    </td>
+        <td>
+            <table class="barGraph" cellspacing="0">
+                <tr>
+                                            <td><div class="barPositive" style="width:300px"> </div> </td>
+                        <td class="gainerBarGraphFigure"> +100 (100%)</td>
+                                    </tr>
+            </table>
+        </td>
+    </tr>
+
+                            
+
+    <tr>
+        <td class="graphItemGainer" title="org.europa.together.application.internal.PdfDocument">
+                            <a target="classPane"  href="org/europa/together/application/internal/PdfDocument.html" >
+                        org.europa.together.application.internal.PdfDocument
+                            </a>
+                    </td>
+        <td>
+            <table class="barGraph" cellspacing="0">
+                <tr>
+                                            <td><div class="barPositive" style="width:300px"> </div> </td>
+                        <td class="gainerBarGraphFigure"> +100 (100%)</td>
+                                    </tr>
+            </table>
+        </td>
+    </tr>
+
+                            
+
+    <tr>
+        <td class="graphItemGainer" title="org.europa.together.application.ZxingGenerator">
+                            <a target="classPane"  href="org/europa/together/application/ZxingGenerator.html" >
+                        org.europa.together.application.ZxingGenerator
+                            </a>
+                    </td>
+        <td>
+            <table class="barGraph" cellspacing="0">
+                <tr>
+                                            <td><div class="barPositive" style="width:300px"> </div> </td>
+                        <td class="gainerBarGraphFigure"> +100 (100%)</td>
+                                    </tr>
+            </table>
+        </td>
+    </tr>
+
+                            
+
+    <tr>
+        <td class="graphItemGainer" title="org.europa.together.application.VelocityRenderer">
+                            <a target="classPane"  href="org/europa/together/application/VelocityRenderer.html" >
+                        org.europa.together.application.VelocityRenderer
+                            </a>
+                    </td>
+        <td>
+            <table class="barGraph" cellspacing="0">
+                <tr>
+                                            <td><div class="barPositive" style="width:300px"> </div> </td>
+                        <td class="gainerBarGraphFigure"> +100 (100%)</td>
+                                    </tr>
+            </table>
+        </td>
+    </tr>
+
+                            
+
+    <tr>
+        <td class="graphItemGainer" title="org.europa.together.application.SaxTools">
+                            <a target="classPane"  href="org/europa/together/application/SaxTools.html" >
+                        org.europa.together.application.SaxTools
+                            </a>
+                    </td>
+        <td>
+            <table class="barGraph" cellspacing="0">
+                <tr>
+                                            <td><div class="barPositive" style="width:300px"> </div> </td>
+                        <td class="gainerBarGraphFigure"> +100 (100%)</td>
+                                    </tr>
+            </table>
+        </td>
+    </tr>
+
+                        </tbody>
+            </table>
+        
+                    <h3>Losers</h3>
+            <div class="aui-message">
+                <p>No classes have lost metric's value more than the threshold (<b>-1</b>).</p>
+            </div>
+                
+<a name="charts"></a><h2>Charts</h2>
+
+<img alt="coverage" src="img/chart0.jpg" usemap="#chart0.jpg"/>
+<map id="chart0.jpg" name="chart0.jpg">
+<area shape="poly" coords="603,366,603,366,605,368,605,368,607,366,607,366,605,364,605,364,603,366,603,366" title="0. Total Packages: 2022-10-29, 7" alt="" nohref="nohref"/>
+<area shape="poly" coords="181,366,181,366,183,368,183,368,185,366,185,366,183,364,183,364,181,366,181,366" title="0. Total Packages: 2022-10-29, 7" alt="" nohref="nohref"/>
+<area shape="poly" coords="167,366,167,366,169,368,169,368,171,366,171,366,169,364,169,364,167,366,167,366" title="0. Total Packages: 2022-10-29, 7" alt="" nohref="nohref"/>
+<area shape="poly" coords="141,366,141,366,143,368,143,368,145,366,145,366,143,364,143,364,141,366,141,366" title="0. Total Packages: 2022-10-29, 7" alt="" nohref="nohref"/>
+<area shape="poly" coords="112,372,112,372,114,374,114,374,116,372,116,372,114,370,114,370,112,372,112,372" title="0. Total Packages: 2022-10-29, 6" alt="" nohref="nohref"/>
+<area shape="poly" coords="76,372,76,372,78,374,78,374,80,372,80,372,78,370,78,370,76,372,76,372" title="0. Total Packages: 2022-10-29, 6" alt="" nohref="nohref"/>
+<area shape="poly" coords="603,111,603,111,605,113,605,113,607,111,607,111,605,109,605,109,603,111,603,111" title="1. Lines: 2022-10-29, 9,200" alt="" nohref="nohref"/>
+<area shape="poly" coords="181,112,181,112,183,114,183,114,185,112,185,112,183,110,183,110,181,112,181,112" title="1. Lines: 2022-10-29, 8,937" alt="" nohref="nohref"/>
+<area shape="poly" coords="167,110,167,110,169,112,169,112,171,110,171,110,169,108,169,108,167,110,167,110" title="1. Lines: 2022-10-29, 9,486" alt="" nohref="nohref"/>
+<area shape="poly" coords="141,96,141,96,143,98,143,98,145,96,145,96,143,94,143,94,141,96,141,96" title="1. Lines: 2022-10-29, 14,249" alt="" nohref="nohref"/>
+<area shape="poly" coords="112,119,112,119,114,121,114,121,116,119,116,119,114,117,114,117,112,119,112,119" title="1. Lines: 2022-10-29, 7,364" alt="" nohref="nohref"/>
+<area shape="poly" coords="76,124,76,124,78,126,78,126,80,124,80,124,78,122,78,122,76,124,76,124" title="1. Lines: 2022-10-29, 6,417" alt="" nohref="nohref"/>
+<area shape="poly" coords="603,128,603,128,605,130,605,130,607,128,607,128,605,126,605,126,603,128,603,128" title="2. NC Lines: 2022-10-29, 5,724" alt="" nohref="nohref"/>
+<area shape="poly" coords="181,130,181,130,183,132,183,132,185,130,185,130,183,128,183,128,181,130,181,130" title="2. NC Lines: 2022-10-29, 5,482" alt="" nohref="nohref"/>
+<area shape="poly" coords="167,127,167,127,169,129,169,129,171,127,171,127,169,125,169,125,167,127,167,127" title="2. NC Lines: 2022-10-29, 5,883" alt="" nohref="nohref"/>
+<area shape="poly" coords="141,109,141,109,143,111,143,111,145,109,145,109,143,107,143,107,141,109,141,109" title="2. NC Lines: 2022-10-29, 9,771" alt="" nohref="nohref"/>
+<area shape="poly" coords="112,137,112,137,114,139,114,139,116,137,116,137,114,135,114,135,112,137,112,137" title="2. NC Lines: 2022-10-29, 4,447" alt="" nohref="nohref"/>
+<area shape="poly" coords="76,142,76,142,78,144,78,144,80,142,80,142,78,140,78,140,76,142,76,142" title="2. NC Lines: 2022-10-29, 3,850" alt="" nohref="nohref"/>
+<area shape="poly" coords="603,284,603,284,605,286,605,286,607,284,607,284,605,282,605,282,603,284,603,284" title="3. Total Files: 2022-10-29, 71" alt="" nohref="nohref"/>
+<area shape="poly" coords="181,288,181,288,183,290,183,290,185,288,185,288,183,286,183,286,181,288,181,288" title="3. Total Files: 2022-10-29, 64" alt="" nohref="nohref"/>
+<area shape="poly" coords="167,287,167,287,169,289,169,289,171,287,171,287,169,285,169,285,167,287,167,287" title="3. Total Files: 2022-10-29, 65" alt="" nohref="nohref"/>
+<area shape="poly" coords="141,274,141,274,143,276,143,276,145,274,145,274,143,272,143,272,141,274,141,274" title="3. Total Files: 2022-10-29, 93" alt="" nohref="nohref"/>
+<area shape="poly" coords="112,295,112,295,114,297,114,297,116,295,116,295,114,293,114,293,112,295,112,295" title="3. Total Files: 2022-10-29, 52" alt="" nohref="nohref"/>
+<area shape="poly" coords="76,299,76,299,78,301,78,301,80,299,80,299,78,297,78,297,76,299,76,299" title="3. Total Files: 2022-10-29, 47" alt="" nohref="nohref"/>
+<area shape="poly" coords="603,198,603,198,605,200,605,200,607,198,607,198,605,196,605,196,603,198,603,198" title="4. Complexity: 2022-10-29, 800" alt="" nohref="nohref"/>
+<area shape="poly" coords="181,200,181,200,183,202,183,202,185,200,185,200,183,198,183,198,181,200,181,200" title="4. Complexity: 2022-10-29, 764" alt="" nohref="nohref"/>
+<area shape="poly" coords="167,197,167,197,169,199,169,199,171,197,171,197,169,195,169,195,167,197,167,197" title="4. Complexity: 2022-10-29, 830" alt="" nohref="nohref"/>
+<area shape="poly" coords="141,183,141,183,143,185,143,185,145,183,145,183,143,181,143,181,141,183,141,183" title="4. Complexity: 2022-10-29, 1,207" alt="" nohref="nohref"/>
+<area shape="poly" coords="112,207,112,207,114,209,114,209,116,207,116,207,114,205,114,205,112,207,112,207" title="4. Complexity: 2022-10-29, 626" alt="" nohref="nohref"/>
+<area shape="poly" coords="76,212,76,212,78,214,78,214,80,212,80,212,78,210,78,210,76,212,76,212" title="4. Complexity: 2022-10-29, 547" alt="" nohref="nohref"/>
+</map>
+<img alt="coverage" src="img/chart1.jpg" usemap="#chart1.jpg"/>
+<map id="chart1.jpg" name="chart1.jpg">
+<area shape="poly" coords="603,69,603,69,605,71,605,71,607,69,607,69,605,67,605,67,603,69,603,69" title="0. % Covered Branches: 2022-10-29, 89.083" alt="" nohref="nohref"/>
+<area shape="poly" coords="183,351,183,351,185,353,185,353,187,351,187,351,185,349,185,349,183,351,183,351" title="0. % Covered Branches: 2022-10-29, 16.667" alt="" nohref="nohref"/>
+<area shape="poly" coords="168,89,168,89,170,91,170,91,172,89,172,89,170,87,170,87,168,89,168,89" title="0. % Covered Branches: 2022-10-29, 84.03" alt="" nohref="nohref"/>
+<area shape="poly" coords="143,90,143,90,145,92,145,92,147,90,147,90,145,88,145,88,143,90,143,90" title="0. % Covered Branches: 2022-10-29, 83.633" alt="" nohref="nohref"/>
+<area shape="poly" coords="114,96,114,96,116,98,116,98,118,96,118,96,116,94,116,94,114,96,114,96" title="0. % Covered Branches: 2022-10-29, 82.065" alt="" nohref="nohref"/>
+<area shape="poly" coords="78,82,78,82,80,84,80,84,82,82,82,82,80,80,80,80,78,82,78,82" title="0. % Covered Branches: 2022-10-29, 85.714" alt="" nohref="nohref"/>
+<area shape="poly" coords="603,67,603,67,605,69,605,69,607,67,607,67,605,65,605,65,603,67,603,67" title="1. % Covered Elements: 2022-10-29, 89.673" alt="" nohref="nohref"/>
+<area shape="poly" coords="183,346,183,346,185,348,185,348,187,346,187,346,185,344,185,344,183,346,183,346" title="1. % Covered Elements: 2022-10-29, 17.975" alt="" nohref="nohref"/>
+<area shape="poly" coords="168,79,168,79,170,81,170,81,172,79,172,79,170,77,170,77,168,79,168,79" title="1. % Covered Elements: 2022-10-29, 86.632" alt="" nohref="nohref"/>
+<area shape="poly" coords="143,52,143,52,145,54,145,54,147,52,147,52,145,50,145,50,143,52,143,52" title="1. % Covered Elements: 2022-10-29, 93.511" alt="" nohref="nohref"/>
+<area shape="poly" coords="114,59,114,59,116,61,116,61,118,59,118,59,116,57,116,57,114,59,114,59" title="1. % Covered Elements: 2022-10-29, 91.703" alt="" nohref="nohref"/>
+<area shape="poly" coords="78,53,78,53,80,55,80,55,82,53,82,53,80,51,80,51,78,53,78,53" title="1. % Covered Elements: 2022-10-29, 93.187" alt="" nohref="nohref"/>
+<area shape="poly" coords="603,67,603,67,605,69,605,69,607,67,607,67,605,65,605,65,603,67,603,67" title="2. % Covered Statements: 2022-10-29, 89.487" alt="" nohref="nohref"/>
+<area shape="poly" coords="183,352,183,352,185,354,185,354,187,352,187,352,185,350,185,350,183,352,183,352" title="2. % Covered Statements: 2022-10-29, 16.222" alt="" nohref="nohref"/>
+<area shape="poly" coords="168,80,168,80,170,82,170,82,172,80,172,80,170,78,170,78,168,80,168,80" title="2. % Covered Statements: 2022-10-29, 86.144" alt="" nohref="nohref"/>
+<area shape="poly" coords="143,50,143,50,145,52,145,52,147,50,147,50,145,48,145,48,143,50,143,50" title="2. % Covered Statements: 2022-10-29, 94.014" alt="" nohref="nohref"/>
+<area shape="poly" coords="114,55,114,55,116,57,116,57,118,55,118,55,116,53,116,53,114,55,114,55" title="2. % Covered Statements: 2022-10-29, 92.69" alt="" nohref="nohref"/>
+<area shape="poly" coords="78,49,78,49,80,51,80,51,82,49,82,49,80,47,80,47,78,49,78,49" title="2. % Covered Statements: 2022-10-29, 94.126" alt="" nohref="nohref"/>
+<area shape="poly" coords="603,61,603,61,605,63,605,63,607,61,607,61,605,59,605,59,603,61,603,61" title="3. % Covered Methods: 2022-10-29, 91.183" alt="" nohref="nohref"/>
+<area shape="poly" coords="183,305,183,305,185,307,185,307,187,305,187,305,185,303,185,303,183,305,183,305" title="3. % Covered Methods: 2022-10-29, 28.426" alt="" nohref="nohref"/>
+<area shape="poly" coords="168,54,168,54,170,56,170,56,172,54,172,54,170,52,170,52,168,54,168,54" title="3. % Covered Methods: 2022-10-29, 92.857" alt="" nohref="nohref"/>
+<area shape="poly" coords="143,34,143,34,145,36,145,36,147,34,147,34,145,32,145,32,143,34,143,34" title="3. % Covered Methods: 2022-10-29, 98.008" alt="" nohref="nohref"/>
+<area shape="poly" coords="114,35,114,35,116,37,116,37,118,35,118,35,116,33,116,33,114,35,114,35" title="3. % Covered Methods: 2022-10-29, 97.799" alt="" nohref="nohref"/>
+<area shape="poly" coords="78,36,78,36,80,38,80,38,82,36,82,36,80,34,80,34,78,36,78,36" title="3. % Covered Methods: 2022-10-29, 97.491" alt="" nohref="nohref"/>
+</map>
+
+
+                        </div> <!-- class="aui-page-panel-content-clover" -->
+                    <footer id="footer" role="contentinfo">
+    <section class="footer-body">
+        <ul>
+            <li>
+                Report generated by <a target="_new" href="http://openclover.org">OpenClover</a> v 4.4.1
+                on Sat Oct 29 2022 18:22:34 CDT using coverage data from Sat Oct 29 2022 14:45:16 CDT.
+            </li>
+        </ul>
+        <ul>
+            <li>OpenClover is free and open-source software. </li>
+        </ul>
+    </section>
+</footer>                </section> <!-- class="aui-page-panel-content" -->
+            </div> <!-- class="aui-page-panel-inner" -->
+        </div> <!-- class="aui-page-panel" -->
+    </div> <!-- id="page" -->
+</body>
+</html>

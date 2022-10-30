@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>Validator.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">CORE</a> &gt; <a href="index.source.html" class="el_package">org.europa.together.utils</a> &gt; <span class="el_source">Validator.java</span></div><h1>Validator.java</h1><pre class="source lang-java linenums">/* $$ This file has been instrumented by Clover 4.4.1#2019101123313948 $$ */package org.europa.together.utils;
+
+import java.time.ZonedDateTime;
+import org.europa.together.application.LogbackLogger;
+import org.europa.together.business.Logger;
+import org.europa.together.domain.LogLevel;
+
+/**
+ * A simple RexEx Validator.&lt;br&gt;
+ * ### REGEX VALIDATION PATTERN&lt;br&gt;
+ * ### * = 0 or more quantifier&lt;br&gt;
+ * ### + = 1 or more quantifier&lt;br&gt;
+ * ### ? = 0 or 1 quantifier
+ */
+<span class="nc bnc" id="L15" title="All 4 branches missed.">public final class Validator {public static class __CLR4_4_11v61v6l9ujsbbw{public static com_atlassian_clover.CoverageRecorder R;public static com_atlassian_clover.CloverProfile[] profiles = { };@java.lang.SuppressWarnings(&quot;unchecked&quot;) public static &lt;I, T extends I&gt; I lambdaInc(final int i,final T l,final int si){java.lang.reflect.InvocationHandler h=new java.lang.reflect.InvocationHandler(){public java.lang.Object invoke(java.lang.Object p,java.lang.reflect.Method m,java.lang.Object[] a) throws Throwable{R.inc(i);R.inc(si);try{return m.invoke(l,a);}catch(java.lang.reflect.InvocationTargetException e){throw e.getCause()!=null?e.getCause():new RuntimeException(&quot;Clover failed to invoke instrumented lambda&quot;,e);}}};return (I)java.lang.reflect.Proxy.newProxyInstance(l.getClass().getClassLoader(),l.getClass().getInterfaces(),h);}static{com_atlassian_clover.CoverageRecorder _R=null;try{com_atlassian_clover.CloverVersionInfo.An_old_version_of_clover_is_on_your_compilation_classpath___Please_remove___Required_version_is___4_4_1();if(2019101123313948L!=com_atlassian_clover.CloverVersionInfo.getBuildStamp()){com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: The Clover version used in instrumentation does not match the runtime version. You need to run instrumented classes against the same version of Clover that you instrumented with.&quot;);com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: Instr=4.4.1#2019101123313948,Runtime=&quot;+com_atlassian_clover.CloverVersionInfo.getReleaseNum()+&quot;#&quot;+com_atlassian_clover.CloverVersionInfo.getBuildStamp());}R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getRecorder(&quot;\u002f\u006d\u0065\u0064\u0069\u0061\u002f\u0076\u0065\u0072\u0061\u0063\u0072\u0079\u0070\u0074\u0031\u002f\u0077\u006f\u0072\u006b\u0073\u0070\u0061\u0063\u0065\u002f\u0074\u006f\u0067\u0065\u0074\u0068\u0065\u0072\u0050\u006c\u0061\u0074\u0066\u006f\u0072\u006d\u002f\u006d\u006f\u0064\u0075\u006c\u0065\u0073\u002f\u0063\u006f\u0072\u0065\u002f\u0074\u0061\u0072\u0067\u0065\u0074\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002e\u0064\u0062&quot;,1667085705729L,8589935092L,2508,profiles,new java.lang.String[]{&quot;clover.distributed.coverage&quot;,null});}catch(java.lang.SecurityException e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because it has insufficient security privileges. Please consult the Clover documentation on the security policy file changes required. (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.NoClassDefFoundError e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised. Are you sure you have Clover in the runtime classpath? (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.Throwable t){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because of an unexpected error. (&quot;+t.getClass()+&quot;:&quot;+t.getMessage()+&quot;)&quot;);}R=_R;}}public static final com_atlassian_clover.TestNameSniffer __CLR4_4_1_TEST_NAME_SNIFFER=com_atlassian_clover.TestNameSniffer.NULL_INSTANCE;</span>
+
+<span class="nc" id="L17">    private static final Logger LOGGER = new LogbackLogger(Validator.class);</span>
+
+    /**
+     * Constructor.
+     */
+<span class="nc" id="L22">    private Validator() {try{__CLR4_4_11v61v6l9ujsbbw.R.inc(2418);</span>
+<span class="nc" id="L23">        __CLR4_4_11v61v6l9ujsbbw.R.inc(2419);throw new UnsupportedOperationException();</span>
+<span class="nc" id="L24">    }finally{__CLR4_4_11v61v6l9ujsbbw.R.flushNeeded();}}</span>
+
+    /**
+     * Printable ASCII character: a-z A-Z.
+     */
+    public static final String ASCII_CHARACTER = &quot;[a-zA-Z ]+&quot;;
+
+    /**
+     * Boolean. 0/1 true/false TRUE/FALSE
+     */
+    public static final String BOOLEAN = &quot;(0|1)|(t|T)(r|R)(u|U)(e|E)|(f|F)(a|A)(l|L)(s|S)(e|E)&quot;;
+
+    /**
+     * Digits form 0-9.
+     */
+    public static final String DIGIT = &quot;[0-9 ]+&quot;;
+
+    /**
+     * Floating point.
+     */
+    public static final String FLOATING_POINT = &quot;-?[0-9 ]+(.[0-9]+)?&quot;;
+
+    /**
+     * Letters a-z A-Z upper case and lower case. No digits, space or special
+     * characters.
+     */
+    public static final String LETTERS = &quot;[a-zA-Z]+&quot;;
+
+    /**
+     * RGB Color schema in HEX: #000000 to #ffffff.
+     */
+    public static final String RGB_COLOR
+            = &quot;#[0-9a-fA-F]{3,3}([0-9a-fA-F]{3,3})?&quot;;
+
+    /**
+     * Text.
+     */
+    public static final String TEXT
+            = &quot;(\\w|\\s|\\d|[\u00ac&amp;\u00a7$@\u20ac# ?!.,;_\u00c2$\u00c2\u00e2~&lt;&gt;:=_+*/%\\-\\(\\)\\{\\}\\[\\]])*&quot;;
+
+    /**
+     * Time in 24 hour format: 00:00 to 23:59.
+     */
+    public static final String TIME_24H
+            = &quot;((0[0-9])|(1[0-9])|(2[0-3])):((0[0-9])|([1-5][0-9]))&quot;;
+
+    /**
+     * IP Adress (Version 4) with optional port e. g.: 127.0.0.1:80
+     * (1-255).(0-255).(0-255).(0-255):(1-65535)
+     */
+    public static final String IP4_ADDRESS
+            = &quot;(25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])\\.&quot; // 1
+            + &quot;(25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])\\.&quot; // 2
+            + &quot;(25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])\\.&quot; // 3
+            + &quot;(25[0-5]|2[0-4][0-9]|1[0-9][0-9]|[1-9]?[0-9])&quot; //    4
+            // Optinal Port
+            + &quot;(:[1-5]?[0-9]{0,4}&quot; //           1-59.999
+            + &quot;|:6[0-4][0-9][0-9][0-9]&quot; // 60.000-64.999
+            + &quot;|:65[0-4][0-9][0-9]&quot; //     65.000-65.499
+            + &quot;|:655[0-2][0-9]&quot; //         65.500-65.529
+            + &quot;|:6553[0-5])?&quot;; //          65.530-65.535
+
+    /**
+     * Test if a email address in the typical format, like:&lt;br&gt;
+     * _a-zA-Z0-9-(.)_a-zA-Z0-9-(@)[a-zA-Z0-9-]*(.)a-zA-Z{2}.
+     */
+    public static final String E_MAIL_ADDRESS = &quot;^[_A-Za-z0-9-\\+]+(\\.[_A-Za-z0-9-]+)*@&quot;
+            + &quot;[A-Za-z0-9-]+(\\.[A-Za-z0-9]+)*(\\.[A-Za-z]{2,})$&quot;;
+
+    /**
+     * Version number based on semantic versioning. Major.Minor.Patch-SNAPSHOT :
+     * 1.0; 1.0-SNAPSHOT; 1.0.0-SNAPSHOT :: 000.000.000-ABCDEFGHIJ
+     */
+    public static final String SEMANTIC_VERSION_NUMBER
+            = &quot;[1-9][0-9]*&quot;
+            + &quot;(\\.[0-9]|\\.[1-9][0-9]*)?&quot;
+            + &quot;(\\.[0-9]|\\.[1-9][0-9]*)?&quot;
+            + &quot;(-?[A-Za-z]){0,10}&quot;;
+
+    /**
+     * Check if the variable test inside the range of the borders min and max.
+     * The borders and all numbers between are allowed values for the variable.
+     *
+     * @param test as Integer
+     * @param min as Integer
+     * @param max as Integer
+     * @return true on success
+     */
+<span class="nc" id="L112">    public static boolean isIntegerInRange(final int test, final int min, final int max) {try{__CLR4_4_11v61v6l9ujsbbw.R.inc(2420);</span>
+<span class="nc" id="L113">        __CLR4_4_11v61v6l9ujsbbw.R.inc(2421);boolean check = false;</span>
+<span class="nc bnc" id="L114" title="All 12 branches missed.">        __CLR4_4_11v61v6l9ujsbbw.R.inc(2422);if ((((test &gt;= min &amp;&amp; test &lt;= max)&amp;&amp;(__CLR4_4_11v61v6l9ujsbbw.R.iget(2423)!=0|true))||(__CLR4_4_11v61v6l9ujsbbw.R.iget(2424)==0&amp;false))) {{</span>
+<span class="nc" id="L115">            __CLR4_4_11v61v6l9ujsbbw.R.inc(2425);check = true;</span>
+        } }else {{
+<span class="nc" id="L117">            __CLR4_4_11v61v6l9ujsbbw.R.inc(2426);LOGGER.log(&quot;Integer: &quot; + test + &quot; is not between [&quot; + min + &quot;,&quot; + max + &quot;]&quot;,</span>
+                    LogLevel.WARN);
+        }
+<span class="nc" id="L120">        }__CLR4_4_11v61v6l9ujsbbw.R.inc(2427);return check;</span>
+<span class="nc" id="L121">    }finally{__CLR4_4_11v61v6l9ujsbbw.R.flushNeeded();}}</span>
+
+    /**
+     * Check if is a given date after the given boundary. If the check date
+     * equal to the after boundary, the validation will fail.&lt;br&gt;
+     * Sample:
+     * &lt;code&gt;Validator.isDateAfter(new DateTime(), new DateTime(2015, 12, 31, 23, 59));&lt;/code&gt;
+     * Validate to TRUE because: now() is after 2015
+     *
+     * @param check as DateTime
+     * @param after as DateTime
+     * @return true on success
+     */
+<span class="nc" id="L134">    public static boolean isDateAfter(final ZonedDateTime check, final ZonedDateTime after) {try{__CLR4_4_11v61v6l9ujsbbw.R.inc(2428);</span>
+<span class="nc" id="L135">        __CLR4_4_11v61v6l9ujsbbw.R.inc(2429);boolean success = false;</span>
+<span class="nc bnc" id="L136" title="All 12 branches missed.">        __CLR4_4_11v61v6l9ujsbbw.R.inc(2430);if ((((check != null &amp;&amp; after != null)&amp;&amp;(__CLR4_4_11v61v6l9ujsbbw.R.iget(2431)!=0|true))||(__CLR4_4_11v61v6l9ujsbbw.R.iget(2432)==0&amp;false))) {{</span>
+<span class="nc" id="L137">            __CLR4_4_11v61v6l9ujsbbw.R.inc(2433);success = check.isAfter(after);</span>
+        }
+<span class="nc" id="L139">        }__CLR4_4_11v61v6l9ujsbbw.R.inc(2434);return success;</span>
+<span class="nc" id="L140">    }finally{__CLR4_4_11v61v6l9ujsbbw.R.flushNeeded();}}</span>
+
+    /**
+     * Check if is a given date before the given boundary. If the check date
+     * equal to the before boundary, the validation will fail.&lt;br&gt;
+     * Sample:
+     * &lt;code&gt;Validator.isDateBefore(new DateTime(2015, 12, 31, 23, 59), new DateTime());&lt;/code&gt;
+     * Validate to TRUE because: 2015 is before now()
+     *
+     * @param check as DateTime
+     * @param before as DateTime
+     * @return true on success
+     */
+<span class="nc" id="L153">    public static boolean isDateBefore(final ZonedDateTime check, final ZonedDateTime before) {try{__CLR4_4_11v61v6l9ujsbbw.R.inc(2435);</span>
+<span class="nc" id="L154">        __CLR4_4_11v61v6l9ujsbbw.R.inc(2436);boolean success = false;</span>
+<span class="nc bnc" id="L155" title="All 12 branches missed.">        __CLR4_4_11v61v6l9ujsbbw.R.inc(2437);if ((((check != null &amp;&amp; before != null)&amp;&amp;(__CLR4_4_11v61v6l9ujsbbw.R.iget(2438)!=0|true))||(__CLR4_4_11v61v6l9ujsbbw.R.iget(2439)==0&amp;false))) {{</span>
+<span class="nc" id="L156">            __CLR4_4_11v61v6l9ujsbbw.R.inc(2440);success = check.isBefore(before);</span>
+        }
+<span class="nc" id="L158">        }__CLR4_4_11v61v6l9ujsbbw.R.inc(2441);return success;</span>
+<span class="nc" id="L159">    }finally{__CLR4_4_11v61v6l9ujsbbw.R.flushNeeded();}}</span>
+
+    /**
+     * Test if a given date is inside a range between a min and max. The
+     * boundaries are inside the range.
+     *
+     * @param check as DateTime
+     * @param min as DateTime
+     * @param max as DateTime
+     * @return true on success
+     */
+    public static boolean isDateInRange(
+<span class="nc" id="L171">            final ZonedDateTime check, final ZonedDateTime min, final ZonedDateTime max) {try{__CLR4_4_11v61v6l9ujsbbw.R.inc(2442);</span>
+<span class="nc" id="L172">        __CLR4_4_11v61v6l9ujsbbw.R.inc(2443);boolean success = false;</span>
+<span class="nc bnc" id="L173" title="All 14 branches missed.">        __CLR4_4_11v61v6l9ujsbbw.R.inc(2444);if ((((check != null &amp;&amp; min != null &amp;&amp; max != null)&amp;&amp;(__CLR4_4_11v61v6l9ujsbbw.R.iget(2445)!=0|true))||(__CLR4_4_11v61v6l9ujsbbw.R.iget(2446)==0&amp;false))) {{</span>
+<span class="nc bnc" id="L174" title="All 12 branches missed.">            __CLR4_4_11v61v6l9ujsbbw.R.inc(2447);if ((((isDateBefore(check, max) &amp;&amp; isDateAfter(check, min))&amp;&amp;(__CLR4_4_11v61v6l9ujsbbw.R.iget(2448)!=0|true))||(__CLR4_4_11v61v6l9ujsbbw.R.iget(2449)==0&amp;false))) {{</span>
+<span class="nc" id="L175">                __CLR4_4_11v61v6l9ujsbbw.R.inc(2450);success = true;</span>
+            } }else {{
+<span class="nc" id="L177">                __CLR4_4_11v61v6l9ujsbbw.R.inc(2451);LOGGER.log(&quot;Date: &quot; + check.toString() + &quot; is not in range.&quot;, LogLevel.WARN);</span>
+            }
+        }}
+<span class="nc" id="L180">        }__CLR4_4_11v61v6l9ujsbbw.R.inc(2452);return success;</span>
+<span class="nc" id="L181">    }finally{__CLR4_4_11v61v6l9ujsbbw.R.flushNeeded();}}</span>
+
+    /**
+     * Test if a 10 or 13 digit ISBN number is valid.
+     *
+     * @param isbn as String
+     * @return true on success
+     */
+    public static boolean isIsbn(final String isbn)
+<span class="nc" id="L190">            throws NumberFormatException {try{__CLR4_4_11v61v6l9ujsbbw.R.inc(2453);</span>
+<span class="nc" id="L191">        __CLR4_4_11v61v6l9ujsbbw.R.inc(2454);boolean success = false;</span>
+<span class="nc" id="L192">        __CLR4_4_11v61v6l9ujsbbw.R.inc(2455);final int value09 = 9;</span>
+<span class="nc" id="L193">        __CLR4_4_11v61v6l9ujsbbw.R.inc(2456);final int value10 = 10;</span>
+<span class="nc" id="L194">        __CLR4_4_11v61v6l9ujsbbw.R.inc(2457);final int value11 = 11;</span>
+<span class="nc" id="L195">        __CLR4_4_11v61v6l9ujsbbw.R.inc(2458);final int value13 = 13;</span>
+<span class="nc" id="L196">        __CLR4_4_11v61v6l9ujsbbw.R.inc(2459);int tmp = 0;</span>
+<span class="nc" id="L197">        __CLR4_4_11v61v6l9ujsbbw.R.inc(2460);String check = isbn.replaceAll(&quot;-&quot;, &quot;&quot;);</span>
+<span class="nc" id="L198">        __CLR4_4_11v61v6l9ujsbbw.R.inc(2461);int size = check.length();</span>
+<span class="nc bnc" id="L199" title="All 14 branches missed.">        __CLR4_4_11v61v6l9ujsbbw.R.inc(2462);if ((((StringUtils.isEmpty(isbn) || size != value10 &amp;&amp; size != value13)&amp;&amp;(__CLR4_4_11v61v6l9ujsbbw.R.iget(2463)!=0|true))||(__CLR4_4_11v61v6l9ujsbbw.R.iget(2464)==0&amp;false))) {{</span>
+<span class="nc" id="L200">            __CLR4_4_11v61v6l9ujsbbw.R.inc(2465);throw new NumberFormatException(</span>
+                    &quot;The format has not the correct lenght of a valid ISBN.&quot;);
+        }
+
+<span class="nc bnc" id="L204" title="All 10 branches missed.">        }__CLR4_4_11v61v6l9ujsbbw.R.inc(2466);for (int i = 0; (((i &lt; size)&amp;&amp;(__CLR4_4_11v61v6l9ujsbbw.R.iget(2467)!=0|true))||(__CLR4_4_11v61v6l9ujsbbw.R.iget(2468)==0&amp;false)); i++) {{</span>
+<span class="nc" id="L205">            __CLR4_4_11v61v6l9ujsbbw.R.inc(2469);String element = check.substring(i, i + 1);</span>
+
+<span class="nc" id="L207">            __CLR4_4_11v61v6l9ujsbbw.R.inc(2470);int digit;</span>
+<span class="nc bnc" id="L208" title="All 14 branches missed.">            __CLR4_4_11v61v6l9ujsbbw.R.inc(2471);if ((((size == value10 &amp;&amp; i == value09 &amp;&amp; element.equalsIgnoreCase(&quot;x&quot;))&amp;&amp;(__CLR4_4_11v61v6l9ujsbbw.R.iget(2472)!=0|true))||(__CLR4_4_11v61v6l9ujsbbw.R.iget(2473)==0&amp;false))) {{</span>
+<span class="nc" id="L209">                __CLR4_4_11v61v6l9ujsbbw.R.inc(2474);digit = value10;</span>
+            } }else {{
+<span class="nc" id="L211">                __CLR4_4_11v61v6l9ujsbbw.R.inc(2475);digit = Integer.parseInt(element);</span>
+            }
+
+<span class="nc bnc" id="L214" title="All 10 branches missed.">            }__CLR4_4_11v61v6l9ujsbbw.R.inc(2476);if ((((size == value10)&amp;&amp;(__CLR4_4_11v61v6l9ujsbbw.R.iget(2477)!=0|true))||(__CLR4_4_11v61v6l9ujsbbw.R.iget(2478)==0&amp;false))) {{</span>
+<span class="nc" id="L215">                __CLR4_4_11v61v6l9ujsbbw.R.inc(2479);tmp += digit * (value10 - i);</span>
+<span class="nc" id="L216">                __CLR4_4_11v61v6l9ujsbbw.R.inc(2480);LOGGER.log(&quot;(ISBN-10 SUM: &quot; + tmp, LogLevel.DEBUG);</span>
+            } }else {{
+<span class="nc bnc" id="L218" title="All 10 branches missed.">                __CLR4_4_11v61v6l9ujsbbw.R.inc(2481);if ((((i % 2 == 0)&amp;&amp;(__CLR4_4_11v61v6l9ujsbbw.R.iget(2482)!=0|true))||(__CLR4_4_11v61v6l9ujsbbw.R.iget(2483)==0&amp;false))) {{</span>
+<span class="nc" id="L219">                    __CLR4_4_11v61v6l9ujsbbw.R.inc(2484);tmp += digit;</span>
+                } }else {{
+<span class="nc" id="L221">                    __CLR4_4_11v61v6l9ujsbbw.R.inc(2485);tmp += digit * 3;</span>
+                }
+<span class="nc" id="L223">                }__CLR4_4_11v61v6l9ujsbbw.R.inc(2486);LOGGER.log(&quot;(ISBN-13 SUM: &quot; + tmp, LogLevel.DEBUG);</span>
+            }
+        }}
+
+<span class="nc bnc" id="L227" title="All 10 branches missed.">        }__CLR4_4_11v61v6l9ujsbbw.R.inc(2487);if ((((size == value10)&amp;&amp;(__CLR4_4_11v61v6l9ujsbbw.R.iget(2488)!=0|true))||(__CLR4_4_11v61v6l9ujsbbw.R.iget(2489)==0&amp;false))) {{</span>
+<span class="nc bnc" id="L228" title="All 10 branches missed.">            __CLR4_4_11v61v6l9ujsbbw.R.inc(2490);if ((((tmp % value11 == 0)&amp;&amp;(__CLR4_4_11v61v6l9ujsbbw.R.iget(2491)!=0|true))||(__CLR4_4_11v61v6l9ujsbbw.R.iget(2492)==0&amp;false))) {{</span>
+<span class="nc" id="L229">                __CLR4_4_11v61v6l9ujsbbw.R.inc(2493);success = true;</span>
+            }
+        }} }else {{
+<span class="nc bnc" id="L232" title="All 10 branches missed.">            __CLR4_4_11v61v6l9ujsbbw.R.inc(2494);if ((((tmp % value10 == 0)&amp;&amp;(__CLR4_4_11v61v6l9ujsbbw.R.iget(2495)!=0|true))||(__CLR4_4_11v61v6l9ujsbbw.R.iget(2496)==0&amp;false))) {{</span>
+<span class="nc" id="L233">                __CLR4_4_11v61v6l9ujsbbw.R.inc(2497);success = true;</span>
+            }
+        }}
+<span class="nc" id="L236">        }__CLR4_4_11v61v6l9ujsbbw.R.inc(2498);return success;</span>
+<span class="nc" id="L237">    }finally{__CLR4_4_11v61v6l9ujsbbw.R.flushNeeded();}}</span>
+
+    /**
+     * Validate a String against an regular expression and return true if the
+     * String matches the RegEx.
+     *
+     * @param content as String
+     * @param regEx as String
+     * @return true on success
+     */
+<span class="nc" id="L247">    public static boolean validate(final String content, final String regEx) {try{__CLR4_4_11v61v6l9ujsbbw.R.inc(2499);</span>
+<span class="nc" id="L248">        __CLR4_4_11v61v6l9ujsbbw.R.inc(2500);boolean test = false;</span>
+<span class="nc bnc" id="L249" title="All 10 branches missed.">        __CLR4_4_11v61v6l9ujsbbw.R.inc(2501);if ((((content.matches(regEx))&amp;&amp;(__CLR4_4_11v61v6l9ujsbbw.R.iget(2502)!=0|true))||(__CLR4_4_11v61v6l9ujsbbw.R.iget(2503)==0&amp;false))) {{</span>
+<span class="nc" id="L250">            __CLR4_4_11v61v6l9ujsbbw.R.inc(2504);test = true;</span>
+        } }else {{
+<span class="nc" id="L252">            __CLR4_4_11v61v6l9ujsbbw.R.inc(2505);String msg = &quot;validate('&quot; + regEx + &quot;') did not match &quot; + content;</span>
+<span class="nc" id="L253">            __CLR4_4_11v61v6l9ujsbbw.R.inc(2506);LOGGER.log(msg, LogLevel.WARN);</span>
+        }
+<span class="nc" id="L255">        }__CLR4_4_11v61v6l9ujsbbw.R.inc(2507);return test;</span>
+<span class="nc" id="L256">    }finally{__CLR4_4_11v61v6l9ujsbbw.R.flushNeeded();}}</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>

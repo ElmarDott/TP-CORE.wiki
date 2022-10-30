@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>ConfigurationHbmDAO.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">CORE</a> &gt; <a href="index.source.html" class="el_package">org.europa.together.application</a> &gt; <span class="el_source">ConfigurationHbmDAO.java</span></div><h1>ConfigurationHbmDAO.java</h1><pre class="source lang-java linenums">/* $$ This file has been instrumented by Clover 4.4.1#2019101123313948 $$ */package org.europa.together.application;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import javax.persistence.TypedQuery;
+import javax.persistence.criteria.CriteriaBuilder;
+import javax.persistence.criteria.CriteriaQuery;
+import javax.persistence.criteria.ParameterExpression;
+import javax.persistence.criteria.Root;
+import org.europa.together.business.ConfigurationDAO;
+import org.europa.together.business.CryptoTools;
+import org.europa.together.business.Logger;
+import org.europa.together.domain.ConfigurationDO;
+import org.europa.together.domain.HashAlgorithm;
+import org.europa.together.domain.JpaPagination;
+import org.europa.together.domain.LogLevel;
+import org.europa.together.exceptions.DAOException;
+import org.europa.together.utils.StringUtils;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Repository;
+import org.springframework.transaction.annotation.Transactional;
+
+/**
+ * Implementation of the ConfigurationDAO.
+ */
+@Repository
+@Transactional
+public class ConfigurationHbmDAO extends GenericHbmDAO&lt;ConfigurationDO, String&gt;
+<span class="nc bnc" id="L31" title="All 4 branches missed.">        implements ConfigurationDAO {public static class __CLR4_4_100l9ujsb3c{public static com_atlassian_clover.CoverageRecorder R;public static com_atlassian_clover.CloverProfile[] profiles = { };@java.lang.SuppressWarnings(&quot;unchecked&quot;) public static &lt;I, T extends I&gt; I lambdaInc(final int i,final T l,final int si){java.lang.reflect.InvocationHandler h=new java.lang.reflect.InvocationHandler(){public java.lang.Object invoke(java.lang.Object p,java.lang.reflect.Method m,java.lang.Object[] a) throws Throwable{R.inc(i);R.inc(si);try{return m.invoke(l,a);}catch(java.lang.reflect.InvocationTargetException e){throw e.getCause()!=null?e.getCause():new RuntimeException(&quot;Clover failed to invoke instrumented lambda&quot;,e);}}};return (I)java.lang.reflect.Proxy.newProxyInstance(l.getClass().getClassLoader(),l.getClass().getInterfaces(),h);}static{com_atlassian_clover.CoverageRecorder _R=null;try{com_atlassian_clover.CloverVersionInfo.An_old_version_of_clover_is_on_your_compilation_classpath___Please_remove___Required_version_is___4_4_1();if(2019101123313948L!=com_atlassian_clover.CloverVersionInfo.getBuildStamp()){com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: The Clover version used in instrumentation does not match the runtime version. You need to run instrumented classes against the same version of Clover that you instrumented with.&quot;);com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: Instr=4.4.1#2019101123313948,Runtime=&quot;+com_atlassian_clover.CloverVersionInfo.getReleaseNum()+&quot;#&quot;+com_atlassian_clover.CloverVersionInfo.getBuildStamp());}R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getRecorder(&quot;\u002f\u006d\u0065\u0064\u0069\u0061\u002f\u0076\u0065\u0072\u0061\u0063\u0072\u0079\u0070\u0074\u0031\u002f\u0077\u006f\u0072\u006b\u0073\u0070\u0061\u0063\u0065\u002f\u0074\u006f\u0067\u0065\u0074\u0068\u0065\u0072\u0050\u006c\u0061\u0074\u0066\u006f\u0072\u006d\u002f\u006d\u006f\u0064\u0075\u006c\u0065\u0073\u002f\u0063\u006f\u0072\u0065\u002f\u0074\u0061\u0072\u0067\u0065\u0074\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002e\u0064\u0062&quot;,1667085705729L,8589935092L,88,profiles,new java.lang.String[]{&quot;clover.distributed.coverage&quot;,null});}catch(java.lang.SecurityException e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because it has insufficient security privileges. Please consult the Clover documentation on the security policy file changes required. (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.NoClassDefFoundError e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised. Are you sure you have Clover in the runtime classpath? (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.Throwable t){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because of an unexpected error. (&quot;+t.getClass()+&quot;:&quot;+t.getMessage()+&quot;)&quot;);}R=_R;}}public static final com_atlassian_clover.TestNameSniffer __CLR4_4_1_TEST_NAME_SNIFFER=com_atlassian_clover.TestNameSniffer.NULL_INSTANCE;</span>
+
+    private static final long serialVersionUID = 5L;
+<span class="nc" id="L34">    private static final Logger LOGGER = new LogbackLogger(ConfigurationHbmDAO.class);</span>
+
+    @Autowired
+    private CryptoTools cryptoTools;
+
+    /**
+     * Constructor.
+     */
+    public ConfigurationHbmDAO() {
+<span class="nc" id="L43">        super();__CLR4_4_100l9ujsb3c.R.inc(1);try{__CLR4_4_100l9ujsb3c.R.inc(0);</span>
+<span class="nc" id="L44">        __CLR4_4_100l9ujsb3c.R.inc(2);LOGGER.log(&quot;instance class&quot;, LogLevel.INFO);</span>
+<span class="nc" id="L45">    }finally{__CLR4_4_100l9ujsb3c.R.flushNeeded();}}</span>
+
+    @Override
+    public void updateConfigurationEntries(final List&lt;ConfigurationDO&gt; configuration)
+<span class="nc" id="L49">            throws DAOException {try{__CLR4_4_100l9ujsb3c.R.inc(3);</span>
+<span class="nc" id="L50">        __CLR4_4_100l9ujsb3c.R.inc(4);try {</span>
+<span class="nc bnc" id="L51" title="All 2 branches missed.">            __CLR4_4_100l9ujsb3c.R.inc(5);for (ConfigurationDO entry : configuration) {{</span>
+<span class="nc" id="L52">                __CLR4_4_100l9ujsb3c.R.inc(6);this.update(entry.getUuid(), entry);</span>
+            }
+<span class="nc" id="L54">        }} catch (DAOException ex) {</span>
+<span class="nc" id="L55">            __CLR4_4_100l9ujsb3c.R.inc(7);LOGGER.catchException(ex);</span>
+<span class="nc" id="L56">            __CLR4_4_100l9ujsb3c.R.inc(8);throw new DAOException(&quot;EntityNotFound: &quot; + ex.getMessage());</span>
+<span class="nc" id="L57">        }</span>
+<span class="nc" id="L58">    }finally{__CLR4_4_100l9ujsb3c.R.flushNeeded();}}</span>
+
+    @Override
+    @Transactional(readOnly = true)
+    public ConfigurationDO getConfigurationByKey(final String key,
+<span class="nc" id="L63">            final String module, final String version) {try{__CLR4_4_100l9ujsb3c.R.inc(9);</span>
+<span class="nc" id="L64">        __CLR4_4_100l9ujsb3c.R.inc(10);ConfigurationDO entry;</span>
+<span class="nc" id="L65">        __CLR4_4_100l9ujsb3c.R.inc(11);String hash = cryptoTools.calculateHash(key, HashAlgorithm.SHA256);</span>
+<span class="nc" id="L66">        __CLR4_4_100l9ujsb3c.R.inc(12);CriteriaBuilder builder = mainEntityManagerFactory.getCriteriaBuilder();</span>
+<span class="nc" id="L67">        __CLR4_4_100l9ujsb3c.R.inc(13);CriteriaQuery&lt;ConfigurationDO&gt; query = builder.createQuery(ConfigurationDO.class);</span>
+        // create Criteria
+<span class="nc" id="L69">        __CLR4_4_100l9ujsb3c.R.inc(14);Root&lt;ConfigurationDO&gt; root = query.from(ConfigurationDO.class);</span>
+        //Criteria SQL Parameters
+<span class="nc" id="L71">        __CLR4_4_100l9ujsb3c.R.inc(15);ParameterExpression&lt;String&gt; paramKey = builder.parameter(String.class);</span>
+<span class="nc" id="L72">        __CLR4_4_100l9ujsb3c.R.inc(16);ParameterExpression&lt;String&gt; paramModulName = builder.parameter(String.class);</span>
+<span class="nc" id="L73">        __CLR4_4_100l9ujsb3c.R.inc(17);ParameterExpression&lt;String&gt; paramVersion = builder.parameter(String.class);</span>
+        //Prevent SQL Injections
+<span class="nc" id="L75">        __CLR4_4_100l9ujsb3c.R.inc(18);query.where(builder.equal(root.get(&quot;key&quot;), paramKey),</span>
+<span class="nc" id="L76">                builder.equal(root.get(&quot;modulName&quot;), paramModulName),</span>
+<span class="nc" id="L77">                builder.equal(root.get(&quot;version&quot;), paramVersion));</span>
+<span class="nc" id="L78">        __CLR4_4_100l9ujsb3c.R.inc(19);query.orderBy(builder.asc(root.get(&quot;uuid&quot;)));</span>
+        // wire queries together with parameters
+<span class="nc" id="L80">        __CLR4_4_100l9ujsb3c.R.inc(20);TypedQuery&lt;ConfigurationDO&gt; result = mainEntityManagerFactory.createQuery(query);</span>
+<span class="nc" id="L81">        __CLR4_4_100l9ujsb3c.R.inc(21);result.setParameter(paramKey, hash);</span>
+<span class="nc" id="L82">        __CLR4_4_100l9ujsb3c.R.inc(22);result.setParameter(paramModulName, module);</span>
+<span class="nc" id="L83">        __CLR4_4_100l9ujsb3c.R.inc(23);result.setParameter(paramVersion, version);</span>
+
+<span class="nc" id="L85">        __CLR4_4_100l9ujsb3c.R.inc(24);entry = result.getSingleResult();</span>
+<span class="nc" id="L86">        __CLR4_4_100l9ujsb3c.R.inc(25);LOGGER.log(&quot;getValueByKey() : &quot; + entry.toString(), LogLevel.DEBUG);</span>
+<span class="nc" id="L87">        __CLR4_4_100l9ujsb3c.R.inc(26);return entry;</span>
+<span class="nc" id="L88">    }finally{__CLR4_4_100l9ujsb3c.R.flushNeeded();}}</span>
+
+    @Override
+    @Transactional(readOnly = true)
+    public List&lt;ConfigurationDO&gt; getAllConfigurationSetEntries(final String module,
+<span class="nc" id="L93">            final String version, final String configSet) {try{__CLR4_4_100l9ujsb3c.R.inc(27);</span>
+<span class="nc" id="L94">        __CLR4_4_100l9ujsb3c.R.inc(28);List&lt;ConfigurationDO&gt; result = new ArrayList&lt;&gt;();</span>
+<span class="nc" id="L95">        __CLR4_4_100l9ujsb3c.R.inc(29);Map&lt;String, String&gt; filter = new HashMap&lt;&gt;();</span>
+<span class="nc" id="L96">        __CLR4_4_100l9ujsb3c.R.inc(30);filter.put(&quot;modulName&quot;, module);</span>
+<span class="nc" id="L97">        __CLR4_4_100l9ujsb3c.R.inc(31);filter.put(&quot;version&quot;, version);</span>
+<span class="nc" id="L98">        __CLR4_4_100l9ujsb3c.R.inc(32);filter.put(&quot;configurationSet&quot;, configSet);</span>
+
+<span class="nc" id="L100">        __CLR4_4_100l9ujsb3c.R.inc(33);JpaPagination pagination = new JpaPagination(&quot;uuid&quot;);</span>
+<span class="nc" id="L101">        __CLR4_4_100l9ujsb3c.R.inc(34);pagination.setFilterStringCriteria(filter);</span>
+<span class="nc" id="L102">        __CLR4_4_100l9ujsb3c.R.inc(35);result.addAll(listAllElements(pagination));</span>
+<span class="nc" id="L103">        __CLR4_4_100l9ujsb3c.R.inc(36);return result;</span>
+<span class="nc" id="L104">    }finally{__CLR4_4_100l9ujsb3c.R.flushNeeded();}}</span>
+
+    @Override
+    @Transactional(readOnly = true)
+<span class="nc" id="L108">    public List&lt;ConfigurationDO&gt; getAllModuleEntries(final String module) {try{__CLR4_4_100l9ujsb3c.R.inc(37);</span>
+<span class="nc" id="L109">        __CLR4_4_100l9ujsb3c.R.inc(38);List&lt;ConfigurationDO&gt; result = new ArrayList&lt;&gt;();</span>
+<span class="nc" id="L110">        __CLR4_4_100l9ujsb3c.R.inc(39);Map&lt;String, String&gt; filter = new HashMap&lt;&gt;();</span>
+<span class="nc" id="L111">        __CLR4_4_100l9ujsb3c.R.inc(40);filter.put(&quot;modulName&quot;, module);</span>
+
+<span class="nc" id="L113">        __CLR4_4_100l9ujsb3c.R.inc(41);JpaPagination pagination = new JpaPagination(&quot;uuid&quot;);</span>
+<span class="nc" id="L114">        __CLR4_4_100l9ujsb3c.R.inc(42);pagination.setFilterStringCriteria(filter);</span>
+<span class="nc" id="L115">        __CLR4_4_100l9ujsb3c.R.inc(43);pagination.setAdditionalOrdering(&quot;version&quot;);</span>
+<span class="nc" id="L116">        __CLR4_4_100l9ujsb3c.R.inc(44);result.addAll(listAllElements(pagination));</span>
+<span class="nc" id="L117">        __CLR4_4_100l9ujsb3c.R.inc(45);return result;</span>
+<span class="nc" id="L118">    }finally{__CLR4_4_100l9ujsb3c.R.flushNeeded();}}</span>
+
+    @Override
+    @Transactional(readOnly = true)
+<span class="nc" id="L122">    public List&lt;ConfigurationDO&gt; getAllDeprecatedEntries() {try{__CLR4_4_100l9ujsb3c.R.inc(46);</span>
+<span class="nc" id="L123">        __CLR4_4_100l9ujsb3c.R.inc(47);List&lt;ConfigurationDO&gt; result = new ArrayList&lt;&gt;();</span>
+<span class="nc" id="L124">        __CLR4_4_100l9ujsb3c.R.inc(48);Map&lt;String, Boolean&gt; filter = new HashMap&lt;&gt;();</span>
+<span class="nc" id="L125">        __CLR4_4_100l9ujsb3c.R.inc(49);filter.put(&quot;deprecated&quot;, Boolean.TRUE);</span>
+
+<span class="nc" id="L127">        __CLR4_4_100l9ujsb3c.R.inc(50);JpaPagination pagination = new JpaPagination(&quot;uuid&quot;);</span>
+<span class="nc" id="L128">        __CLR4_4_100l9ujsb3c.R.inc(51);pagination.setFilterBooleanCriteria(filter);</span>
+<span class="nc" id="L129">        __CLR4_4_100l9ujsb3c.R.inc(52);pagination.setAdditionalOrdering(&quot;version&quot;);</span>
+<span class="nc" id="L130">        __CLR4_4_100l9ujsb3c.R.inc(53);result.addAll(listAllElements(pagination));</span>
+<span class="nc" id="L131">        __CLR4_4_100l9ujsb3c.R.inc(54);return result;</span>
+<span class="nc" id="L132">    }finally{__CLR4_4_100l9ujsb3c.R.flushNeeded();}}</span>
+
+    @Override
+    @Transactional(readOnly = true)
+    public List&lt;ConfigurationDO&gt; getHistoryOfAEntry(final String module,
+<span class="nc" id="L137">            final String key, final String configSet) {try{__CLR4_4_100l9ujsb3c.R.inc(55);</span>
+<span class="nc" id="L138">        __CLR4_4_100l9ujsb3c.R.inc(56);List&lt;ConfigurationDO&gt; result = new ArrayList&lt;&gt;();</span>
+<span class="nc" id="L139">        __CLR4_4_100l9ujsb3c.R.inc(57);String hash = cryptoTools.calculateHash(key, HashAlgorithm.SHA256);</span>
+<span class="nc" id="L140">        __CLR4_4_100l9ujsb3c.R.inc(58);Map&lt;String, String&gt; filter = new HashMap&lt;&gt;();</span>
+<span class="nc" id="L141">        __CLR4_4_100l9ujsb3c.R.inc(59);filter.put(&quot;key&quot;, hash);</span>
+<span class="nc" id="L142">        __CLR4_4_100l9ujsb3c.R.inc(60);filter.put(&quot;modulName&quot;, module);</span>
+<span class="nc" id="L143">        __CLR4_4_100l9ujsb3c.R.inc(61);filter.put(&quot;configurationSet&quot;, configSet);</span>
+
+<span class="nc" id="L145">        __CLR4_4_100l9ujsb3c.R.inc(62);JpaPagination pagination = new JpaPagination(&quot;uuid&quot;);</span>
+<span class="nc" id="L146">        __CLR4_4_100l9ujsb3c.R.inc(63);pagination.setFilterStringCriteria(filter);</span>
+<span class="nc" id="L147">        __CLR4_4_100l9ujsb3c.R.inc(64);pagination.setAdditionalOrdering(&quot;version&quot;);</span>
+<span class="nc" id="L148">        __CLR4_4_100l9ujsb3c.R.inc(65);result.addAll(listAllElements(pagination));</span>
+<span class="nc" id="L149">        __CLR4_4_100l9ujsb3c.R.inc(66);return result;</span>
+<span class="nc" id="L150">    }finally{__CLR4_4_100l9ujsb3c.R.flushNeeded();}}</span>
+
+    @Override
+    @Transactional(readOnly = true)
+<span class="nc" id="L154">    public String getValueByKey(final String key, final String module, final String version) {try{__CLR4_4_100l9ujsb3c.R.inc(67);</span>
+<span class="nc" id="L155">        __CLR4_4_100l9ujsb3c.R.inc(68);String value = &quot;&quot;;</span>
+<span class="nc" id="L156">        __CLR4_4_100l9ujsb3c.R.inc(69);LOGGER.log(&quot;Module: &quot; + module + &quot; :: Version: &quot; + version + &quot; :: Key: &quot; + key,</span>
+                LogLevel.DEBUG);
+<span class="nc" id="L158">        __CLR4_4_100l9ujsb3c.R.inc(70);ConfigurationDO entry = getConfigurationByKey(key, module, version);</span>
+<span class="nc" id="L159">        __CLR4_4_100l9ujsb3c.R.inc(71);value = entry.getValue();</span>
+<span class="nc bnc" id="L160" title="All 10 branches missed.">        __CLR4_4_100l9ujsb3c.R.inc(72);if ((((StringUtils.isEmpty(value))&amp;&amp;(__CLR4_4_100l9ujsb3c.R.iget(73)!=0|true))||(__CLR4_4_100l9ujsb3c.R.iget(74)==0&amp;false))) {{</span>
+<span class="nc" id="L161">            __CLR4_4_100l9ujsb3c.R.inc(75);value = entry.getDefaultValue();</span>
+<span class="nc" id="L162">            __CLR4_4_100l9ujsb3c.R.inc(76);LOGGER.log(&quot;getValueByKey() returns the defaultValue &quot; + value, LogLevel.DEBUG);</span>
+        }
+<span class="nc" id="L164">        }__CLR4_4_100l9ujsb3c.R.inc(77);return value;</span>
+<span class="nc" id="L165">    }finally{__CLR4_4_100l9ujsb3c.R.flushNeeded();}}</span>
+
+    @Override
+    public void restoreKeyToDefault(final ConfigurationDO entry)
+<span class="nc" id="L169">            throws DAOException {try{__CLR4_4_100l9ujsb3c.R.inc(78);</span>
+<span class="nc" id="L170">        __CLR4_4_100l9ujsb3c.R.inc(79);ConfigurationDO change = this.find(entry.getUuid());</span>
+<span class="nc bnc" id="L171" title="All 10 branches missed.">        __CLR4_4_100l9ujsb3c.R.inc(80);if ((((change != null)&amp;&amp;(__CLR4_4_100l9ujsb3c.R.iget(81)!=0|true))||(__CLR4_4_100l9ujsb3c.R.iget(82)==0&amp;false))) {{</span>
+<span class="nc" id="L172">            __CLR4_4_100l9ujsb3c.R.inc(83);change.setValue(change.getDefaultValue());</span>
+<span class="nc" id="L173">            __CLR4_4_100l9ujsb3c.R.inc(84);this.update(change.getUuid(), change);</span>
+<span class="nc" id="L174">            __CLR4_4_100l9ujsb3c.R.inc(85);LOGGER.log(change.getKey() + &quot; reset to default.&quot;, LogLevel.DEBUG);</span>
+        } }else {{
+<span class="nc" id="L176">            __CLR4_4_100l9ujsb3c.R.inc(86);LOGGER.log(&quot;EntityNotFound &quot; + entry.toString(), LogLevel.WARN);</span>
+<span class="nc" id="L177">            __CLR4_4_100l9ujsb3c.R.inc(87);throw new DAOException(&quot;EntityNotFound: &quot; + entry.toString());</span>
+        }
+<span class="nc" id="L179">    }}finally{__CLR4_4_100l9ujsb3c.R.flushNeeded();}}</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>

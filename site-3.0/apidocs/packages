@@ -1,0 +1,7 @@
+org.europa.together.domain
+org.europa.together.exceptions
+org.europa.together.business
+org.europa.together.application
+org.europa.together.application.internal
+org.europa.together.utils
+org.europa.together.service
