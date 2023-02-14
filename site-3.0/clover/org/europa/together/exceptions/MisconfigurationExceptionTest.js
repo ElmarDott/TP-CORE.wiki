@@ -4,7 +4,7 @@ var clover = new Object();
 clover.pageData = {"classes":[{"el":17,"id":5021,"methods":[{"el":16,"sc":5,"sl":9}],"name":"MisconfigurationExceptionTest","sl":7}]}
 
 // JSON: {test_ID : {"methods": [ID1, ID2, ID3...], "name" : "testXXX() void"}, ...};
-clover.testTargets = {"test_250":{"methods":[{"sl":9}],"name":"exceptionObject","pass":true,"statements":[{"sl":11},{"sl":12},{"sl":14},{"sl":15}]}}
+clover.testTargets = {"test_129":{"methods":[{"sl":9}],"name":"exceptionObject","pass":true,"statements":[{"sl":11},{"sl":12},{"sl":14},{"sl":15}]}}
 
 // JSON: { lines : [{tests : [testid1, testid2, testid3, ...]}, ...]};
-clover.srcFileLines = [[], [], [], [], [], [], [], [], [], [250], [], [250], [250], [], [250], [250], [], []]
+clover.srcFileLines = [[], [], [], [], [], [], [], [], [], [129], [], [129], [129], [], [129], [129], [], []]

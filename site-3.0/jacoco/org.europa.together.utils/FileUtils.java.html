@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>FileUtils.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">CORE</a> &gt; <a href="index.source.html" class="el_package">org.europa.together.utils</a> &gt; <span class="el_source">FileUtils.java</span></div><h1>FileUtils.java</h1><pre class="source lang-java linenums">/* $$ This file has been instrumented by Clover 4.4.1#2019101123313948 $$ */package org.europa.together.utils;
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>FileUtils.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">CORE</a> &gt; <a href="index.source.html" class="el_package">org.europa.together.utils</a> &gt; <span class="el_source">FileUtils.java</span></div><h1>FileUtils.java</h1><pre class="source lang-java linenums">package org.europa.together.utils;
 
 import java.io.BufferedWriter;
 import java.io.File;
@@ -23,18 +23,18 @@ import org.europa.together.domain.LogLevel;
 /**
  * Some helpful stuff for file handling.
  */
-<span class="nc bnc" id="L26" title="All 4 branches missed.">@java.lang.SuppressWarnings({&quot;fallthrough&quot;}) public final class FileUtils {public static class __CLR4_4_11pb1pbl9ujsbbl{public static com_atlassian_clover.CoverageRecorder R;public static com_atlassian_clover.CloverProfile[] profiles = { };@java.lang.SuppressWarnings(&quot;unchecked&quot;) public static &lt;I, T extends I&gt; I lambdaInc(final int i,final T l,final int si){java.lang.reflect.InvocationHandler h=new java.lang.reflect.InvocationHandler(){public java.lang.Object invoke(java.lang.Object p,java.lang.reflect.Method m,java.lang.Object[] a) throws Throwable{R.inc(i);R.inc(si);try{return m.invoke(l,a);}catch(java.lang.reflect.InvocationTargetException e){throw e.getCause()!=null?e.getCause():new RuntimeException(&quot;Clover failed to invoke instrumented lambda&quot;,e);}}};return (I)java.lang.reflect.Proxy.newProxyInstance(l.getClass().getClassLoader(),l.getClass().getInterfaces(),h);}static{com_atlassian_clover.CoverageRecorder _R=null;try{com_atlassian_clover.CloverVersionInfo.An_old_version_of_clover_is_on_your_compilation_classpath___Please_remove___Required_version_is___4_4_1();if(2019101123313948L!=com_atlassian_clover.CloverVersionInfo.getBuildStamp()){com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: The Clover version used in instrumentation does not match the runtime version. You need to run instrumented classes against the same version of Clover that you instrumented with.&quot;);com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: Instr=4.4.1#2019101123313948,Runtime=&quot;+com_atlassian_clover.CloverVersionInfo.getReleaseNum()+&quot;#&quot;+com_atlassian_clover.CloverVersionInfo.getBuildStamp());}R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getRecorder(&quot;\u002f\u006d\u0065\u0064\u0069\u0061\u002f\u0076\u0065\u0072\u0061\u0063\u0072\u0079\u0070\u0074\u0031\u002f\u0077\u006f\u0072\u006b\u0073\u0070\u0061\u0063\u0065\u002f\u0074\u006f\u0067\u0065\u0074\u0068\u0065\u0072\u0050\u006c\u0061\u0074\u0066\u006f\u0072\u006d\u002f\u006d\u006f\u0064\u0075\u006c\u0065\u0073\u002f\u0063\u006f\u0072\u0065\u002f\u0074\u0061\u0072\u0067\u0065\u0074\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002e\u0064\u0062&quot;,1667085705729L,8589935092L,2304,profiles,new java.lang.String[]{&quot;clover.distributed.coverage&quot;,null});}catch(java.lang.SecurityException e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because it has insufficient security privileges. Please consult the Clover documentation on the security policy file changes required. (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.NoClassDefFoundError e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised. Are you sure you have Clover in the runtime classpath? (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.Throwable t){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because of an unexpected error. (&quot;+t.getClass()+&quot;:&quot;+t.getMessage()+&quot;)&quot;);}R=_R;}}public static final com_atlassian_clover.TestNameSniffer __CLR4_4_1_TEST_NAME_SNIFFER=com_atlassian_clover.TestNameSniffer.NULL_INSTANCE;</span>
+public final class FileUtils {
 
-<span class="nc" id="L28">    private static final Logger LOGGER = new LogbackLogger(FileUtils.class);</span>
-<span class="nc" id="L29">    private static final Charset CHARSET = Charset.forName(&quot;UTF-8&quot;);</span>
+<span class="fc" id="L28">    private static final Logger LOGGER = new LogbackLogger(FileUtils.class);</span>
+<span class="fc" id="L29">    private static final Charset CHARSET = Charset.forName(&quot;UTF-8&quot;);</span>
     private static final int BYTES = 1024;
 
     /**
      * Constructor.
      */
-<span class="nc" id="L35">    private FileUtils() {try{__CLR4_4_11pb1pbl9ujsbbl.R.inc(2207);</span>
-<span class="nc" id="L36">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2208);throw new UnsupportedOperationException();</span>
-<span class="nc" id="L37">    }finally{__CLR4_4_11pb1pbl9ujsbbl.R.flushNeeded();}}</span>
+<span class="fc" id="L35">    private FileUtils() {</span>
+<span class="fc" id="L36">        throw new UnsupportedOperationException();</span>
+    }
 
     /**
      * Convert an InputStream to an ByteArray.
@@ -44,11 +44,11 @@ import org.europa.together.domain.LogLevel;
      * @throws java.io.IOException
      */
     public static byte[] inputStreamToByteArray(final InputStream input)
-<span class="nc" id="L47">            throws IOException {try{__CLR4_4_11pb1pbl9ujsbbl.R.inc(2209);</span>
-<span class="nc" id="L48">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2210);byte[] byteArray = {};</span>
-<span class="nc" id="L49">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2211);byteArray = input.readAllBytes();</span>
-<span class="nc" id="L50">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2212);return byteArray;</span>
-<span class="nc" id="L51">    }finally{__CLR4_4_11pb1pbl9ujsbbl.R.flushNeeded();}}</span>
+            throws IOException {
+<span class="fc" id="L48">        byte[] byteArray = {};</span>
+<span class="fc" id="L49">        byteArray = input.readAllBytes();</span>
+<span class="fc" id="L50">        return byteArray;</span>
+    }
 
     /**
      * Write a String to a File.It is possible to create an empty file whitout
@@ -61,22 +61,22 @@ import org.europa.together.domain.LogLevel;
      * @throws java.io.IOException
      */
     public static boolean writeStringToFile(final String content, final String destinationFile)
-<span class="nc" id="L64">            throws IOException {try{__CLR4_4_11pb1pbl9ujsbbl.R.inc(2213);</span>
-<span class="nc" id="L65">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2214);boolean success = false;</span>
-<span class="nc" id="L66">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2215);LOGGER.log(&quot;writeStringToFile() destination: &quot; + destinationFile, LogLevel.DEBUG);</span>
-<span class="nc" id="L67">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2216);BufferedWriter writer</span>
-<span class="nc" id="L68">                = Files.newBufferedWriter(Paths.get(destinationFile), CHARSET);</span>
-<span class="nc bnc" id="L69" title="All 10 branches missed.">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2217);if ((((StringUtils.isEmpty(content))&amp;&amp;(__CLR4_4_11pb1pbl9ujsbbl.R.iget(2218)!=0|true))||(__CLR4_4_11pb1pbl9ujsbbl.R.iget(2219)==0&amp;false))) {{</span>
-<span class="nc" id="L70">            __CLR4_4_11pb1pbl9ujsbbl.R.inc(2220);LOGGER.log(&quot;File content is empty.&quot;, LogLevel.WARN);</span>
-        } }else {{
-<span class="nc" id="L72">            __CLR4_4_11pb1pbl9ujsbbl.R.inc(2221);LOGGER.log(&quot;Count of characters:&quot;</span>
-<span class="nc" id="L73">                    + content.length(), LogLevel.DEBUG);</span>
-<span class="nc" id="L74">            __CLR4_4_11pb1pbl9ujsbbl.R.inc(2222);writer.append(content, 0, content.length());</span>
+            throws IOException {
+<span class="fc" id="L65">        boolean success = false;</span>
+<span class="fc" id="L66">        LOGGER.log(&quot;writeStringToFile() destination: &quot; + destinationFile, LogLevel.DEBUG);</span>
+<span class="fc" id="L67">        BufferedWriter writer</span>
+<span class="fc" id="L68">                = Files.newBufferedWriter(Paths.get(destinationFile), CHARSET);</span>
+<span class="fc bfc" id="L69" title="All 2 branches covered.">        if (StringUtils.isEmpty(content)) {</span>
+<span class="fc" id="L70">            LOGGER.log(&quot;File content is empty.&quot;, LogLevel.WARN);</span>
+        } else {
+<span class="fc" id="L72">            LOGGER.log(&quot;Count of characters:&quot;</span>
+<span class="fc" id="L73">                    + content.length(), LogLevel.DEBUG);</span>
+<span class="fc" id="L74">            writer.append(content, 0, content.length());</span>
         }
-<span class="nc" id="L76">        }__CLR4_4_11pb1pbl9ujsbbl.R.inc(2223);writer.close();</span>
-<span class="nc" id="L77">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2224);success = true;</span>
-<span class="nc" id="L78">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2225);return success;</span>
-<span class="nc" id="L79">    }finally{__CLR4_4_11pb1pbl9ujsbbl.R.flushNeeded();}}</span>
+<span class="fc" id="L76">        writer.close();</span>
+<span class="fc" id="L77">        success = true;</span>
+<span class="fc" id="L78">        return success;</span>
+    }
 
     /**
      * Get the bytes of file. It is also possible to choose a dimension for the
@@ -87,40 +87,40 @@ import org.europa.together.domain.LogLevel;
      * @param dimension as String
      * @return fileSize as double
      */
-<span class="nc" id="L90">    public static long getFileSize(final String filePath, final String dimension) {try{__CLR4_4_11pb1pbl9ujsbbl.R.inc(2226);</span>
-<span class="nc" id="L91">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2227);String mode = &quot;default&quot;;</span>
-<span class="nc bnc" id="L92" title="All 10 branches missed.">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2228);if ((((!StringUtils.isEmpty(dimension))&amp;&amp;(__CLR4_4_11pb1pbl9ujsbbl.R.iget(2229)!=0|true))||(__CLR4_4_11pb1pbl9ujsbbl.R.iget(2230)==0&amp;false))) {{</span>
-<span class="nc" id="L93">            __CLR4_4_11pb1pbl9ujsbbl.R.inc(2231);mode = dimension;</span>
+    public static long getFileSize(final String filePath, final String dimension) {
+<span class="fc" id="L91">        String mode = &quot;default&quot;;</span>
+<span class="fc bfc" id="L92" title="All 2 branches covered.">        if (!StringUtils.isEmpty(dimension)) {</span>
+<span class="fc" id="L93">            mode = dimension;</span>
         }
-<span class="nc" id="L95">        }__CLR4_4_11pb1pbl9ujsbbl.R.inc(2232);File file = new File(filePath);</span>
-<span class="nc" id="L96">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2233);long size = 0;</span>
-<span class="nc bnc" id="L97" title="All 10 branches missed.">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2234);if ((((file.exists())&amp;&amp;(__CLR4_4_11pb1pbl9ujsbbl.R.iget(2235)!=0|true))||(__CLR4_4_11pb1pbl9ujsbbl.R.iget(2236)==0&amp;false))) {{</span>
-<span class="nc" id="L98">            __CLR4_4_11pb1pbl9ujsbbl.R.inc(2237);size = file.length();</span>
-<span class="nc bnc" id="L99" title="All 5 branches missed.">            boolean __CLB4_4_1_bool0=false;__CLR4_4_11pb1pbl9ujsbbl.R.inc(2238);switch (mode) {</span>
-<span class="nc bnc" id="L100" title="All 2 branches missed.">                default:if (!__CLB4_4_1_bool0) {__CLR4_4_11pb1pbl9ujsbbl.R.inc(2239);__CLB4_4_1_bool0=true;}</span>
-<span class="nc" id="L101">                    __CLR4_4_11pb1pbl9ujsbbl.R.inc(2240);break;</span>
-<span class="nc bnc" id="L102" title="All 2 branches missed.">                case &quot;kilo&quot;:if (!__CLB4_4_1_bool0) {__CLR4_4_11pb1pbl9ujsbbl.R.inc(2241);__CLB4_4_1_bool0=true;}</span>
-<span class="nc" id="L103">                    __CLR4_4_11pb1pbl9ujsbbl.R.inc(2242);size = size / Constraints.INT_1024;</span>
-<span class="nc" id="L104">                    __CLR4_4_11pb1pbl9ujsbbl.R.inc(2243);break;</span>
-<span class="nc bnc" id="L105" title="All 2 branches missed.">                case &quot;mega&quot;:if (!__CLB4_4_1_bool0) {__CLR4_4_11pb1pbl9ujsbbl.R.inc(2244);__CLB4_4_1_bool0=true;}</span>
-<span class="nc" id="L106">                    __CLR4_4_11pb1pbl9ujsbbl.R.inc(2245);size = (size / Constraints.INT_1024) / Constraints.INT_1024;</span>
-<span class="nc" id="L107">                    __CLR4_4_11pb1pbl9ujsbbl.R.inc(2246);break;</span>
-<span class="nc bnc" id="L108" title="All 2 branches missed.">                case &quot;giga&quot;:if (!__CLB4_4_1_bool0) {__CLR4_4_11pb1pbl9ujsbbl.R.inc(2247);__CLB4_4_1_bool0=true;}</span>
-<span class="nc" id="L109">                    __CLR4_4_11pb1pbl9ujsbbl.R.inc(2248);size = ((size / Constraints.INT_1024) / Constraints.INT_1024)</span>
+<span class="fc" id="L95">        File file = new File(filePath);</span>
+<span class="fc" id="L96">        long size = 0;</span>
+<span class="fc bfc" id="L97" title="All 2 branches covered.">        if (file.exists()) {</span>
+<span class="fc" id="L98">            size = file.length();</span>
+<span class="fc bfc" id="L99" title="All 5 branches covered.">            switch (mode) {</span>
+                default:
+<span class="fc" id="L101">                    break;</span>
+                case &quot;kilo&quot;:
+<span class="fc" id="L103">                    size = size / Constraints.INT_1024;</span>
+<span class="fc" id="L104">                    break;</span>
+                case &quot;mega&quot;:
+<span class="fc" id="L106">                    size = (size / Constraints.INT_1024) / Constraints.INT_1024;</span>
+<span class="fc" id="L107">                    break;</span>
+                case &quot;giga&quot;:
+<span class="fc" id="L109">                    size = ((size / Constraints.INT_1024) / Constraints.INT_1024)</span>
                             / Constraints.INT_1024;
-<span class="nc" id="L111">                    __CLR4_4_11pb1pbl9ujsbbl.R.inc(2249);break;</span>
-<span class="nc bnc" id="L112" title="All 2 branches missed.">                case &quot;tera&quot;:if (!__CLB4_4_1_bool0) {__CLR4_4_11pb1pbl9ujsbbl.R.inc(2250);__CLB4_4_1_bool0=true;}</span>
-<span class="nc" id="L113">                    __CLR4_4_11pb1pbl9ujsbbl.R.inc(2251);size = (((size / Constraints.INT_1024) / Constraints.INT_1024)</span>
+<span class="fc" id="L111">                    break;</span>
+                case &quot;tera&quot;:
+<span class="fc" id="L113">                    size = (((size / Constraints.INT_1024) / Constraints.INT_1024)</span>
                             / Constraints.INT_1024) / Constraints.INT_1024;
-<span class="nc" id="L115">                    __CLR4_4_11pb1pbl9ujsbbl.R.inc(2252);break;</span>
+                    break;
             }
-<span class="nc" id="L117">            __CLR4_4_11pb1pbl9ujsbbl.R.inc(2253);LOGGER.log(&quot;Size of &quot; + file.getName() + &quot; is &quot; + size + &quot; &quot;</span>
+<span class="fc" id="L117">            LOGGER.log(&quot;Size of &quot; + file.getName() + &quot; is &quot; + size + &quot; &quot;</span>
                     + mode + &quot; Bytes.&quot;, LogLevel.DEBUG);
-<span class="nc" id="L119">        } }else {{</span>
-<span class="nc" id="L120">            __CLR4_4_11pb1pbl9ujsbbl.R.inc(2254);LOGGER.log(&quot;File &quot; + filePath + &quot; does not exists!&quot;, LogLevel.ERROR);</span>
+        } else {
+<span class="fc" id="L120">            LOGGER.log(&quot;File &quot; + filePath + &quot; does not exists!&quot;, LogLevel.ERROR);</span>
         }
-<span class="nc" id="L122">        }__CLR4_4_11pb1pbl9ujsbbl.R.inc(2255);return size;</span>
-<span class="nc" id="L123">    }finally{__CLR4_4_11pb1pbl9ujsbbl.R.flushNeeded();}}</span>
+<span class="fc" id="L122">        return size;</span>
+    }
 
     /**
      * Reads the full content of a text file in UTF-8.The second parameter
@@ -133,28 +133,28 @@ import org.europa.together.domain.LogLevel;
      * @throws java.io.IOException
      */
     public static String readFileStream(final File file, final ByteOrderMark... charset)
-<span class="nc" id="L136">            throws FileNotFoundException, IOException {try{__CLR4_4_11pb1pbl9ujsbbl.R.inc(2256);</span>
-<span class="nc" id="L137">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2257);StringBuilder content = new StringBuilder();</span>
-<span class="nc" id="L138">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2258);InputStreamReader inputStreamReader = null;</span>
-<span class="nc" id="L139">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2259);Charset encoding = CHARSET;</span>
-<span class="nc bnc" id="L140" title="All 10 branches missed.">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2260);if ((((charset.length &gt; 0)&amp;&amp;(__CLR4_4_11pb1pbl9ujsbbl.R.iget(2261)!=0|true))||(__CLR4_4_11pb1pbl9ujsbbl.R.iget(2262)==0&amp;false))) {{</span>
-<span class="nc" id="L141">            __CLR4_4_11pb1pbl9ujsbbl.R.inc(2263);String encodingName = charset[0].toString();</span>
-<span class="nc bnc" id="L142" title="All 10 branches missed.">            __CLR4_4_11pb1pbl9ujsbbl.R.inc(2264);if ((((encodingName.equals(&quot;NONE&quot;))&amp;&amp;(__CLR4_4_11pb1pbl9ujsbbl.R.iget(2265)!=0|true))||(__CLR4_4_11pb1pbl9ujsbbl.R.iget(2266)==0&amp;false))) {{</span>
-<span class="nc" id="L143">                __CLR4_4_11pb1pbl9ujsbbl.R.inc(2267);LOGGER.log(&quot;ByteOrderMark.NONE converted to UTF-8.&quot;, LogLevel.DEBUG);</span>
-            } }else {{
-<span class="nc" id="L145">                __CLR4_4_11pb1pbl9ujsbbl.R.inc(2268);encoding = Charset.forName(encodingName);</span>
+            throws FileNotFoundException, IOException {
+<span class="fc" id="L137">        StringBuilder content = new StringBuilder();</span>
+<span class="fc" id="L138">        InputStreamReader inputStreamReader = null;</span>
+<span class="fc" id="L139">        Charset encoding = CHARSET;</span>
+<span class="fc bfc" id="L140" title="All 2 branches covered.">        if (charset.length &gt; 0) {</span>
+<span class="fc" id="L141">            String encodingName = charset[0].toString();</span>
+<span class="fc bfc" id="L142" title="All 2 branches covered.">            if (encodingName.equals(&quot;NONE&quot;)) {</span>
+<span class="fc" id="L143">                LOGGER.log(&quot;ByteOrderMark.NONE converted to UTF-8.&quot;, LogLevel.DEBUG);</span>
+            } else {
+<span class="fc" id="L145">                encoding = Charset.forName(encodingName);</span>
             }
-        }}
-<span class="nc" id="L148">        }__CLR4_4_11pb1pbl9ujsbbl.R.inc(2269);LOGGER.log(&quot;String encoded as &quot; + encoding.displayName(), LogLevel.DEBUG);</span>
-
-<span class="nc" id="L150">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2270);inputStreamReader = new InputStreamReader(new FileInputStream(file), encoding);</span>
-<span class="nc" id="L151">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2271);int line;</span>
-<span class="nc bnc" id="L152" title="All 2 branches missed.">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2272);while ((line = inputStreamReader.read()) != -1) {{</span>
-<span class="nc" id="L153">            __CLR4_4_11pb1pbl9ujsbbl.R.inc(2275);content.append((char) line);</span>
         }
-<span class="nc" id="L155">        }__CLR4_4_11pb1pbl9ujsbbl.R.inc(2276);inputStreamReader.close();</span>
-<span class="nc" id="L156">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2277);return content.toString();</span>
-<span class="nc" id="L157">    }finally{__CLR4_4_11pb1pbl9ujsbbl.R.flushNeeded();}}</span>
+<span class="fc" id="L148">        LOGGER.log(&quot;String encoded as &quot; + encoding.displayName(), LogLevel.DEBUG);</span>
+
+<span class="fc" id="L150">        inputStreamReader = new InputStreamReader(new FileInputStream(file), encoding);</span>
+        int line;
+<span class="fc bfc" id="L152" title="All 2 branches covered.">        while ((line = inputStreamReader.read()) != -1) {</span>
+<span class="fc" id="L153">            content.append((char) line);</span>
+        }
+<span class="fc" id="L155">        inputStreamReader.close();</span>
+<span class="fc" id="L156">        return content.toString();</span>
+    }
 
     /**
      * Append content to a given text file at the end of the file in UTF-8.
@@ -164,11 +164,11 @@ import org.europa.together.domain.LogLevel;
      * @throws java.io.IOException
      */
     public static void appendFile(final String filePath, final String content)
-<span class="nc" id="L167">            throws IOException {try{__CLR4_4_11pb1pbl9ujsbbl.R.inc(2278);</span>
-<span class="nc" id="L168">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2279);Files.write(Paths.get(filePath), content.getBytes(CHARSET), StandardOpenOption.APPEND);</span>
-<span class="nc" id="L169">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2280);LOGGER.log(filePath + &quot; extended with &quot; + content.length() + &quot; characters&quot;,</span>
+            throws IOException {
+<span class="fc" id="L168">        Files.write(Paths.get(filePath), content.getBytes(CHARSET), StandardOpenOption.APPEND);</span>
+<span class="fc" id="L169">        LOGGER.log(filePath + &quot; extended with &quot; + content.length() + &quot; characters&quot;,</span>
                 LogLevel.DEBUG);
-<span class="nc" id="L171">    }finally{__CLR4_4_11pb1pbl9ujsbbl.R.flushNeeded();}}</span>
+<span class="fc" id="L171">    }</span>
 
     /**
      * Copy a single File from a source to a destination.
@@ -179,17 +179,17 @@ import org.europa.together.domain.LogLevel;
      * @throws java.io.IOException
      */
     public static void copyFile(final File source, final File destination)
-<span class="nc" id="L182">            throws FileNotFoundException, IOException {try{__CLR4_4_11pb1pbl9ujsbbl.R.inc(2281);</span>
-<span class="nc" id="L183">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2282);InputStream is = new FileInputStream(source);</span>
-<span class="nc" id="L184">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2283);OutputStream os = new FileOutputStream(destination);</span>
-<span class="nc" id="L185">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2284);byte[] buffer = new byte[BYTES];</span>
-<span class="nc" id="L186">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2285);int length;</span>
-<span class="nc bnc" id="L187" title="All 2 branches missed.">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2286);while ((length = is.read(buffer)) &gt; 0) {{</span>
-<span class="nc" id="L188">            __CLR4_4_11pb1pbl9ujsbbl.R.inc(2289);os.write(buffer, 0, length);</span>
+            throws FileNotFoundException, IOException {
+<span class="fc" id="L183">        InputStream is = new FileInputStream(source);</span>
+<span class="fc" id="L184">        OutputStream os = new FileOutputStream(destination);</span>
+<span class="fc" id="L185">        byte[] buffer = new byte[BYTES];</span>
+        int length;
+<span class="fc bfc" id="L187" title="All 2 branches covered.">        while ((length = is.read(buffer)) &gt; 0) {</span>
+<span class="fc" id="L188">            os.write(buffer, 0, length);</span>
         }
-<span class="nc" id="L190">        }__CLR4_4_11pb1pbl9ujsbbl.R.inc(2290);is.close();</span>
-<span class="nc" id="L191">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2291);os.close();</span>
-<span class="nc" id="L192">    }finally{__CLR4_4_11pb1pbl9ujsbbl.R.flushNeeded();}}</span>
+<span class="fc" id="L190">        is.close();</span>
+<span class="fc" id="L191">        os.close();</span>
+<span class="fc" id="L192">    }</span>
 
     /**
      * Discover a directory and all subdirectories to collect their the files in
@@ -200,18 +200,18 @@ import org.europa.together.domain.LogLevel;
      * @param directory as File
      * @return a Set of Files
      */
-<span class="nc" id="L203">    public static Set&lt;File&gt; listFileTree(final File directory) {try{__CLR4_4_11pb1pbl9ujsbbl.R.inc(2292);</span>
-<span class="nc" id="L204">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2293);Set&lt;File&gt; fileTree = new HashSet&lt;&gt;();</span>
-<span class="nc bnc" id="L205" title="All 14 branches missed.">        __CLR4_4_11pb1pbl9ujsbbl.R.inc(2294);if ((((directory != null &amp;&amp; directory.isDirectory() &amp;&amp; directory.listFiles().length != 0)&amp;&amp;(__CLR4_4_11pb1pbl9ujsbbl.R.iget(2295)!=0|true))||(__CLR4_4_11pb1pbl9ujsbbl.R.iget(2296)==0&amp;false))) {{</span>
-<span class="nc bnc" id="L206" title="All 2 branches missed.">            __CLR4_4_11pb1pbl9ujsbbl.R.inc(2297);for (File entry : directory.listFiles()) {{</span>
-<span class="nc bnc" id="L207" title="All 10 branches missed.">                __CLR4_4_11pb1pbl9ujsbbl.R.inc(2298);if ((((entry.isFile())&amp;&amp;(__CLR4_4_11pb1pbl9ujsbbl.R.iget(2299)!=0|true))||(__CLR4_4_11pb1pbl9ujsbbl.R.iget(2300)==0&amp;false))) {{</span>
-<span class="nc" id="L208">                    __CLR4_4_11pb1pbl9ujsbbl.R.inc(2301);fileTree.add(entry);</span>
-                } }else {{
-<span class="nc" id="L210">                    __CLR4_4_11pb1pbl9ujsbbl.R.inc(2302);fileTree.addAll(listFileTree(entry));</span>
+    public static Set&lt;File&gt; listFileTree(final File directory) {
+<span class="fc" id="L204">        Set&lt;File&gt; fileTree = new HashSet&lt;&gt;();</span>
+<span class="fc bfc" id="L205" title="All 6 branches covered.">        if (directory != null &amp;&amp; directory.isDirectory() &amp;&amp; directory.listFiles().length != 0) {</span>
+<span class="fc bfc" id="L206" title="All 2 branches covered.">            for (File entry : directory.listFiles()) {</span>
+<span class="fc bfc" id="L207" title="All 2 branches covered.">                if (entry.isFile()) {</span>
+<span class="fc" id="L208">                    fileTree.add(entry);</span>
+                } else {
+<span class="fc" id="L210">                    fileTree.addAll(listFileTree(entry));</span>
                 }
-            }}
-        }}
-<span class="nc" id="L214">        }__CLR4_4_11pb1pbl9ujsbbl.R.inc(2303);return fileTree;</span>
-<span class="nc" id="L215">    }finally{__CLR4_4_11pb1pbl9ujsbbl.R.flushNeeded();}}</span>
+            }
+        }
+<span class="fc" id="L214">        return fileTree;</span>
+    }
 }
 </pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>

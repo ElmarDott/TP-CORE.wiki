@@ -10,7 +10,7 @@ import org.europa.together.business.PropertyReader;
 /**
  * Constraints for the package CORE.
  */
-public final class Constraints {public static class __CLR4_4_11oz1ozl9ujsbbf{public static com_atlassian_clover.CoverageRecorder R;public static com_atlassian_clover.CloverProfile[] profiles = { };@java.lang.SuppressWarnings("unchecked") public static <I, T extends I> I lambdaInc(final int i,final T l,final int si){java.lang.reflect.InvocationHandler h=new java.lang.reflect.InvocationHandler(){public java.lang.Object invoke(java.lang.Object p,java.lang.reflect.Method m,java.lang.Object[] a) throws Throwable{R.inc(i);R.inc(si);try{return m.invoke(l,a);}catch(java.lang.reflect.InvocationTargetException e){throw e.getCause()!=null?e.getCause():new RuntimeException("Clover failed to invoke instrumented lambda",e);}}};return (I)java.lang.reflect.Proxy.newProxyInstance(l.getClass().getClassLoader(),l.getClass().getInterfaces(),h);}static{com_atlassian_clover.CoverageRecorder _R=null;try{com_atlassian_clover.CloverVersionInfo.An_old_version_of_clover_is_on_your_compilation_classpath___Please_remove___Required_version_is___4_4_1();if(2019101123313948L!=com_atlassian_clover.CloverVersionInfo.getBuildStamp()){com_atlassian_clover.Clover.l("[CLOVER] WARNING: The Clover version used in instrumentation does not match the runtime version. You need to run instrumented classes against the same version of Clover that you instrumented with.");com_atlassian_clover.Clover.l("[CLOVER] WARNING: Instr=4.4.1#2019101123313948,Runtime="+com_atlassian_clover.CloverVersionInfo.getReleaseNum()+"#"+com_atlassian_clover.CloverVersionInfo.getBuildStamp());}R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getRecorder("\u002f\u006d\u0065\u0064\u0069\u0061\u002f\u0076\u0065\u0072\u0061\u0063\u0072\u0079\u0070\u0074\u0031\u002f\u0077\u006f\u0072\u006b\u0073\u0070\u0061\u0063\u0065\u002f\u0074\u006f\u0067\u0065\u0074\u0068\u0065\u0072\u0050\u006c\u0061\u0074\u0066\u006f\u0072\u006d\u002f\u006d\u006f\u0064\u0075\u006c\u0065\u0073\u002f\u0063\u006f\u0072\u0065\u002f\u0074\u0061\u0072\u0067\u0065\u0074\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002e\u0064\u0062",1667085705729L,8589935092L,2207,profiles,new java.lang.String[]{"clover.distributed.coverage",null});}catch(java.lang.SecurityException e){java.lang.System.err.println("[CLOVER] FATAL ERROR: Clover could not be initialised because it has insufficient security privileges. Please consult the Clover documentation on the security policy file changes required. ("+e.getClass()+":"+e.getMessage()+")");}catch(java.lang.NoClassDefFoundError e){java.lang.System.err.println("[CLOVER] FATAL ERROR: Clover could not be initialised. Are you sure you have Clover in the runtime classpath? ("+e.getClass()+":"+e.getMessage()+")");}catch(java.lang.Throwable t){java.lang.System.err.println("[CLOVER] FATAL ERROR: Clover could not be initialised because of an unexpected error. ("+t.getClass()+":"+t.getMessage()+")");}R=_R;}}public static final com_atlassian_clover.TestNameSniffer __CLR4_4_1_TEST_NAME_SNIFFER=com_atlassian_clover.TestNameSniffer.NULL_INSTANCE;
+public final class Constraints {public static class __CLR4_4_11oz1ozldd9g0xm{public static com_atlassian_clover.CoverageRecorder R;public static com_atlassian_clover.CloverProfile[] profiles = { };@java.lang.SuppressWarnings("unchecked") public static <I, T extends I> I lambdaInc(final int i,final T l,final int si){java.lang.reflect.InvocationHandler h=new java.lang.reflect.InvocationHandler(){public java.lang.Object invoke(java.lang.Object p,java.lang.reflect.Method m,java.lang.Object[] a) throws Throwable{R.inc(i);R.inc(si);try{return m.invoke(l,a);}catch(java.lang.reflect.InvocationTargetException e){throw e.getCause()!=null?e.getCause():new RuntimeException("Clover failed to invoke instrumented lambda",e);}}};return (I)java.lang.reflect.Proxy.newProxyInstance(l.getClass().getClassLoader(),l.getClass().getInterfaces(),h);}static{com_atlassian_clover.CoverageRecorder _R=null;try{com_atlassian_clover.CloverVersionInfo.An_old_version_of_clover_is_on_your_compilation_classpath___Please_remove___Required_version_is___4_4_1();if(2019101123313948L!=com_atlassian_clover.CloverVersionInfo.getBuildStamp()){com_atlassian_clover.Clover.l("[CLOVER] WARNING: The Clover version used in instrumentation does not match the runtime version. You need to run instrumented classes against the same version of Clover that you instrumented with.");com_atlassian_clover.Clover.l("[CLOVER] WARNING: Instr=4.4.1#2019101123313948,Runtime="+com_atlassian_clover.CloverVersionInfo.getReleaseNum()+"#"+com_atlassian_clover.CloverVersionInfo.getBuildStamp());}R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getRecorder("\u002f\u006d\u0065\u0064\u0069\u0061\u002f\u0076\u0065\u0072\u0061\u0063\u0072\u0079\u0070\u0074\u0031\u002f\u0077\u006f\u0072\u006b\u0073\u0070\u0061\u0063\u0065\u002f\u0074\u006f\u0067\u0065\u0074\u0068\u0065\u0072\u0050\u006c\u0061\u0074\u0066\u006f\u0072\u006d\u002f\u006d\u006f\u0064\u0075\u006c\u0065\u0073\u002f\u0063\u006f\u0072\u0065\u002f\u0074\u0061\u0072\u0067\u0065\u0074\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002e\u0064\u0062",1674747540520L,8589935092L,2207,profiles,new java.lang.String[]{"clover.distributed.coverage",null});}catch(java.lang.SecurityException e){java.lang.System.err.println("[CLOVER] FATAL ERROR: Clover could not be initialised because it has insufficient security privileges. Please consult the Clover documentation on the security policy file changes required. ("+e.getClass()+":"+e.getMessage()+")");}catch(java.lang.NoClassDefFoundError e){java.lang.System.err.println("[CLOVER] FATAL ERROR: Clover could not be initialised. Are you sure you have Clover in the runtime classpath? ("+e.getClass()+":"+e.getMessage()+")");}catch(java.lang.Throwable t){java.lang.System.err.println("[CLOVER] FATAL ERROR: Clover could not be initialised because of an unexpected error. ("+t.getClass()+":"+t.getMessage()+")");}R=_R;}}public static final com_atlassian_clover.TestNameSniffer __CLR4_4_1_TEST_NAME_SNIFFER=com_atlassian_clover.TestNameSniffer.NULL_INSTANCE;
 
     private static final Logger LOGGER = new LogbackLogger(Constraints.class);
     private static final String FILE
@@ -19,9 +19,9 @@ public final class Constraints {public static class __CLR4_4_11oz1ozl9ujsbbf{pub
     /**
      * Constructor.
      */
-    private Constraints() {try{__CLR4_4_11oz1ozl9ujsbbf.R.inc(2195);
-        __CLR4_4_11oz1ozl9ujsbbf.R.inc(2196);throw new UnsupportedOperationException();
-    }finally{__CLR4_4_11oz1ozl9ujsbbf.R.flushNeeded();}}
+    private Constraints() {try{__CLR4_4_11oz1ozldd9g0xm.R.inc(2195);
+        __CLR4_4_11oz1ozldd9g0xm.R.inc(2196);throw new UnsupportedOperationException();
+    }finally{__CLR4_4_11oz1ozldd9g0xm.R.flushNeeded();}}
 
     /**
      * Name of the module (artifact), also used for ConfigurationDAO.
@@ -96,8 +96,8 @@ public final class Constraints {public static class __CLR4_4_11oz1ozl9ujsbbf{pub
      *
      * @return Constraints as String
      */
-    public static String printConstraintInfo() {try{__CLR4_4_11oz1ozl9ujsbbf.R.inc(2197);
-        __CLR4_4_11oz1ozl9ujsbbf.R.inc(2198);return "CORE Constraints DEBUG Info."
+    public static String printConstraintInfo() {try{__CLR4_4_11oz1ozldd9g0xm.R.inc(2197);
+        __CLR4_4_11oz1ozldd9g0xm.R.inc(2198);return "CORE Constraints DEBUG Info."
                 + "\n\t Module Name: " + MODULE_NAME
                 + "\n\t Module Version: " + MODULE_VERSION
                 + "\n\t Module Description: " + MODULE_DESCRIPTION
@@ -110,18 +110,18 @@ public final class Constraints {public static class __CLR4_4_11oz1ozl9ujsbbf{pub
                 + "\n\t BYTE 4096: " + INT_4096
                 + "\n\t HEX 255: " + HEX_255
                 + "\n\t HEX 256: " + HEX_256;
-    }finally{__CLR4_4_11oz1ozl9ujsbbf.R.flushNeeded();}}
+    }finally{__CLR4_4_11oz1ozldd9g0xm.R.flushNeeded();}}
 
     /* ###################################################################### */
-    private static String getAppInfo(final String propertyName) {try{__CLR4_4_11oz1ozl9ujsbbf.R.inc(2199);
-        __CLR4_4_11oz1ozl9ujsbbf.R.inc(2200);PropertyReader propertyReader = new PropertyFileReader();
-        __CLR4_4_11oz1ozl9ujsbbf.R.inc(2201);String value = "";
-        __CLR4_4_11oz1ozl9ujsbbf.R.inc(2202);try {
-            __CLR4_4_11oz1ozl9ujsbbf.R.inc(2203);propertyReader.appendPropertiesFromClasspath(FILE);
-            __CLR4_4_11oz1ozl9ujsbbf.R.inc(2204);value = propertyReader.getPropertyAsString(propertyName);
+    private static String getAppInfo(final String propertyName) {try{__CLR4_4_11oz1ozldd9g0xm.R.inc(2199);
+        __CLR4_4_11oz1ozldd9g0xm.R.inc(2200);PropertyReader propertyReader = new PropertyFileReader();
+        __CLR4_4_11oz1ozldd9g0xm.R.inc(2201);String value = "";
+        __CLR4_4_11oz1ozldd9g0xm.R.inc(2202);try {
+            __CLR4_4_11oz1ozldd9g0xm.R.inc(2203);propertyReader.appendPropertiesFromClasspath(FILE);
+            __CLR4_4_11oz1ozldd9g0xm.R.inc(2204);value = propertyReader.getPropertyAsString(propertyName);
         } catch (Exception ex) {
-            __CLR4_4_11oz1ozl9ujsbbf.R.inc(2205);LOGGER.catchException(ex);
+            __CLR4_4_11oz1ozldd9g0xm.R.inc(2205);LOGGER.catchException(ex);
         }
-        __CLR4_4_11oz1ozl9ujsbbf.R.inc(2206);return value;
-    }finally{__CLR4_4_11oz1ozl9ujsbbf.R.flushNeeded();}}
+        __CLR4_4_11oz1ozldd9g0xm.R.inc(2206);return value;
+    }finally{__CLR4_4_11oz1ozldd9g0xm.R.flushNeeded();}}
 }

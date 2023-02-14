@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>ListTree.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">CORE</a> &gt; <a href="index.source.html" class="el_package">org.europa.together.application</a> &gt; <span class="el_source">ListTree.java</span></div><h1>ListTree.java</h1><pre class="source lang-java linenums">/* $$ This file has been instrumented by Clover 4.4.1#2019101123313948 $$ */package org.europa.together.application;
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>ListTree.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">CORE</a> &gt; <a href="index.source.html" class="el_package">org.europa.together.application</a> &gt; <span class="el_source">ListTree.java</span></div><h1>ListTree.java</h1><pre class="source lang-java linenums">package org.europa.together.application;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -16,359 +16,359 @@ import org.springframework.stereotype.Repository;
  * @param &lt;T&gt; define the TreeType
  */
 @Repository
-<span class="nc bnc" id="L19" title="All 4 branches missed.">public class ListTree&lt;T&gt; implements TreeWalker&lt;T&gt; {public static class __CLR4_4_1ljljl9ujsb6e{public static com_atlassian_clover.CoverageRecorder R;public static com_atlassian_clover.CloverProfile[] profiles = { };@java.lang.SuppressWarnings(&quot;unchecked&quot;) public static &lt;I, T extends I&gt; I lambdaInc(final int i,final T l,final int si){java.lang.reflect.InvocationHandler h=new java.lang.reflect.InvocationHandler(){public java.lang.Object invoke(java.lang.Object p,java.lang.reflect.Method m,java.lang.Object[] a) throws Throwable{R.inc(i);R.inc(si);try{return m.invoke(l,a);}catch(java.lang.reflect.InvocationTargetException e){throw e.getCause()!=null?e.getCause():new RuntimeException(&quot;Clover failed to invoke instrumented lambda&quot;,e);}}};return (I)java.lang.reflect.Proxy.newProxyInstance(l.getClass().getClassLoader(),l.getClass().getInterfaces(),h);}static{com_atlassian_clover.CoverageRecorder _R=null;try{com_atlassian_clover.CloverVersionInfo.An_old_version_of_clover_is_on_your_compilation_classpath___Please_remove___Required_version_is___4_4_1();if(2019101123313948L!=com_atlassian_clover.CloverVersionInfo.getBuildStamp()){com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: The Clover version used in instrumentation does not match the runtime version. You need to run instrumented classes against the same version of Clover that you instrumented with.&quot;);com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: Instr=4.4.1#2019101123313948,Runtime=&quot;+com_atlassian_clover.CloverVersionInfo.getReleaseNum()+&quot;#&quot;+com_atlassian_clover.CloverVersionInfo.getBuildStamp());}R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getRecorder(&quot;\u002f\u006d\u0065\u0064\u0069\u0061\u002f\u0076\u0065\u0072\u0061\u0063\u0072\u0079\u0070\u0074\u0031\u002f\u0077\u006f\u0072\u006b\u0073\u0070\u0061\u0063\u0065\u002f\u0074\u006f\u0067\u0065\u0074\u0068\u0065\u0072\u0050\u006c\u0061\u0074\u0066\u006f\u0072\u006d\u002f\u006d\u006f\u0064\u0075\u006c\u0065\u0073\u002f\u0063\u006f\u0072\u0065\u002f\u0074\u0061\u0072\u0067\u0065\u0074\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002e\u0064\u0062&quot;,1667085705729L,8589935092L,1046,profiles,new java.lang.String[]{&quot;clover.distributed.coverage&quot;,null});}catch(java.lang.SecurityException e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because it has insufficient security privileges. Please consult the Clover documentation on the security policy file changes required. (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.NoClassDefFoundError e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised. Are you sure you have Clover in the runtime classpath? (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.Throwable t){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because of an unexpected error. (&quot;+t.getClass()+&quot;:&quot;+t.getMessage()+&quot;)&quot;);}R=_R;}}public static final com_atlassian_clover.TestNameSniffer __CLR4_4_1_TEST_NAME_SNIFFER=com_atlassian_clover.TestNameSniffer.NULL_INSTANCE;</span>
+public class ListTree&lt;T&gt; implements TreeWalker&lt;T&gt; {
 
     private static final long serialVersionUID = 9L;
-<span class="nc" id="L22">    private static final Logger LOGGER = new LogbackLogger(ListTree.class);</span>
+<span class="fc" id="L22">    private static final Logger LOGGER = new LogbackLogger(ListTree.class);</span>
 
-<span class="nc" id="L24">    private List&lt;TreeNode&lt;T&gt;&gt; tree = new ArrayList&lt;&gt;();</span>
+<span class="fc" id="L24">    private List&lt;TreeNode&lt;T&gt;&gt; tree = new ArrayList&lt;&gt;();</span>
     private String rootUuid;
 
     /**
      * Constructor.
      */
-<span class="nc" id="L30">    public ListTree() {try{__CLR4_4_1ljljl9ujsb6e.R.inc(775);</span>
-<span class="nc" id="L31">        __CLR4_4_1ljljl9ujsb6e.R.inc(776);LOGGER.log(&quot;instance class&quot;, LogLevel.INFO);</span>
-<span class="nc" id="L32">    }finally{__CLR4_4_1ljljl9ujsb6e.R.flushNeeded();}}</span>
+<span class="fc" id="L30">    public ListTree() {</span>
+<span class="fc" id="L31">        LOGGER.log(&quot;instance class&quot;, LogLevel.INFO);</span>
+<span class="fc" id="L32">    }</span>
 
     /**
      * Constructor.
      *
      * @param root as TreeNode
      */
-<span class="nc" id="L39">    public ListTree(final TreeNode&lt;T&gt; root) {try{__CLR4_4_1ljljl9ujsb6e.R.inc(777);</span>
-<span class="nc" id="L40">        __CLR4_4_1ljljl9ujsb6e.R.inc(778);this.addRoot(root);</span>
-<span class="nc" id="L41">        __CLR4_4_1ljljl9ujsb6e.R.inc(779);LOGGER.log(&quot;instance class (&quot; + root.getNodeName() + &quot;)&quot;, LogLevel.INFO);</span>
-<span class="nc" id="L42">    }finally{__CLR4_4_1ljljl9ujsb6e.R.flushNeeded();}}</span>
+<span class="fc" id="L39">    public ListTree(final TreeNode&lt;T&gt; root) {</span>
+<span class="fc" id="L40">        this.addRoot(root);</span>
+<span class="fc" id="L41">        LOGGER.log(&quot;instance class (&quot; + root.getNodeName() + &quot;)&quot;, LogLevel.INFO);</span>
+<span class="fc" id="L42">    }</span>
 
     @Override
-<span class="nc" id="L45">    public boolean addRoot(final TreeNode&lt;T&gt; root) {try{__CLR4_4_1ljljl9ujsb6e.R.inc(780);</span>
-<span class="nc" id="L46">        __CLR4_4_1ljljl9ujsb6e.R.inc(781);boolean success = false;</span>
-<span class="nc bnc" id="L47" title="All 10 branches missed.">        __CLR4_4_1ljljl9ujsb6e.R.inc(782);if ((((StringUtils.isEmpty(rootUuid))&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(783)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(784)==0&amp;false))) {{</span>
-<span class="nc" id="L48">            __CLR4_4_1ljljl9ujsb6e.R.inc(785);this.rootUuid = root.getUuid();</span>
-<span class="nc" id="L49">            __CLR4_4_1ljljl9ujsb6e.R.inc(786);root.setParent(&quot;-1&quot;);</span>
-<span class="nc" id="L50">            __CLR4_4_1ljljl9ujsb6e.R.inc(787);tree.add(root);</span>
-<span class="nc" id="L51">            __CLR4_4_1ljljl9ujsb6e.R.inc(788);success = true;</span>
-<span class="nc" id="L52">            __CLR4_4_1ljljl9ujsb6e.R.inc(789);LOGGER.log(&quot;ROOT: [&quot; + this.rootUuid + &quot;] added.&quot;, LogLevel.DEBUG);</span>
-        } }else {{
-<span class="nc" id="L54">            __CLR4_4_1ljljl9ujsb6e.R.inc(790);LOGGER.log(&quot;Root node [&quot; + this.rootUuid + &quot;] for this tree already exist.&quot;,</span>
+    public boolean addRoot(final TreeNode&lt;T&gt; root) {
+<span class="fc" id="L46">        boolean success = false;</span>
+<span class="fc bfc" id="L47" title="All 2 branches covered.">        if (StringUtils.isEmpty(rootUuid)) {</span>
+<span class="fc" id="L48">            this.rootUuid = root.getUuid();</span>
+<span class="fc" id="L49">            root.setParent(&quot;-1&quot;);</span>
+<span class="fc" id="L50">            tree.add(root);</span>
+<span class="fc" id="L51">            success = true;</span>
+<span class="fc" id="L52">            LOGGER.log(&quot;ROOT: [&quot; + this.rootUuid + &quot;] added.&quot;, LogLevel.DEBUG);</span>
+        } else {
+<span class="fc" id="L54">            LOGGER.log(&quot;Root node [&quot; + this.rootUuid + &quot;] for this tree already exist.&quot;,</span>
                     LogLevel.WARN);
         }
-<span class="nc" id="L57">        }__CLR4_4_1ljljl9ujsb6e.R.inc(791);return success;</span>
-<span class="nc" id="L58">    }finally{__CLR4_4_1ljljl9ujsb6e.R.flushNeeded();}}</span>
+<span class="fc" id="L57">        return success;</span>
+    }
 
     @Override
-<span class="nc" id="L61">    public boolean isElementOfTree(final TreeNode&lt;T&gt; node) {try{__CLR4_4_1ljljl9ujsb6e.R.inc(792);</span>
-<span class="nc" id="L62">        __CLR4_4_1ljljl9ujsb6e.R.inc(793);boolean success = false;</span>
-<span class="nc bnc" id="L63" title="All 10 branches missed.">        __CLR4_4_1ljljl9ujsb6e.R.inc(794);if ((((!tree.isEmpty())&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(795)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(796)==0&amp;false))) {{</span>
-<span class="nc bnc" id="L64" title="All 2 branches missed.">            __CLR4_4_1ljljl9ujsb6e.R.inc(797);for (TreeNode&lt;T&gt; element : this.tree) {{</span>
-<span class="nc bnc" id="L65" title="All 10 branches missed.">                __CLR4_4_1ljljl9ujsb6e.R.inc(798);if ((((node.equals(element))&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(799)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(800)==0&amp;false))) {{</span>
-<span class="nc" id="L66">                    __CLR4_4_1ljljl9ujsb6e.R.inc(801);success = true;</span>
+    public boolean isElementOfTree(final TreeNode&lt;T&gt; node) {
+<span class="fc" id="L62">        boolean success = false;</span>
+<span class="fc bfc" id="L63" title="All 2 branches covered.">        if (!tree.isEmpty()) {</span>
+<span class="fc bfc" id="L64" title="All 2 branches covered.">            for (TreeNode&lt;T&gt; element : this.tree) {</span>
+<span class="fc bfc" id="L65" title="All 2 branches covered.">                if (node.equals(element)) {</span>
+<span class="fc" id="L66">                    success = true;</span>
                 }
-            }}
-<span class="nc" id="L69">        }} }else {{</span>
-<span class="nc" id="L70">            __CLR4_4_1ljljl9ujsb6e.R.inc(802);LOGGER.log(&quot;Operation not possible, because Tree is empty.&quot;, LogLevel.WARN);</span>
+<span class="fc" id="L68">            }</span>
+        } else {
+<span class="fc" id="L70">            LOGGER.log(&quot;Operation not possible, because Tree is empty.&quot;, LogLevel.WARN);</span>
         }
-<span class="nc" id="L72">        }__CLR4_4_1ljljl9ujsb6e.R.inc(803);return success;</span>
-<span class="nc" id="L73">    }finally{__CLR4_4_1ljljl9ujsb6e.R.flushNeeded();}}</span>
+<span class="fc" id="L72">        return success;</span>
+    }
 
     @Override
-<span class="nc" id="L76">    public boolean isEmpty() {try{__CLR4_4_1ljljl9ujsb6e.R.inc(804);</span>
-<span class="nc" id="L77">        __CLR4_4_1ljljl9ujsb6e.R.inc(805);return tree.isEmpty();</span>
-<span class="nc" id="L78">    }finally{__CLR4_4_1ljljl9ujsb6e.R.flushNeeded();}}</span>
+    public boolean isEmpty() {
+<span class="fc" id="L77">        return tree.isEmpty();</span>
+    }
 
     @Override
-<span class="nc" id="L81">    public boolean isLeaf(final TreeNode&lt;T&gt; leaf) {try{__CLR4_4_1ljljl9ujsb6e.R.inc(806);</span>
-<span class="nc" id="L82">        __CLR4_4_1ljljl9ujsb6e.R.inc(807);boolean isLeaf = false;</span>
-<span class="nc bnc" id="L83" title="All 10 branches missed.">        __CLR4_4_1ljljl9ujsb6e.R.inc(808);if ((((!tree.isEmpty())&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(809)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(810)==0&amp;false))) {{</span>
-<span class="nc" id="L84">            __CLR4_4_1ljljl9ujsb6e.R.inc(811);boolean hasParent = false;</span>
-<span class="nc bnc" id="L85" title="All 2 branches missed.">            __CLR4_4_1ljljl9ujsb6e.R.inc(812);for (TreeNode&lt;T&gt; check : this.tree) {{</span>
-<span class="nc bnc" id="L86" title="All 10 branches missed.">                __CLR4_4_1ljljl9ujsb6e.R.inc(813);if ((((leaf.getUuid().equals(check.getParent()))&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(814)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(815)==0&amp;false))) {{</span>
-<span class="nc" id="L87">                    __CLR4_4_1ljljl9ujsb6e.R.inc(816);hasParent = true;</span>
-<span class="nc" id="L88">                    __CLR4_4_1ljljl9ujsb6e.R.inc(817);break;</span>
+    public boolean isLeaf(final TreeNode&lt;T&gt; leaf) {
+<span class="fc" id="L82">        boolean isLeaf = false;</span>
+<span class="fc bfc" id="L83" title="All 2 branches covered.">        if (!tree.isEmpty()) {</span>
+<span class="fc" id="L84">            boolean hasParent = false;</span>
+<span class="fc bfc" id="L85" title="All 2 branches covered.">            for (TreeNode&lt;T&gt; check : this.tree) {</span>
+<span class="fc bfc" id="L86" title="All 2 branches covered.">                if (leaf.getUuid().equals(check.getParent())) {</span>
+<span class="fc" id="L87">                    hasParent = true;</span>
+<span class="fc" id="L88">                    break;</span>
                 }
-            }}
-<span class="nc bnc" id="L91" title="All 10 branches missed.">            }__CLR4_4_1ljljl9ujsb6e.R.inc(818);if ((((!hasParent)&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(819)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(820)==0&amp;false))) {{</span>
-<span class="nc" id="L92">                __CLR4_4_1ljljl9ujsb6e.R.inc(821);isLeaf = true;</span>
+<span class="fc" id="L90">            }</span>
+<span class="fc bfc" id="L91" title="All 2 branches covered.">            if (!hasParent) {</span>
+<span class="fc" id="L92">                isLeaf = true;</span>
             }
-<span class="nc" id="L94">        }} }else {{</span>
-<span class="nc" id="L95">            __CLR4_4_1ljljl9ujsb6e.R.inc(822);LOGGER.log(&quot;Operation not possible, because Tree is empty.&quot;, LogLevel.WARN);</span>
+<span class="fc" id="L94">        } else {</span>
+<span class="fc" id="L95">            LOGGER.log(&quot;Operation not possible, because Tree is empty.&quot;, LogLevel.WARN);</span>
         }
-<span class="nc" id="L97">        }__CLR4_4_1ljljl9ujsb6e.R.inc(823);return isLeaf;</span>
-<span class="nc" id="L98">    }finally{__CLR4_4_1ljljl9ujsb6e.R.flushNeeded();}}</span>
+<span class="fc" id="L97">        return isLeaf;</span>
+    }
 
     @Override
-<span class="nc" id="L101">    public boolean removeNode(final TreeNode&lt;T&gt; node) {try{__CLR4_4_1ljljl9ujsb6e.R.inc(824);</span>
-<span class="nc" id="L102">        __CLR4_4_1ljljl9ujsb6e.R.inc(825);boolean success = false;</span>
-<span class="nc bnc" id="L103" title="All 10 branches missed.">        __CLR4_4_1ljljl9ujsb6e.R.inc(826);if ((((this.isLeaf(node))&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(827)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(828)==0&amp;false))) {{</span>
-<span class="nc" id="L104">            __CLR4_4_1ljljl9ujsb6e.R.inc(829);this.tree.remove(node);</span>
-<span class="nc" id="L105">            __CLR4_4_1ljljl9ujsb6e.R.inc(830);success = true;</span>
-<span class="nc" id="L106">            __CLR4_4_1ljljl9ujsb6e.R.inc(831);LOGGER.log(&quot;Node &quot; + node.getNodeName() + &quot; removed.&quot;, LogLevel.DEBUG);</span>
-        } }else {{
-<span class="nc" id="L108">            __CLR4_4_1ljljl9ujsb6e.R.inc(832);LOGGER.log(&quot;Node &quot; + node.getNodeName()</span>
+    public boolean removeNode(final TreeNode&lt;T&gt; node) {
+<span class="fc" id="L102">        boolean success = false;</span>
+<span class="fc bfc" id="L103" title="All 2 branches covered.">        if (this.isLeaf(node)) {</span>
+<span class="fc" id="L104">            this.tree.remove(node);</span>
+<span class="fc" id="L105">            success = true;</span>
+<span class="fc" id="L106">            LOGGER.log(&quot;Node &quot; + node.getNodeName() + &quot; removed.&quot;, LogLevel.DEBUG);</span>
+        } else {
+<span class="fc" id="L108">            LOGGER.log(&quot;Node &quot; + node.getNodeName()</span>
                     + &quot; can't removed. First you need to remove all childe node(s)&quot;,
                     LogLevel.WARN);
         }
-<span class="nc" id="L112">        }__CLR4_4_1ljljl9ujsb6e.R.inc(833);return success;</span>
-<span class="nc" id="L113">    }finally{__CLR4_4_1ljljl9ujsb6e.R.flushNeeded();}}</span>
+<span class="fc" id="L112">        return success;</span>
+    }
 
     @Override
-<span class="nc" id="L116">    public int countNodes() {try{__CLR4_4_1ljljl9ujsb6e.R.inc(834);</span>
-<span class="nc" id="L117">        __CLR4_4_1ljljl9ujsb6e.R.inc(835);return this.tree.size();</span>
-<span class="nc" id="L118">    }finally{__CLR4_4_1ljljl9ujsb6e.R.flushNeeded();}}</span>
+    public int countNodes() {
+<span class="fc" id="L117">        return this.tree.size();</span>
+    }
 
     @Override
-<span class="nc" id="L121">    public int isNameUnique(final String nodeName) {try{__CLR4_4_1ljljl9ujsb6e.R.inc(836);</span>
-<span class="nc" id="L122">        __CLR4_4_1ljljl9ujsb6e.R.inc(837);int count = 0;</span>
-<span class="nc bnc" id="L123" title="All 10 branches missed.">        __CLR4_4_1ljljl9ujsb6e.R.inc(838);if ((((!tree.isEmpty())&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(839)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(840)==0&amp;false))) {{</span>
-<span class="nc bnc" id="L124" title="All 2 branches missed.">            __CLR4_4_1ljljl9ujsb6e.R.inc(841);for (TreeNode&lt;T&gt; node : this.tree) {{</span>
-<span class="nc bnc" id="L125" title="All 10 branches missed.">                __CLR4_4_1ljljl9ujsb6e.R.inc(842);if ((((node.getNodeName().equals(nodeName))&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(843)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(844)==0&amp;false))) {{</span>
-<span class="nc" id="L126">                    __CLR4_4_1ljljl9ujsb6e.R.inc(845);count++;</span>
+    public int isNameUnique(final String nodeName) {
+<span class="fc" id="L122">        int count = 0;</span>
+<span class="fc bfc" id="L123" title="All 2 branches covered.">        if (!tree.isEmpty()) {</span>
+<span class="fc bfc" id="L124" title="All 2 branches covered.">            for (TreeNode&lt;T&gt; node : this.tree) {</span>
+<span class="fc bfc" id="L125" title="All 2 branches covered.">                if (node.getNodeName().equals(nodeName)) {</span>
+<span class="fc" id="L126">                    count++;</span>
                 }
-            }}
-<span class="nc" id="L129">        }} }else {{</span>
-<span class="nc" id="L130">            __CLR4_4_1ljljl9ujsb6e.R.inc(846);LOGGER.log(&quot;Operation not possible, because Tree is empty.&quot;, LogLevel.WARN);</span>
+<span class="fc" id="L128">            }</span>
+        } else {
+<span class="fc" id="L130">            LOGGER.log(&quot;Operation not possible, because Tree is empty.&quot;, LogLevel.WARN);</span>
         }
-<span class="nc" id="L132">        }__CLR4_4_1ljljl9ujsb6e.R.inc(847);return count;</span>
-<span class="nc" id="L133">    }finally{__CLR4_4_1ljljl9ujsb6e.R.flushNeeded();}}</span>
+<span class="fc" id="L132">        return count;</span>
+    }
 
     @Override
-<span class="nc" id="L136">    public List&lt;TreeNode&lt;T&gt;&gt; getElementByName(final String nodeName) {try{__CLR4_4_1ljljl9ujsb6e.R.inc(848);</span>
-<span class="nc" id="L137">        __CLR4_4_1ljljl9ujsb6e.R.inc(849);List&lt;TreeNode&lt;T&gt;&gt; elements = new ArrayList&lt;&gt;();</span>
-<span class="nc bnc" id="L138" title="All 10 branches missed.">        __CLR4_4_1ljljl9ujsb6e.R.inc(850);if ((((!tree.isEmpty())&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(851)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(852)==0&amp;false))) {{</span>
-<span class="nc bnc" id="L139" title="All 2 branches missed.">            __CLR4_4_1ljljl9ujsb6e.R.inc(853);for (TreeNode&lt;T&gt; node : this.tree) {{</span>
-<span class="nc bnc" id="L140" title="All 10 branches missed.">                __CLR4_4_1ljljl9ujsb6e.R.inc(854);if ((((node.getNodeName().equals(nodeName))&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(855)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(856)==0&amp;false))) {{</span>
-<span class="nc" id="L141">                    __CLR4_4_1ljljl9ujsb6e.R.inc(857);elements.add(node);</span>
+    public List&lt;TreeNode&lt;T&gt;&gt; getElementByName(final String nodeName) {
+<span class="fc" id="L137">        List&lt;TreeNode&lt;T&gt;&gt; elements = new ArrayList&lt;&gt;();</span>
+<span class="fc bfc" id="L138" title="All 2 branches covered.">        if (!tree.isEmpty()) {</span>
+<span class="fc bfc" id="L139" title="All 2 branches covered.">            for (TreeNode&lt;T&gt; node : this.tree) {</span>
+<span class="fc bfc" id="L140" title="All 2 branches covered.">                if (node.getNodeName().equals(nodeName)) {</span>
+<span class="fc" id="L141">                    elements.add(node);</span>
                 }
-            }}
+<span class="fc" id="L143">            }</span>
 
-<span class="nc bnc" id="L145" title="All 10 branches missed.">            }__CLR4_4_1ljljl9ujsb6e.R.inc(858);if ((((elements.isEmpty())&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(859)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(860)==0&amp;false))) {{</span>
-<span class="nc" id="L146">                __CLR4_4_1ljljl9ujsb6e.R.inc(861);LOGGER.log(&quot;No Node(s) with the name &quot; + nodeName + &quot; found.&quot;, LogLevel.DEBUG);</span>
+<span class="fc bfc" id="L145" title="All 2 branches covered.">            if (elements.isEmpty()) {</span>
+<span class="fc" id="L146">                LOGGER.log(&quot;No Node(s) with the name &quot; + nodeName + &quot; found.&quot;, LogLevel.DEBUG);</span>
             }
-        }} }else {{
-<span class="nc" id="L149">            __CLR4_4_1ljljl9ujsb6e.R.inc(862);LOGGER.log(&quot;Operation not possible, because Tree is empty.&quot;, LogLevel.WARN);</span>
+        } else {
+<span class="fc" id="L149">            LOGGER.log(&quot;Operation not possible, because Tree is empty.&quot;, LogLevel.WARN);</span>
         }
-<span class="nc" id="L151">        }__CLR4_4_1ljljl9ujsb6e.R.inc(863);return elements;</span>
-<span class="nc" id="L152">    }finally{__CLR4_4_1ljljl9ujsb6e.R.flushNeeded();}}</span>
+<span class="fc" id="L151">        return elements;</span>
+    }
 
     @Override
-<span class="nc" id="L155">    public List&lt;TreeNode&lt;T&gt;&gt; getLeafs() {try{__CLR4_4_1ljljl9ujsb6e.R.inc(864);</span>
-<span class="nc" id="L156">        __CLR4_4_1ljljl9ujsb6e.R.inc(865);List&lt;TreeNode&lt;T&gt;&gt; leafs = new ArrayList&lt;&gt;();</span>
-<span class="nc bnc" id="L157" title="All 2 branches missed.">        __CLR4_4_1ljljl9ujsb6e.R.inc(866);for (TreeNode&lt;T&gt; node : tree) {{</span>
-<span class="nc bnc" id="L158" title="All 10 branches missed.">            __CLR4_4_1ljljl9ujsb6e.R.inc(867);if ((((isLeaf(node))&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(868)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(869)==0&amp;false))) {{</span>
-<span class="nc" id="L159">                __CLR4_4_1ljljl9ujsb6e.R.inc(870);leafs.add(node);</span>
+    public List&lt;TreeNode&lt;T&gt;&gt; getLeafs() {
+<span class="fc" id="L156">        List&lt;TreeNode&lt;T&gt;&gt; leafs = new ArrayList&lt;&gt;();</span>
+<span class="fc bfc" id="L157" title="All 2 branches covered.">        for (TreeNode&lt;T&gt; node : tree) {</span>
+<span class="fc bfc" id="L158" title="All 2 branches covered.">            if (isLeaf(node)) {</span>
+<span class="fc" id="L159">                leafs.add(node);</span>
             }
-        }}
-<span class="nc" id="L162">        }__CLR4_4_1ljljl9ujsb6e.R.inc(871);LOGGER.log(leafs.size() + &quot; Leaf Nodes in the tree detected.&quot;, LogLevel.DEBUG);</span>
-<span class="nc" id="L163">        __CLR4_4_1ljljl9ujsb6e.R.inc(872);return leafs;</span>
-<span class="nc" id="L164">    }finally{__CLR4_4_1ljljl9ujsb6e.R.flushNeeded();}}</span>
+<span class="fc" id="L161">        }</span>
+<span class="fc" id="L162">        LOGGER.log(leafs.size() + &quot; Leaf Nodes in the tree detected.&quot;, LogLevel.DEBUG);</span>
+<span class="fc" id="L163">        return leafs;</span>
+    }
 
     @Override
-<span class="nc" id="L167">    public List&lt;TreeNode&lt;T&gt;&gt; getTree() {try{__CLR4_4_1ljljl9ujsb6e.R.inc(873);</span>
-<span class="nc" id="L168">        __CLR4_4_1ljljl9ujsb6e.R.inc(874);return List.copyOf(tree);</span>
-<span class="nc" id="L169">    }finally{__CLR4_4_1ljljl9ujsb6e.R.flushNeeded();}}</span>
+    public List&lt;TreeNode&lt;T&gt;&gt; getTree() {
+<span class="fc" id="L168">        return List.copyOf(tree);</span>
+    }
 
     @Override
-<span class="nc" id="L172">    public TreeNode&lt;T&gt; getNodeByUuid(final String uuid) {try{__CLR4_4_1ljljl9ujsb6e.R.inc(875);</span>
-<span class="nc" id="L173">        __CLR4_4_1ljljl9ujsb6e.R.inc(876);TreeNode&lt;T&gt; search = null;</span>
-<span class="nc bnc" id="L174" title="All 10 branches missed.">        __CLR4_4_1ljljl9ujsb6e.R.inc(877);if ((((!tree.isEmpty())&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(878)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(879)==0&amp;false))) {{</span>
-<span class="nc bnc" id="L175" title="All 2 branches missed.">            __CLR4_4_1ljljl9ujsb6e.R.inc(880);for (TreeNode&lt;T&gt; node : this.tree) {{</span>
-<span class="nc bnc" id="L176" title="All 10 branches missed.">                __CLR4_4_1ljljl9ujsb6e.R.inc(881);if ((((node.getUuid().equals(uuid))&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(882)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(883)==0&amp;false))) {{</span>
-<span class="nc" id="L177">                    __CLR4_4_1ljljl9ujsb6e.R.inc(884);search = node;</span>
-<span class="nc" id="L178">                    __CLR4_4_1ljljl9ujsb6e.R.inc(885);break;</span>
+    public TreeNode&lt;T&gt; getNodeByUuid(final String uuid) {
+<span class="fc" id="L173">        TreeNode&lt;T&gt; search = null;</span>
+<span class="fc bfc" id="L174" title="All 2 branches covered.">        if (!tree.isEmpty()) {</span>
+<span class="fc bfc" id="L175" title="All 2 branches covered.">            for (TreeNode&lt;T&gt; node : this.tree) {</span>
+<span class="fc bfc" id="L176" title="All 2 branches covered.">                if (node.getUuid().equals(uuid)) {</span>
+<span class="fc" id="L177">                    search = node;</span>
+<span class="fc" id="L178">                    break;</span>
                 }
-            }}
-<span class="nc" id="L181">        }} }else {{</span>
-<span class="nc" id="L182">            __CLR4_4_1ljljl9ujsb6e.R.inc(886);LOGGER.log(&quot;Operation not possible, because Tree is empty.&quot;, LogLevel.WARN);</span>
+<span class="fc" id="L180">            }</span>
+        } else {
+<span class="fc" id="L182">            LOGGER.log(&quot;Operation not possible, because Tree is empty.&quot;, LogLevel.WARN);</span>
         }
-<span class="nc" id="L184">        }__CLR4_4_1ljljl9ujsb6e.R.inc(887);return search;</span>
-<span class="nc" id="L185">    }finally{__CLR4_4_1ljljl9ujsb6e.R.flushNeeded();}}</span>
+<span class="fc" id="L184">        return search;</span>
+    }
 
     @Override
-<span class="nc" id="L188">    public TreeNode&lt;T&gt; getRoot() {try{__CLR4_4_1ljljl9ujsb6e.R.inc(888);</span>
-<span class="nc" id="L189">        __CLR4_4_1ljljl9ujsb6e.R.inc(889);TreeNode&lt;T&gt; root = null;</span>
-<span class="nc bnc" id="L190" title="All 10 branches missed.">        __CLR4_4_1ljljl9ujsb6e.R.inc(890);if ((((this.rootUuid != null)&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(891)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(892)==0&amp;false))) {{</span>
-<span class="nc bnc" id="L191" title="All 2 branches missed.">            __CLR4_4_1ljljl9ujsb6e.R.inc(893);for (TreeNode&lt;T&gt; node : this.tree) {{</span>
-<span class="nc bnc" id="L192" title="All 10 branches missed.">                __CLR4_4_1ljljl9ujsb6e.R.inc(894);if ((((node.getUuid().equals(this.rootUuid))&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(895)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(896)==0&amp;false))) {{</span>
-<span class="nc" id="L193">                    __CLR4_4_1ljljl9ujsb6e.R.inc(897);root = node;</span>
+    public TreeNode&lt;T&gt; getRoot() {
+<span class="fc" id="L189">        TreeNode&lt;T&gt; root = null;</span>
+<span class="fc bfc" id="L190" title="All 2 branches covered.">        if (this.rootUuid != null) {</span>
+<span class="fc bfc" id="L191" title="All 2 branches covered.">            for (TreeNode&lt;T&gt; node : this.tree) {</span>
+<span class="fc bfc" id="L192" title="All 2 branches covered.">                if (node.getUuid().equals(this.rootUuid)) {</span>
+<span class="fc" id="L193">                    root = node;</span>
                 }
-            }}
-<span class="nc" id="L196">        }}</span>
-<span class="nc" id="L197">        }__CLR4_4_1ljljl9ujsb6e.R.inc(898);return root;</span>
-<span class="nc" id="L198">    }finally{__CLR4_4_1ljljl9ujsb6e.R.flushNeeded();}}</span>
+<span class="fc" id="L195">            }</span>
+        }
+<span class="fc" id="L197">        return root;</span>
+    }
 
     @Override
-<span class="nc" id="L201">    public boolean addNode(final TreeNode&lt;T&gt; node) {try{__CLR4_4_1ljljl9ujsb6e.R.inc(899);</span>
-<span class="nc" id="L202">        __CLR4_4_1ljljl9ujsb6e.R.inc(900);boolean add = true;</span>
-<span class="nc bnc" id="L203" title="All 10 branches missed.">        __CLR4_4_1ljljl9ujsb6e.R.inc(901);if ((((node != null)&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(902)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(903)==0&amp;false))) {{</span>
-<span class="nc bnc" id="L204" title="All 2 branches missed.">            __CLR4_4_1ljljl9ujsb6e.R.inc(904);for (TreeNode&lt;T&gt; check : this.tree) {{</span>
-<span class="nc bnc" id="L205" title="All 10 branches missed.">                __CLR4_4_1ljljl9ujsb6e.R.inc(905);if ((((node.getUuid().equals(check.getUuid()))&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(906)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(907)==0&amp;false))) {{</span>
-<span class="nc" id="L206">                    __CLR4_4_1ljljl9ujsb6e.R.inc(908);LOGGER.log(&quot;Node with this UUID already exist.&quot;, LogLevel.WARN);</span>
-<span class="nc" id="L207">                    __CLR4_4_1ljljl9ujsb6e.R.inc(909);add = false;</span>
-<span class="nc" id="L208">                    __CLR4_4_1ljljl9ujsb6e.R.inc(910);break;</span>
+    public boolean addNode(final TreeNode&lt;T&gt; node) {
+<span class="fc" id="L202">        boolean add = true;</span>
+<span class="fc bfc" id="L203" title="All 2 branches covered.">        if (node != null) {</span>
+<span class="fc bfc" id="L204" title="All 2 branches covered.">            for (TreeNode&lt;T&gt; check : this.tree) {</span>
+<span class="fc bfc" id="L205" title="All 2 branches covered.">                if (node.getUuid().equals(check.getUuid())) {</span>
+<span class="fc" id="L206">                    LOGGER.log(&quot;Node with this UUID already exist.&quot;, LogLevel.WARN);</span>
+<span class="fc" id="L207">                    add = false;</span>
+<span class="fc" id="L208">                    break;</span>
                 }
-<span class="nc bnc" id="L210" title="All 2 branches missed.">                }__CLR4_4_1ljljl9ujsb6e.R.inc(911);if ((((!StringUtils.isEmpty(node.getParent())</span>
-<span class="nc bnc" id="L211" title="All 2 branches missed.">                        &amp;&amp; node.getParent().equals(check.getParent())</span>
-<span class="nc bnc" id="L212" title="All 10 branches missed.">                        &amp;&amp; node.getNodeName().equals(check.getNodeName()))&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(912)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(913)==0&amp;false))) {{</span>
-<span class="nc" id="L213">                    __CLR4_4_1ljljl9ujsb6e.R.inc(914);LOGGER.log(&quot;Node with same name AND parent  already exist.&quot;,</span>
+<span class="fc bfc" id="L210" title="All 2 branches covered.">                if (!StringUtils.isEmpty(node.getParent())</span>
+<span class="fc bfc" id="L211" title="All 2 branches covered.">                        &amp;&amp; node.getParent().equals(check.getParent())</span>
+<span class="fc bfc" id="L212" title="All 2 branches covered.">                        &amp;&amp; node.getNodeName().equals(check.getNodeName())) {</span>
+<span class="fc" id="L213">                    LOGGER.log(&quot;Node with same name AND parent  already exist.&quot;,</span>
                             LogLevel.WARN);
-<span class="nc" id="L215">                    __CLR4_4_1ljljl9ujsb6e.R.inc(915);add = false;</span>
-<span class="nc" id="L216">                    __CLR4_4_1ljljl9ujsb6e.R.inc(916);break;</span>
+<span class="fc" id="L215">                    add = false;</span>
+<span class="fc" id="L216">                    break;</span>
                 }
-            }}
-<span class="nc bnc" id="L219" title="All 10 branches missed.">            }__CLR4_4_1ljljl9ujsb6e.R.inc(917);if ((((add)&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(918)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(919)==0&amp;false))) {{</span>
-<span class="nc" id="L220">                __CLR4_4_1ljljl9ujsb6e.R.inc(920);tree.add(node);</span>
-<span class="nc" id="L221">                __CLR4_4_1ljljl9ujsb6e.R.inc(921);LOGGER.log(&quot;Node [&quot; + node.getNodeName() + &quot;] added.&quot;,</span>
+<span class="fc" id="L218">            }</span>
+<span class="fc bfc" id="L219" title="All 2 branches covered.">            if (add) {</span>
+<span class="fc" id="L220">                tree.add(node);</span>
+<span class="fc" id="L221">                LOGGER.log(&quot;Node [&quot; + node.getNodeName() + &quot;] added.&quot;,</span>
                         LogLevel.DEBUG);
             }
-        }} }else {{
-<span class="nc" id="L225">            __CLR4_4_1ljljl9ujsb6e.R.inc(922);add = false;</span>
+        } else {
+<span class="fc" id="L225">            add = false;</span>
         }
-<span class="nc" id="L227">        }__CLR4_4_1ljljl9ujsb6e.R.inc(923);return add;</span>
-<span class="nc" id="L228">    }finally{__CLR4_4_1ljljl9ujsb6e.R.flushNeeded();}}</span>
+<span class="fc" id="L227">        return add;</span>
+    }
 
     @Override
-<span class="nc" id="L231">    public void clear() {try{__CLR4_4_1ljljl9ujsb6e.R.inc(924);</span>
-<span class="nc" id="L232">        __CLR4_4_1ljljl9ujsb6e.R.inc(925);this.tree.clear();</span>
-<span class="nc" id="L233">        __CLR4_4_1ljljl9ujsb6e.R.inc(926);this.rootUuid = &quot;&quot;;</span>
-<span class="nc" id="L234">        __CLR4_4_1ljljl9ujsb6e.R.inc(927);LOGGER.log(&quot;Tree successful reseted.&quot;, LogLevel.TRACE);</span>
-<span class="nc" id="L235">    }finally{__CLR4_4_1ljljl9ujsb6e.R.flushNeeded();}}</span>
+    public void clear() {
+<span class="fc" id="L232">        this.tree.clear();</span>
+<span class="fc" id="L233">        this.rootUuid = &quot;&quot;;</span>
+<span class="fc" id="L234">        LOGGER.log(&quot;Tree successful reseted.&quot;, LogLevel.TRACE);</span>
+<span class="fc" id="L235">    }</span>
 
     @Override
-<span class="nc" id="L238">    public void prune(final TreeNode&lt;T&gt; cutNode) throws MisconfigurationException {try{__CLR4_4_1ljljl9ujsb6e.R.inc(928);</span>
-<span class="nc" id="L239">        __CLR4_4_1ljljl9ujsb6e.R.inc(929);List&lt;TreeNode&lt;T&gt;&gt; stack = new ArrayList&lt;&gt;();</span>
-<span class="nc" id="L240">        __CLR4_4_1ljljl9ujsb6e.R.inc(930);LOGGER.log(&quot;Cut Tree by Node &quot;</span>
-<span class="nc" id="L241">                + cutNode.getNodeName() + &quot; [&quot;</span>
-<span class="nc" id="L242">                + cutNode.getUuid() + &quot;]&quot;, LogLevel.DEBUG);</span>
-<span class="nc" id="L243">        __CLR4_4_1ljljl9ujsb6e.R.inc(931);stack.addAll(tree);</span>
-<span class="nc bnc" id="L244" title="All 10 branches missed.">        __CLR4_4_1ljljl9ujsb6e.R.inc(932);if ((((stack.isEmpty())&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(933)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(934)==0&amp;false))) {{</span>
-<span class="nc" id="L245">            __CLR4_4_1ljljl9ujsb6e.R.inc(935);throw new MisconfigurationException(&quot;prune: tree is empty nothing to do&quot;);</span>
-<span class="nc bnc" id="L246" title="All 10 branches missed.">        } }else {__CLR4_4_1ljljl9ujsb6e.R.inc(936);if ((((cutNode.equals(getRoot()))&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(937)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(938)==0&amp;false))) {{</span>
-<span class="nc" id="L247">            __CLR4_4_1ljljl9ujsb6e.R.inc(939);clear();</span>
-<span class="nc bnc" id="L248" title="All 10 branches missed.">        } }else {__CLR4_4_1ljljl9ujsb6e.R.inc(940);if ((((isLeaf(cutNode))&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(941)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(942)==0&amp;false))) {{</span>
-<span class="nc" id="L249">            __CLR4_4_1ljljl9ujsb6e.R.inc(943);removeNode(cutNode);</span>
-        } }else {{
-<span class="nc" id="L251">            __CLR4_4_1ljljl9ujsb6e.R.inc(944);TreeNode&lt;T&gt; node = cutNode;</span>
-<span class="nc" id="L252">            __CLR4_4_1ljljl9ujsb6e.R.inc(945);List&lt;TreeNode&lt;T&gt;&gt; helper = new ArrayList&lt;&gt;();</span>
-<span class="nc" id="L253">            __CLR4_4_1ljljl9ujsb6e.R.inc(946);List&lt;TreeNode&lt;T&gt;&gt; cutted = new ArrayList&lt;&gt;();</span>
-<span class="nc" id="L254">            __CLR4_4_1ljljl9ujsb6e.R.inc(947);cutted.add(node);</span>
-<span class="nc bnc" id="L255" title="All 10 branches missed.">            __CLR4_4_1ljljl9ujsb6e.R.inc(948);for (int i = 0; (((i &lt; tree.size())&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(949)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(950)==0&amp;false)); i++) {{</span>
-<span class="nc bnc" id="L256" title="All 2 branches missed.">                __CLR4_4_1ljljl9ujsb6e.R.inc(951);for (TreeNode&lt;T&gt; compare : stack) {{</span>
-<span class="nc bnc" id="L257" title="All 10 branches missed.">                    __CLR4_4_1ljljl9ujsb6e.R.inc(952);if ((((i != 0)&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(953)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(954)==0&amp;false))) {{</span>
-<span class="nc" id="L258">                        __CLR4_4_1ljljl9ujsb6e.R.inc(955);node = compare;</span>
+    public void prune(final TreeNode&lt;T&gt; cutNode) throws MisconfigurationException {
+<span class="fc" id="L239">        List&lt;TreeNode&lt;T&gt;&gt; stack = new ArrayList&lt;&gt;();</span>
+<span class="fc" id="L240">        LOGGER.log(&quot;Cut Tree by Node &quot;</span>
+<span class="fc" id="L241">                + cutNode.getNodeName() + &quot; [&quot;</span>
+<span class="fc" id="L242">                + cutNode.getUuid() + &quot;]&quot;, LogLevel.DEBUG);</span>
+<span class="fc" id="L243">        stack.addAll(tree);</span>
+<span class="fc bfc" id="L244" title="All 2 branches covered.">        if (stack.isEmpty()) {</span>
+<span class="fc" id="L245">            throw new MisconfigurationException(&quot;prune: tree is empty nothing to do&quot;);</span>
+<span class="fc bfc" id="L246" title="All 2 branches covered.">        } else if (cutNode.equals(getRoot())) {</span>
+<span class="fc" id="L247">            clear();</span>
+<span class="fc bfc" id="L248" title="All 2 branches covered.">        } else if (isLeaf(cutNode)) {</span>
+<span class="fc" id="L249">            removeNode(cutNode);</span>
+        } else {
+<span class="fc" id="L251">            TreeNode&lt;T&gt; node = cutNode;</span>
+<span class="fc" id="L252">            List&lt;TreeNode&lt;T&gt;&gt; helper = new ArrayList&lt;&gt;();</span>
+<span class="fc" id="L253">            List&lt;TreeNode&lt;T&gt;&gt; cutted = new ArrayList&lt;&gt;();</span>
+<span class="fc" id="L254">            cutted.add(node);</span>
+<span class="pc bpc" id="L255" title="1 of 2 branches missed.">            for (int i = 0; i &lt; tree.size(); i++) {</span>
+<span class="fc bfc" id="L256" title="All 2 branches covered.">                for (TreeNode&lt;T&gt; compare : stack) {</span>
+<span class="fc bfc" id="L257" title="All 2 branches covered.">                    if (i != 0) {</span>
+<span class="fc" id="L258">                        node = compare;</span>
                     }
-<span class="nc bnc" id="L260" title="All 10 branches missed.">                    }__CLR4_4_1ljljl9ujsb6e.R.inc(956);for (int j = 0; (((j &lt; tree.size())&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(957)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(958)==0&amp;false)); j++) {{</span>
-<span class="nc bnc" id="L261" title="All 10 branches missed.">                        __CLR4_4_1ljljl9ujsb6e.R.inc(959);if ((((node.getUuid().equals(compare.getUuid()))&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(960)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(961)==0&amp;false))) {{</span>
-<span class="nc" id="L262">                            __CLR4_4_1ljljl9ujsb6e.R.inc(962);cutted.add(compare);</span>
-<span class="nc bnc" id="L263" title="All 10 branches missed.">                            __CLR4_4_1ljljl9ujsb6e.R.inc(963);if ((((!isLeaf(compare))&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(964)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(965)==0&amp;false))) {{</span>
-<span class="nc" id="L264">                                __CLR4_4_1ljljl9ujsb6e.R.inc(966);helper.add(compare);</span>
+<span class="fc bfc" id="L260" title="All 2 branches covered.">                    for (int j = 0; j &lt; tree.size(); j++) {</span>
+<span class="fc bfc" id="L261" title="All 2 branches covered.">                        if (node.getUuid().equals(compare.getUuid())) {</span>
+<span class="fc" id="L262">                            cutted.add(compare);</span>
+<span class="fc bfc" id="L263" title="All 2 branches covered.">                            if (!isLeaf(compare)) {</span>
+<span class="fc" id="L264">                                helper.add(compare);</span>
                             }
-<span class="nc" id="L266">                            }__CLR4_4_1ljljl9ujsb6e.R.inc(967);break;</span>
+                            break;
                         }
-                    }}
-                }}
-<span class="nc bnc" id="L270" title="All 10 branches missed.">                }__CLR4_4_1ljljl9ujsb6e.R.inc(968);if ((((!helper.isEmpty())&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(969)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(970)==0&amp;false))) {{</span>
-<span class="nc" id="L271">                    __CLR4_4_1ljljl9ujsb6e.R.inc(971);stack.clear();</span>
-<span class="nc bnc" id="L272" title="All 2 branches missed.">                    __CLR4_4_1ljljl9ujsb6e.R.inc(972);for (TreeNode&lt;T&gt; compare : helper) {{</span>
-<span class="nc bnc" id="L273" title="All 2 branches missed.">                        __CLR4_4_1ljljl9ujsb6e.R.inc(973);for (TreeNode&lt;T&gt; element : this.tree) {{</span>
-<span class="nc bnc" id="L274" title="All 10 branches missed.">                            __CLR4_4_1ljljl9ujsb6e.R.inc(974);if ((((compare.getUuid().equals(element.getParent()))&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(975)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(976)==0&amp;false))) {{</span>
-<span class="nc" id="L275">                                __CLR4_4_1ljljl9ujsb6e.R.inc(977);stack.add(element);</span>
+                    }
+<span class="fc" id="L269">                }</span>
+<span class="fc bfc" id="L270" title="All 2 branches covered.">                if (!helper.isEmpty()) {</span>
+<span class="fc" id="L271">                    stack.clear();</span>
+<span class="fc bfc" id="L272" title="All 2 branches covered.">                    for (TreeNode&lt;T&gt; compare : helper) {</span>
+<span class="fc bfc" id="L273" title="All 2 branches covered.">                        for (TreeNode&lt;T&gt; element : this.tree) {</span>
+<span class="fc bfc" id="L274" title="All 2 branches covered.">                            if (compare.getUuid().equals(element.getParent())) {</span>
+<span class="fc" id="L275">                                stack.add(element);</span>
                             }
-                        }}
-<span class="nc" id="L278">                    }}</span>
-<span class="nc" id="L279">                    }__CLR4_4_1ljljl9ujsb6e.R.inc(978);cutted.addAll(stack);</span>
-<span class="nc" id="L280">                    __CLR4_4_1ljljl9ujsb6e.R.inc(979);helper.clear();</span>
-                } }else {{
-<span class="nc" id="L282">                    __CLR4_4_1ljljl9ujsb6e.R.inc(980);break;</span>
+<span class="fc" id="L277">                        }</span>
+<span class="fc" id="L278">                    }</span>
+<span class="fc" id="L279">                    cutted.addAll(stack);</span>
+<span class="fc" id="L280">                    helper.clear();</span>
+                } else {
+                    break;
                 }
-            }}
-<span class="nc bnc" id="L285" title="All 2 branches missed.">            }__CLR4_4_1ljljl9ujsb6e.R.inc(981);for (TreeNode&lt;T&gt; item : cutted) {{</span>
-<span class="nc" id="L286">                __CLR4_4_1ljljl9ujsb6e.R.inc(982);this.tree.remove(item);</span>
             }
-<span class="nc" id="L288">        }}</span>
-<span class="nc" id="L289">    }}}}finally{__CLR4_4_1ljljl9ujsb6e.R.flushNeeded();}}</span>
+<span class="fc bfc" id="L285" title="All 2 branches covered.">            for (TreeNode&lt;T&gt; item : cutted) {</span>
+<span class="fc" id="L286">                this.tree.remove(item);</span>
+<span class="fc" id="L287">            }</span>
+        }
+<span class="fc" id="L289">    }</span>
 
     @Override
-<span class="nc" id="L292">    public void merge(final String parentUuid, final TreeWalker&lt;T&gt; appendingTree) {try{__CLR4_4_1ljljl9ujsb6e.R.inc(983);</span>
-<span class="nc bnc" id="L293" title="All 12 branches missed.">        __CLR4_4_1ljljl9ujsb6e.R.inc(984);if ((((appendingTree != null &amp;&amp; !appendingTree.isEmpty())&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(985)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(986)==0&amp;false))) {{</span>
-<span class="nc" id="L294">            __CLR4_4_1ljljl9ujsb6e.R.inc(987);TreeNode&lt;T&gt; appendingRoot = appendingTree.getRoot();</span>
-<span class="nc" id="L295">            __CLR4_4_1ljljl9ujsb6e.R.inc(988);appendingRoot.setParent(parentUuid);</span>
-<span class="nc" id="L296">            __CLR4_4_1ljljl9ujsb6e.R.inc(989);List&lt;TreeNode&lt;T&gt;&gt; newTree = new ArrayList&lt;&gt;();</span>
-<span class="nc" id="L297">            __CLR4_4_1ljljl9ujsb6e.R.inc(990);newTree.addAll(appendingTree.getTree());</span>
-<span class="nc" id="L298">            __CLR4_4_1ljljl9ujsb6e.R.inc(991);this.tree.addAll(newTree);</span>
-<span class="nc" id="L299">            __CLR4_4_1ljljl9ujsb6e.R.inc(992);LOGGER.log(&quot;Append &quot; + newTree.size()</span>
+    public void merge(final String parentUuid, final TreeWalker&lt;T&gt; appendingTree) {
+<span class="fc bfc" id="L293" title="All 4 branches covered.">        if (appendingTree != null &amp;&amp; !appendingTree.isEmpty()) {</span>
+<span class="fc" id="L294">            TreeNode&lt;T&gt; appendingRoot = appendingTree.getRoot();</span>
+<span class="fc" id="L295">            appendingRoot.setParent(parentUuid);</span>
+<span class="fc" id="L296">            List&lt;TreeNode&lt;T&gt;&gt; newTree = new ArrayList&lt;&gt;();</span>
+<span class="fc" id="L297">            newTree.addAll(appendingTree.getTree());</span>
+<span class="fc" id="L298">            this.tree.addAll(newTree);</span>
+<span class="fc" id="L299">            LOGGER.log(&quot;Append &quot; + newTree.size()</span>
                     + &quot; Nodes to the new Tree.&quot;, LogLevel.DEBUG);
-<span class="nc" id="L301">        } }else {{</span>
-<span class="nc" id="L302">            __CLR4_4_1ljljl9ujsb6e.R.inc(993);LOGGER.log(&quot;Merging tree is empty - no merge applied.&quot;, LogLevel.DEBUG);</span>
+<span class="fc" id="L301">        } else {</span>
+<span class="fc" id="L302">            LOGGER.log(&quot;Merging tree is empty - no merge applied.&quot;, LogLevel.DEBUG);</span>
         }
-<span class="nc" id="L304">    }}finally{__CLR4_4_1ljljl9ujsb6e.R.flushNeeded();}}</span>
+<span class="fc" id="L304">    }</span>
 
     @Override
     public boolean validateTree(final List&lt;TreeNode&lt;T&gt;&gt; collection)
-<span class="nc" id="L308">            throws MisconfigurationException {try{__CLR4_4_1ljljl9ujsb6e.R.inc(994);</span>
-<span class="nc" id="L309">        __CLR4_4_1ljljl9ujsb6e.R.inc(995);boolean isTree = false;</span>
-<span class="nc" id="L310">        __CLR4_4_1ljljl9ujsb6e.R.inc(996);int marker = 0;</span>
-<span class="nc" id="L311">        __CLR4_4_1ljljl9ujsb6e.R.inc(997);int counter = 0;</span>
-<span class="nc" id="L312">        __CLR4_4_1ljljl9ujsb6e.R.inc(998);int root = 0;</span>
-<span class="nc bnc" id="L313" title="All 10 branches missed.">        __CLR4_4_1ljljl9ujsb6e.R.inc(999);if ((((!collection.isEmpty())&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(1000)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(1001)==0&amp;false))) {{</span>
-<span class="nc" id="L314">            __CLR4_4_1ljljl9ujsb6e.R.inc(1002);marker = collection.size() - 1;</span>
-<span class="nc" id="L315">            __CLR4_4_1ljljl9ujsb6e.R.inc(1003);List&lt;TreeNode&lt;T&gt;&gt; comperator = new ArrayList&lt;&gt;();</span>
-<span class="nc" id="L316">            __CLR4_4_1ljljl9ujsb6e.R.inc(1004);comperator.addAll(collection);</span>
-<span class="nc bnc" id="L317" title="All 2 branches missed.">            __CLR4_4_1ljljl9ujsb6e.R.inc(1005);for (TreeNode&lt;T&gt; node : collection) {{</span>
-<span class="nc bnc" id="L318" title="All 10 branches missed.">                __CLR4_4_1ljljl9ujsb6e.R.inc(1006);if ((((StringUtils.isEmpty(node.getParent()))&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(1007)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(1008)==0&amp;false))) {{</span>
-<span class="nc" id="L319">                    __CLR4_4_1ljljl9ujsb6e.R.inc(1009);counter++;</span>
-<span class="nc" id="L320">                    __CLR4_4_1ljljl9ujsb6e.R.inc(1010);LOGGER.log(&quot;Element with empty parent: &quot; + node.getNodeName(), LogLevel.DEBUG);</span>
+            throws MisconfigurationException {
+<span class="fc" id="L309">        boolean isTree = false;</span>
+<span class="fc" id="L310">        int marker = 0;</span>
+<span class="fc" id="L311">        int counter = 0;</span>
+<span class="fc" id="L312">        int root = 0;</span>
+<span class="fc bfc" id="L313" title="All 2 branches covered.">        if (!collection.isEmpty()) {</span>
+<span class="fc" id="L314">            marker = collection.size() - 1;</span>
+<span class="fc" id="L315">            List&lt;TreeNode&lt;T&gt;&gt; comperator = new ArrayList&lt;&gt;();</span>
+<span class="fc" id="L316">            comperator.addAll(collection);</span>
+<span class="fc bfc" id="L317" title="All 2 branches covered.">            for (TreeNode&lt;T&gt; node : collection) {</span>
+<span class="fc bfc" id="L318" title="All 2 branches covered.">                if (StringUtils.isEmpty(node.getParent())) {</span>
+<span class="fc" id="L319">                    counter++;</span>
+<span class="fc" id="L320">                    LOGGER.log(&quot;Element with empty parent: &quot; + node.getNodeName(), LogLevel.DEBUG);</span>
                 }
-<span class="nc bnc" id="L322" title="All 12 branches missed.">                }__CLR4_4_1ljljl9ujsb6e.R.inc(1011);if ((((!StringUtils.isEmpty(node.getParent()) &amp;&amp; node.getParent().equals(&quot;-1&quot;))&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(1012)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(1013)==0&amp;false))) {{</span>
-<span class="nc" id="L323">                    __CLR4_4_1ljljl9ujsb6e.R.inc(1014);root++;</span>
-<span class="nc" id="L324">                    __CLR4_4_1ljljl9ujsb6e.R.inc(1015);LOGGER.log(&quot;ROOT element: &quot; + node.getNodeName(), LogLevel.DEBUG);</span>
+<span class="fc bfc" id="L322" title="All 4 branches covered.">                if (!StringUtils.isEmpty(node.getParent()) &amp;&amp; node.getParent().equals(&quot;-1&quot;)) {</span>
+<span class="fc" id="L323">                    root++;</span>
+<span class="fc" id="L324">                    LOGGER.log(&quot;ROOT element: &quot; + node.getNodeName(), LogLevel.DEBUG);</span>
                 }
-<span class="nc bnc" id="L326" title="All 2 branches missed.">                }__CLR4_4_1ljljl9ujsb6e.R.inc(1016);for (TreeNode&lt;T&gt; element : comperator) {{</span>
-<span class="nc bnc" id="L327" title="All 2 branches missed.">                    __CLR4_4_1ljljl9ujsb6e.R.inc(1017);if ((((!StringUtils.isEmpty(node.getParent())</span>
-<span class="nc bnc" id="L328" title="All 2 branches missed.">                            &amp;&amp; !node.getParent().equals(&quot;-1&quot;)</span>
-<span class="nc bnc" id="L329" title="All 2 branches missed.">                            &amp;&amp; !element.equals(node)</span>
-<span class="nc bnc" id="L330" title="All 10 branches missed.">                            &amp;&amp; element.getUuid().equals(node.getParent()))&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(1018)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(1019)==0&amp;false))) {{</span>
-<span class="nc" id="L331">                        __CLR4_4_1ljljl9ujsb6e.R.inc(1020);marker--;</span>
-<span class="nc" id="L332">                        __CLR4_4_1ljljl9ujsb6e.R.inc(1021);LOGGER.log(&quot;Parent of (&quot; + node.getNodeName() + &quot;) : &quot; + node.getUuid()</span>
-<span class="nc" id="L333">                                + &quot; : (&quot; + element.getNodeName() + &quot;) &quot; + element.getParent(),</span>
+<span class="fc bfc" id="L326" title="All 2 branches covered.">                for (TreeNode&lt;T&gt; element : comperator) {</span>
+<span class="fc bfc" id="L327" title="All 2 branches covered.">                    if (!StringUtils.isEmpty(node.getParent())</span>
+<span class="fc bfc" id="L328" title="All 2 branches covered.">                            &amp;&amp; !node.getParent().equals(&quot;-1&quot;)</span>
+<span class="fc bfc" id="L329" title="All 2 branches covered.">                            &amp;&amp; !element.equals(node)</span>
+<span class="fc bfc" id="L330" title="All 2 branches covered.">                            &amp;&amp; element.getUuid().equals(node.getParent())) {</span>
+<span class="fc" id="L331">                        marker--;</span>
+<span class="fc" id="L332">                        LOGGER.log(&quot;Parent of (&quot; + node.getNodeName() + &quot;) : &quot; + node.getUuid()</span>
+<span class="fc" id="L333">                                + &quot; : (&quot; + element.getNodeName() + &quot;) &quot; + element.getParent(),</span>
                                 LogLevel.DEBUG);
                     }
-                }}
-<span class="nc" id="L337">            }}</span>
-<span class="nc" id="L338">        }}</span>
-<span class="nc bnc" id="L339" title="All 10 branches missed.">        }__CLR4_4_1ljljl9ujsb6e.R.inc(1022);if ((((root == 0)&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(1023)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(1024)==0&amp;false))) {{</span>
-<span class="nc" id="L340">            __CLR4_4_1ljljl9ujsb6e.R.inc(1025);LOGGER.log(&quot;Tree has no ROOT element.&quot;, LogLevel.DEBUG);</span>
-<span class="nc bnc" id="L341" title="All 10 branches missed.">        } }else {__CLR4_4_1ljljl9ujsb6e.R.inc(1026);if ((((root &gt; 1)&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(1027)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(1028)==0&amp;false))) {{</span>
-<span class="nc" id="L342">            __CLR4_4_1ljljl9ujsb6e.R.inc(1029);LOGGER.log(&quot;Tree has muliple ROOT elements.&quot;, LogLevel.DEBUG);</span>
+<span class="fc" id="L336">                }</span>
+<span class="fc" id="L337">            }</span>
         }
-<span class="nc bnc" id="L344" title="All 10 branches missed.">        }}__CLR4_4_1ljljl9ujsb6e.R.inc(1030);if ((((marker != 0)&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(1031)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(1032)==0&amp;false))) {{</span>
-<span class="nc" id="L345">            __CLR4_4_1ljljl9ujsb6e.R.inc(1033);LOGGER.log(&quot;Tree has &quot; + marker + &quot; disconnected Elemets.&quot;, LogLevel.DEBUG);</span>
+<span class="fc bfc" id="L339" title="All 2 branches covered.">        if (root == 0) {</span>
+<span class="fc" id="L340">            LOGGER.log(&quot;Tree has no ROOT element.&quot;, LogLevel.DEBUG);</span>
+<span class="fc bfc" id="L341" title="All 2 branches covered.">        } else if (root &gt; 1) {</span>
+<span class="fc" id="L342">            LOGGER.log(&quot;Tree has muliple ROOT elements.&quot;, LogLevel.DEBUG);</span>
         }
-<span class="nc bnc" id="L347" title="All 6 branches missed.">        }__CLR4_4_1ljljl9ujsb6e.R.inc(1034);if ((((counter == 0</span>
+<span class="fc bfc" id="L344" title="All 2 branches covered.">        if (marker != 0) {</span>
+<span class="fc" id="L345">            LOGGER.log(&quot;Tree has &quot; + marker + &quot; disconnected Elemets.&quot;, LogLevel.DEBUG);</span>
+        }
+<span class="fc bfc" id="L347" title="All 6 branches covered.">        if (counter == 0</span>
                 &amp;&amp; root == 1
-<span class="nc bnc" id="L349" title="All 8 branches missed.">                &amp;&amp; marker == 0)&amp;&amp;(__CLR4_4_1ljljl9ujsb6e.R.iget(1035)!=0|true))||(__CLR4_4_1ljljl9ujsb6e.R.iget(1036)==0&amp;false))) {{</span>
-<span class="nc" id="L350">            __CLR4_4_1ljljl9ujsb6e.R.inc(1037);isTree = true;</span>
+                &amp;&amp; marker == 0) {
+<span class="fc" id="L350">            isTree = true;</span>
         }
-<span class="nc" id="L352">        }__CLR4_4_1ljljl9ujsb6e.R.inc(1038);return isTree;</span>
-<span class="nc" id="L353">    }finally{__CLR4_4_1ljljl9ujsb6e.R.flushNeeded();}}</span>
+<span class="fc" id="L352">        return isTree;</span>
+    }
 
     @Override
-<span class="nc" id="L356">    public String toString() {try{__CLR4_4_1ljljl9ujsb6e.R.inc(1039);</span>
-<span class="nc" id="L357">        __CLR4_4_1ljljl9ujsb6e.R.inc(1040);StringBuilder out = new StringBuilder();</span>
-<span class="nc" id="L358">        __CLR4_4_1ljljl9ujsb6e.R.inc(1041);out.append(&quot;TreeWalkerImpl{\n&quot;)</span>
-<span class="nc" id="L359">                .append(&quot;\t Root: &quot;)</span>
-<span class="nc" id="L360">                .append(getRoot().getNodeName())</span>
-<span class="nc" id="L361">                .append(&quot;\n&quot;)</span>
-<span class="nc" id="L362">                .append(&quot;\t Nodes: &quot;)</span>
-<span class="nc" id="L363">                .append(tree.size())</span>
-<span class="nc" id="L364">                .append(&quot;\n TREE &gt;&gt;&gt;\n&quot;);</span>
-<span class="nc bnc" id="L365" title="All 2 branches missed.">        __CLR4_4_1ljljl9ujsb6e.R.inc(1042);for (TreeNode&lt;T&gt; node : tree) {{</span>
-<span class="nc" id="L366">            __CLR4_4_1ljljl9ujsb6e.R.inc(1043);out.append(&quot;\t&quot;)</span>
-<span class="nc" id="L367">                    .append(node.toString())</span>
-<span class="nc" id="L368">                    .append(&quot;\n&quot;);</span>
-        }
-<span class="nc" id="L370">        }__CLR4_4_1ljljl9ujsb6e.R.inc(1044);out.append(&quot;}&quot;);</span>
-<span class="nc" id="L371">        __CLR4_4_1ljljl9ujsb6e.R.inc(1045);return out.toString();</span>
-<span class="nc" id="L372">    }finally{__CLR4_4_1ljljl9ujsb6e.R.flushNeeded();}}</span>
+    public String toString() {
+<span class="fc" id="L357">        StringBuilder out = new StringBuilder();</span>
+<span class="fc" id="L358">        out.append(&quot;TreeWalkerImpl{\n&quot;)</span>
+<span class="fc" id="L359">                .append(&quot;\t Root: &quot;)</span>
+<span class="fc" id="L360">                .append(getRoot().getNodeName())</span>
+<span class="fc" id="L361">                .append(&quot;\n&quot;)</span>
+<span class="fc" id="L362">                .append(&quot;\t Nodes: &quot;)</span>
+<span class="fc" id="L363">                .append(tree.size())</span>
+<span class="fc" id="L364">                .append(&quot;\n TREE &gt;&gt;&gt;\n&quot;);</span>
+<span class="fc bfc" id="L365" title="All 2 branches covered.">        for (TreeNode&lt;T&gt; node : tree) {</span>
+<span class="fc" id="L366">            out.append(&quot;\t&quot;)</span>
+<span class="fc" id="L367">                    .append(node.toString())</span>
+<span class="fc" id="L368">                    .append(&quot;\n&quot;);</span>
+<span class="fc" id="L369">        }</span>
+<span class="fc" id="L370">        out.append(&quot;}&quot;);</span>
+<span class="fc" id="L371">        return out.toString();</span>
+    }
 }
 </pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>

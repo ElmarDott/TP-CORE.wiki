@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>ImgSclrProcessor.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">CORE</a> &gt; <a href="index.source.html" class="el_package">org.europa.together.application</a> &gt; <span class="el_source">ImgSclrProcessor.java</span></div><h1>ImgSclrProcessor.java</h1><pre class="source lang-java linenums">/* $$ This file has been instrumented by Clover 4.4.1#2019101123313948 $$ */package org.europa.together.application;
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>ImgSclrProcessor.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">CORE</a> &gt; <a href="index.source.html" class="el_package">org.europa.together.application</a> &gt; <span class="el_source">ImgSclrProcessor.java</span></div><h1>ImgSclrProcessor.java</h1><pre class="source lang-java linenums">package org.europa.together.application;
 
 import java.awt.image.BufferedImage;
 import java.awt.image.DataBuffer;
@@ -21,251 +21,251 @@ import org.springframework.stereotype.Repository;
  * Implementation of a simple image processor.
  */
 @Repository
-<span class="nc bnc" id="L24" title="All 4 branches missed.">public class ImgSclrProcessor implements ImageProcessor {public static class __CLR4_4_17k7kl9ujsb4t{public static com_atlassian_clover.CoverageRecorder R;public static com_atlassian_clover.CloverProfile[] profiles = { };@java.lang.SuppressWarnings(&quot;unchecked&quot;) public static &lt;I, T extends I&gt; I lambdaInc(final int i,final T l,final int si){java.lang.reflect.InvocationHandler h=new java.lang.reflect.InvocationHandler(){public java.lang.Object invoke(java.lang.Object p,java.lang.reflect.Method m,java.lang.Object[] a) throws Throwable{R.inc(i);R.inc(si);try{return m.invoke(l,a);}catch(java.lang.reflect.InvocationTargetException e){throw e.getCause()!=null?e.getCause():new RuntimeException(&quot;Clover failed to invoke instrumented lambda&quot;,e);}}};return (I)java.lang.reflect.Proxy.newProxyInstance(l.getClass().getClassLoader(),l.getClass().getInterfaces(),h);}static{com_atlassian_clover.CoverageRecorder _R=null;try{com_atlassian_clover.CloverVersionInfo.An_old_version_of_clover_is_on_your_compilation_classpath___Please_remove___Required_version_is___4_4_1();if(2019101123313948L!=com_atlassian_clover.CloverVersionInfo.getBuildStamp()){com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: The Clover version used in instrumentation does not match the runtime version. You need to run instrumented classes against the same version of Clover that you instrumented with.&quot;);com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: Instr=4.4.1#2019101123313948,Runtime=&quot;+com_atlassian_clover.CloverVersionInfo.getReleaseNum()+&quot;#&quot;+com_atlassian_clover.CloverVersionInfo.getBuildStamp());}R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getRecorder(&quot;\u002f\u006d\u0065\u0064\u0069\u0061\u002f\u0076\u0065\u0072\u0061\u0063\u0072\u0079\u0070\u0074\u0031\u002f\u0077\u006f\u0072\u006b\u0073\u0070\u0061\u0063\u0065\u002f\u0074\u006f\u0067\u0065\u0074\u0068\u0065\u0072\u0050\u006c\u0061\u0074\u0066\u006f\u0072\u006d\u002f\u006d\u006f\u0064\u0075\u006c\u0065\u0073\u002f\u0063\u006f\u0072\u0065\u002f\u0074\u0061\u0072\u0067\u0065\u0074\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002e\u0064\u0062&quot;,1667085705729L,8589935092L,433,profiles,new java.lang.String[]{&quot;clover.distributed.coverage&quot;,null});}catch(java.lang.SecurityException e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because it has insufficient security privileges. Please consult the Clover documentation on the security policy file changes required. (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.NoClassDefFoundError e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised. Are you sure you have Clover in the runtime classpath? (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.Throwable t){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because of an unexpected error. (&quot;+t.getClass()+&quot;:&quot;+t.getMessage()+&quot;)&quot;);}R=_R;}}public static final com_atlassian_clover.TestNameSniffer __CLR4_4_1_TEST_NAME_SNIFFER=com_atlassian_clover.TestNameSniffer.NULL_INSTANCE;</span>
+public class ImgSclrProcessor implements ImageProcessor {
 
     private static final long serialVersionUID = 12L;
-<span class="nc" id="L27">    private static final Logger LOGGER = new LogbackLogger(ImgSclrProcessor.class);</span>
+<span class="fc" id="L27">    private static final Logger LOGGER = new LogbackLogger(ImgSclrProcessor.class);</span>
 
     private static final long MULTIPLIER = 4L;
     private static final int DIVISOR = 100;
-<span class="nc" id="L31">    private BufferedImage image = null;</span>
-<span class="nc" id="L32">    private ImageMetadata metadata = null;</span>
-<span class="nc" id="L33">    private String fileName = null;</span>
-<span class="nc" id="L34">    private String fileExtension = null;</span>
-<span class="nc" id="L35">    private int height = 0;</span>
-<span class="nc" id="L36">    private int width = 0;</span>
+<span class="fc" id="L31">    private BufferedImage image = null;</span>
+<span class="fc" id="L32">    private ImageMetadata metadata = null;</span>
+<span class="fc" id="L33">    private String fileName = null;</span>
+<span class="fc" id="L34">    private String fileExtension = null;</span>
+<span class="fc" id="L35">    private int height = 0;</span>
+<span class="fc" id="L36">    private int width = 0;</span>
 
     /**
      * Constructor.
      */
-<span class="nc" id="L41">    public ImgSclrProcessor() {try{__CLR4_4_17k7kl9ujsb4t.R.inc(272);</span>
-<span class="nc" id="L42">        __CLR4_4_17k7kl9ujsb4t.R.inc(273);LOGGER.log(&quot;instance class&quot;, LogLevel.INFO);</span>
-<span class="nc" id="L43">    }finally{__CLR4_4_17k7kl9ujsb4t.R.flushNeeded();}}</span>
+<span class="fc" id="L41">    public ImgSclrProcessor() {</span>
+<span class="fc" id="L42">        LOGGER.log(&quot;instance class&quot;, LogLevel.INFO);</span>
+<span class="fc" id="L43">    }</span>
 
     @Override
-<span class="nc" id="L46">    public boolean loadImage(final BufferedImage image) {try{__CLR4_4_17k7kl9ujsb4t.R.inc(274);</span>
-<span class="nc" id="L47">        __CLR4_4_17k7kl9ujsb4t.R.inc(275);boolean success = false;</span>
-<span class="nc bnc" id="L48" title="All 10 branches missed.">        __CLR4_4_17k7kl9ujsb4t.R.inc(276);if ((((isImageSet())&amp;&amp;(__CLR4_4_17k7kl9ujsb4t.R.iget(277)!=0|true))||(__CLR4_4_17k7kl9ujsb4t.R.iget(278)==0&amp;false))) {{</span>
-<span class="nc" id="L49">            __CLR4_4_17k7kl9ujsb4t.R.inc(279);this.clearImage();</span>
+    public boolean loadImage(final BufferedImage image) {
+<span class="fc" id="L47">        boolean success = false;</span>
+<span class="fc bfc" id="L48" title="All 2 branches covered.">        if (isImageSet()) {</span>
+<span class="fc" id="L49">            this.clearImage();</span>
         }
-<span class="nc bnc" id="L51" title="All 10 branches missed.">        }__CLR4_4_17k7kl9ujsb4t.R.inc(280);if ((((image != null)&amp;&amp;(__CLR4_4_17k7kl9ujsb4t.R.iget(281)!=0|true))||(__CLR4_4_17k7kl9ujsb4t.R.iget(282)==0&amp;false))) {{</span>
-<span class="nc" id="L52">            __CLR4_4_17k7kl9ujsb4t.R.inc(283);this.image = image;</span>
-<span class="nc" id="L53">            __CLR4_4_17k7kl9ujsb4t.R.inc(284);this.height = image.getHeight();</span>
-<span class="nc" id="L54">            __CLR4_4_17k7kl9ujsb4t.R.inc(285);this.width = image.getWidth();</span>
-<span class="nc" id="L55">            __CLR4_4_17k7kl9ujsb4t.R.inc(286);success = true;</span>
+<span class="fc bfc" id="L51" title="All 2 branches covered.">        if (image != null) {</span>
+<span class="fc" id="L52">            this.image = image;</span>
+<span class="fc" id="L53">            this.height = image.getHeight();</span>
+<span class="fc" id="L54">            this.width = image.getWidth();</span>
+<span class="fc" id="L55">            success = true;</span>
         }
-<span class="nc" id="L57">        }__CLR4_4_17k7kl9ujsb4t.R.inc(287);return success;</span>
-<span class="nc" id="L58">    }finally{__CLR4_4_17k7kl9ujsb4t.R.flushNeeded();}}</span>
+<span class="fc" id="L57">        return success;</span>
+    }
 
     @Override
-<span class="nc" id="L61">    public boolean loadImage(final File imageFile) {try{__CLR4_4_17k7kl9ujsb4t.R.inc(288);</span>
-<span class="nc" id="L62">        __CLR4_4_17k7kl9ujsb4t.R.inc(289);boolean success = false;</span>
-<span class="nc bnc" id="L63" title="All 10 branches missed.">        __CLR4_4_17k7kl9ujsb4t.R.inc(290);if ((((isImageSet())&amp;&amp;(__CLR4_4_17k7kl9ujsb4t.R.iget(291)!=0|true))||(__CLR4_4_17k7kl9ujsb4t.R.iget(292)==0&amp;false))) {{</span>
-<span class="nc" id="L64">            __CLR4_4_17k7kl9ujsb4t.R.inc(293);this.clearImage();</span>
+    public boolean loadImage(final File imageFile) {
+<span class="fc" id="L62">        boolean success = false;</span>
+<span class="fc bfc" id="L63" title="All 2 branches covered.">        if (isImageSet()) {</span>
+<span class="fc" id="L64">            this.clearImage();</span>
         }
-<span class="nc" id="L66">        }__CLR4_4_17k7kl9ujsb4t.R.inc(294);try {</span>
-<span class="nc" id="L67">            __CLR4_4_17k7kl9ujsb4t.R.inc(295);this.image = Imaging.getBufferedImage(imageFile);</span>
-<span class="nc" id="L68">            __CLR4_4_17k7kl9ujsb4t.R.inc(296);this.metadata = Imaging.getMetadata(imageFile);</span>
-<span class="nc" id="L69">            __CLR4_4_17k7kl9ujsb4t.R.inc(297);this.fileName = imageFile.getName();</span>
-<span class="nc" id="L70">            __CLR4_4_17k7kl9ujsb4t.R.inc(298);this.height = image.getHeight();</span>
-<span class="nc" id="L71">            __CLR4_4_17k7kl9ujsb4t.R.inc(299);this.width = image.getWidth();</span>
-<span class="nc" id="L72">            __CLR4_4_17k7kl9ujsb4t.R.inc(300);LOGGER.log(&quot;Load Image: &quot; + this.fileName, LogLevel.DEBUG);</span>
-<span class="nc" id="L73">            __CLR4_4_17k7kl9ujsb4t.R.inc(301);ImageFormat format = Imaging.guessFormat(imageFile);</span>
-<span class="nc" id="L74">            __CLR4_4_17k7kl9ujsb4t.R.inc(302);this.fileExtension = format.getDefaultExtension();</span>
-<span class="nc" id="L75">            __CLR4_4_17k7kl9ujsb4t.R.inc(303);LOGGER.log(&quot;Extension: &quot; + this.fileExtension, LogLevel.DEBUG);</span>
-<span class="nc" id="L76">            __CLR4_4_17k7kl9ujsb4t.R.inc(304);success = true;</span>
-<span class="nc" id="L77">        } catch (Exception ex) {</span>
-<span class="nc" id="L78">            __CLR4_4_17k7kl9ujsb4t.R.inc(305);LOGGER.catchException(ex);</span>
-<span class="nc" id="L79">        }</span>
-<span class="nc" id="L80">        __CLR4_4_17k7kl9ujsb4t.R.inc(306);return success;</span>
-<span class="nc" id="L81">    }finally{__CLR4_4_17k7kl9ujsb4t.R.flushNeeded();}}</span>
+        try {
+<span class="fc" id="L67">            this.image = Imaging.getBufferedImage(imageFile);</span>
+<span class="fc" id="L68">            this.metadata = Imaging.getMetadata(imageFile);</span>
+<span class="fc" id="L69">            this.fileName = imageFile.getName();</span>
+<span class="fc" id="L70">            this.height = image.getHeight();</span>
+<span class="fc" id="L71">            this.width = image.getWidth();</span>
+<span class="fc" id="L72">            LOGGER.log(&quot;Load Image: &quot; + this.fileName, LogLevel.DEBUG);</span>
+<span class="fc" id="L73">            ImageFormat format = Imaging.guessFormat(imageFile);</span>
+<span class="fc" id="L74">            this.fileExtension = format.getDefaultExtension();</span>
+<span class="fc" id="L75">            LOGGER.log(&quot;Extension: &quot; + this.fileExtension, LogLevel.DEBUG);</span>
+<span class="fc" id="L76">            success = true;</span>
+<span class="fc" id="L77">        } catch (Exception ex) {</span>
+<span class="fc" id="L78">            LOGGER.catchException(ex);</span>
+<span class="fc" id="L79">        }</span>
+<span class="fc" id="L80">        return success;</span>
+    }
 
     @Override
     public boolean saveImage(final BufferedImage renderedImage, final File file,
-<span class="nc" id="L85">            final String format) throws MisconfigurationException {try{__CLR4_4_17k7kl9ujsb4t.R.inc(307);</span>
-<span class="nc" id="L86">        __CLR4_4_17k7kl9ujsb4t.R.inc(308);boolean success = false;</span>
-<span class="nc bnc" id="L87" title="All 10 branches missed.">        __CLR4_4_17k7kl9ujsb4t.R.inc(309);if ((((!isFormatAccepted(format))&amp;&amp;(__CLR4_4_17k7kl9ujsb4t.R.iget(310)!=0|true))||(__CLR4_4_17k7kl9ujsb4t.R.iget(311)==0&amp;false))) {{</span>
-<span class="nc" id="L88">            __CLR4_4_17k7kl9ujsb4t.R.inc(312);throw new MisconfigurationException(format + &quot; is not supported.&quot;);</span>
+            final String format) throws MisconfigurationException {
+<span class="fc" id="L86">        boolean success = false;</span>
+<span class="fc bfc" id="L87" title="All 2 branches covered.">        if (!isFormatAccepted(format)) {</span>
+<span class="fc" id="L88">            throw new MisconfigurationException(format + &quot; is not supported.&quot;);</span>
         }
-<span class="nc" id="L90">        }__CLR4_4_17k7kl9ujsb4t.R.inc(313);try {</span>
-<span class="nc bnc" id="L91" title="All 10 branches missed.">            __CLR4_4_17k7kl9ujsb4t.R.inc(314);if ((((format.equalsIgnoreCase(&quot;png&quot;))&amp;&amp;(__CLR4_4_17k7kl9ujsb4t.R.iget(315)!=0|true))||(__CLR4_4_17k7kl9ujsb4t.R.iget(316)==0&amp;false))) {{</span>
-<span class="nc" id="L92">                __CLR4_4_17k7kl9ujsb4t.R.inc(317);ImageIO.write(renderedImage, &quot;PNG&quot;, file);</span>
+        try {
+<span class="fc bfc" id="L91" title="All 2 branches covered.">            if (format.equalsIgnoreCase(&quot;png&quot;)) {</span>
+<span class="fc" id="L92">                ImageIO.write(renderedImage, &quot;PNG&quot;, file);</span>
             }
-<span class="nc bnc" id="L94" title="All 10 branches missed.">            }__CLR4_4_17k7kl9ujsb4t.R.inc(318);if ((((format.equalsIgnoreCase(&quot;gif&quot;))&amp;&amp;(__CLR4_4_17k7kl9ujsb4t.R.iget(319)!=0|true))||(__CLR4_4_17k7kl9ujsb4t.R.iget(320)==0&amp;false))) {{</span>
-<span class="nc" id="L95">                __CLR4_4_17k7kl9ujsb4t.R.inc(321);ImageIO.write(renderedImage, &quot;GIF&quot;, file);</span>
+<span class="fc bfc" id="L94" title="All 2 branches covered.">            if (format.equalsIgnoreCase(&quot;gif&quot;)) {</span>
+<span class="fc" id="L95">                ImageIO.write(renderedImage, &quot;GIF&quot;, file);</span>
             }
-<span class="nc bnc" id="L97" title="All 10 branches missed.">            }__CLR4_4_17k7kl9ujsb4t.R.inc(322);if ((((format.equalsIgnoreCase(&quot;jpg&quot;))&amp;&amp;(__CLR4_4_17k7kl9ujsb4t.R.iget(323)!=0|true))||(__CLR4_4_17k7kl9ujsb4t.R.iget(324)==0&amp;false))) {{</span>
-<span class="nc" id="L98">                __CLR4_4_17k7kl9ujsb4t.R.inc(325);int w = renderedImage.getWidth();</span>
-<span class="nc" id="L99">                __CLR4_4_17k7kl9ujsb4t.R.inc(326);int h = renderedImage.getHeight();</span>
-<span class="nc" id="L100">                __CLR4_4_17k7kl9ujsb4t.R.inc(327);BufferedImage newImage = new BufferedImage(w, h, BufferedImage.TYPE_INT_RGB);</span>
-<span class="nc" id="L101">                __CLR4_4_17k7kl9ujsb4t.R.inc(328);int[] rgb = renderedImage.getRGB(0, 0, w, h, null, 0, w);</span>
-<span class="nc" id="L102">                __CLR4_4_17k7kl9ujsb4t.R.inc(329);newImage.setRGB(0, 0, w, h, rgb, 0, w);</span>
-<span class="nc" id="L103">                __CLR4_4_17k7kl9ujsb4t.R.inc(330);ImageIO.write(newImage, &quot;JPG&quot;, file);</span>
+<span class="fc bfc" id="L97" title="All 2 branches covered.">            if (format.equalsIgnoreCase(&quot;jpg&quot;)) {</span>
+<span class="fc" id="L98">                int w = renderedImage.getWidth();</span>
+<span class="fc" id="L99">                int h = renderedImage.getHeight();</span>
+<span class="fc" id="L100">                BufferedImage newImage = new BufferedImage(w, h, BufferedImage.TYPE_INT_RGB);</span>
+<span class="fc" id="L101">                int[] rgb = renderedImage.getRGB(0, 0, w, h, null, 0, w);</span>
+<span class="fc" id="L102">                newImage.setRGB(0, 0, w, h, rgb, 0, w);</span>
+<span class="fc" id="L103">                ImageIO.write(newImage, &quot;JPG&quot;, file);</span>
             }
-<span class="nc" id="L105">            }__CLR4_4_17k7kl9ujsb4t.R.inc(331);success = true;</span>
-<span class="nc" id="L106">            __CLR4_4_17k7kl9ujsb4t.R.inc(332);String msg = &quot;Image &quot; + this.fileName + &quot; successful to: &quot;</span>
-<span class="nc" id="L107">                    + file.getPath() + &quot; saved.&quot;;</span>
-<span class="nc" id="L108">            __CLR4_4_17k7kl9ujsb4t.R.inc(333);LOGGER.log(msg, LogLevel.DEBUG);</span>
-<span class="nc" id="L109">        } catch (Exception ex) {</span>
-<span class="nc" id="L110">            __CLR4_4_17k7kl9ujsb4t.R.inc(334);LOGGER.catchException(ex);</span>
-<span class="nc" id="L111">        }</span>
-<span class="nc" id="L112">        __CLR4_4_17k7kl9ujsb4t.R.inc(335);return success;</span>
-<span class="nc" id="L113">    }finally{__CLR4_4_17k7kl9ujsb4t.R.flushNeeded();}}</span>
+<span class="fc" id="L105">            success = true;</span>
+<span class="fc" id="L106">            String msg = &quot;Image &quot; + this.fileName + &quot; successful to: &quot;</span>
+<span class="fc" id="L107">                    + file.getPath() + &quot; saved.&quot;;</span>
+<span class="fc" id="L108">            LOGGER.log(msg, LogLevel.DEBUG);</span>
+<span class="fc" id="L109">        } catch (Exception ex) {</span>
+<span class="fc" id="L110">            LOGGER.catchException(ex);</span>
+<span class="fc" id="L111">        }</span>
+<span class="fc" id="L112">        return success;</span>
+    }
 
     @Override
-<span class="nc" id="L116">    public long getImageSize(final BufferedImage image) {try{__CLR4_4_17k7kl9ujsb4t.R.inc(336);</span>
-<span class="nc" id="L117">        __CLR4_4_17k7kl9ujsb4t.R.inc(337);long size = 0;</span>
-<span class="nc bnc" id="L118" title="All 10 branches missed.">        __CLR4_4_17k7kl9ujsb4t.R.inc(338);if ((((image != null)&amp;&amp;(__CLR4_4_17k7kl9ujsb4t.R.iget(339)!=0|true))||(__CLR4_4_17k7kl9ujsb4t.R.iget(340)==0&amp;false))) {{</span>
-<span class="nc" id="L119">            __CLR4_4_17k7kl9ujsb4t.R.inc(341);DataBuffer dataBuffer = image.getData().getDataBuffer();</span>
-<span class="nc" id="L120">            __CLR4_4_17k7kl9ujsb4t.R.inc(342);size = ((long) dataBuffer.getSize()) * MULTIPLIER;</span>
+    public long getImageSize(final BufferedImage image) {
+<span class="fc" id="L117">        long size = 0;</span>
+<span class="fc bfc" id="L118" title="All 2 branches covered.">        if (image != null) {</span>
+<span class="fc" id="L119">            DataBuffer dataBuffer = image.getData().getDataBuffer();</span>
+<span class="fc" id="L120">            size = ((long) dataBuffer.getSize()) * MULTIPLIER;</span>
         }
-<span class="nc" id="L122">        }__CLR4_4_17k7kl9ujsb4t.R.inc(343);return size;</span>
-<span class="nc" id="L123">    }finally{__CLR4_4_17k7kl9ujsb4t.R.flushNeeded();}}</span>
+<span class="fc" id="L122">        return size;</span>
+    }
 
     @Override
-<span class="nc" id="L126">    public int getHeight() {try{__CLR4_4_17k7kl9ujsb4t.R.inc(344);</span>
-<span class="nc" id="L127">        __CLR4_4_17k7kl9ujsb4t.R.inc(345);return this.height;</span>
-<span class="nc" id="L128">    }finally{__CLR4_4_17k7kl9ujsb4t.R.flushNeeded();}}</span>
+    public int getHeight() {
+<span class="fc" id="L127">        return this.height;</span>
+    }
 
     @Override
-<span class="nc" id="L131">    public int getWidth() {try{__CLR4_4_17k7kl9ujsb4t.R.inc(346);</span>
-<span class="nc" id="L132">        __CLR4_4_17k7kl9ujsb4t.R.inc(347);return this.width;</span>
-<span class="nc" id="L133">    }finally{__CLR4_4_17k7kl9ujsb4t.R.flushNeeded();}}</span>
+    public int getWidth() {
+<span class="fc" id="L132">        return this.width;</span>
+    }
 
     @Override
-<span class="nc" id="L136">    public void clearImage() {try{__CLR4_4_17k7kl9ujsb4t.R.inc(348);</span>
-<span class="nc" id="L137">        __CLR4_4_17k7kl9ujsb4t.R.inc(349);this.image = null;</span>
-<span class="nc" id="L138">        __CLR4_4_17k7kl9ujsb4t.R.inc(350);this.metadata = null;</span>
-<span class="nc" id="L139">        __CLR4_4_17k7kl9ujsb4t.R.inc(351);this.fileName = null;</span>
-<span class="nc" id="L140">        __CLR4_4_17k7kl9ujsb4t.R.inc(352);this.fileExtension = null;</span>
-<span class="nc" id="L141">        __CLR4_4_17k7kl9ujsb4t.R.inc(353);this.height = 0;</span>
-<span class="nc" id="L142">        __CLR4_4_17k7kl9ujsb4t.R.inc(354);this.width = 0;</span>
-<span class="nc" id="L143">        __CLR4_4_17k7kl9ujsb4t.R.inc(355);LOGGER.log(&quot;Loaded image reset.&quot;, LogLevel.TRACE);</span>
-<span class="nc" id="L144">    }finally{__CLR4_4_17k7kl9ujsb4t.R.flushNeeded();}}</span>
+    public void clearImage() {
+<span class="fc" id="L137">        this.image = null;</span>
+<span class="fc" id="L138">        this.metadata = null;</span>
+<span class="fc" id="L139">        this.fileName = null;</span>
+<span class="fc" id="L140">        this.fileExtension = null;</span>
+<span class="fc" id="L141">        this.height = 0;</span>
+<span class="fc" id="L142">        this.width = 0;</span>
+<span class="fc" id="L143">        LOGGER.log(&quot;Loaded image reset.&quot;, LogLevel.TRACE);</span>
+<span class="fc" id="L144">    }</span>
 
     @Override
     public BufferedImage crop(final int x, final int y, final int height, final int width)
-<span class="nc" id="L148">            throws MisconfigurationException {try{__CLR4_4_17k7kl9ujsb4t.R.inc(356);</span>
-<span class="nc" id="L149">        __CLR4_4_17k7kl9ujsb4t.R.inc(357);BufferedImage renderedImg;</span>
-<span class="nc" id="L150">        __CLR4_4_17k7kl9ujsb4t.R.inc(358);try {</span>
-<span class="nc" id="L151">            __CLR4_4_17k7kl9ujsb4t.R.inc(359);renderedImg = Scalr.crop(this.image, x, y, width, height);</span>
+            throws MisconfigurationException {
+        BufferedImage renderedImg;
+        try {
+<span class="fc" id="L151">            renderedImg = Scalr.crop(this.image, x, y, width, height);</span>
 
-<span class="nc" id="L153">        } catch (Exception ex) {</span>
-<span class="nc" id="L154">            __CLR4_4_17k7kl9ujsb4t.R.inc(360);LOGGER.catchException(ex);</span>
-<span class="nc" id="L155">            __CLR4_4_17k7kl9ujsb4t.R.inc(361);throw new MisconfigurationException(ex.getMessage());</span>
-<span class="nc" id="L156">        }</span>
-<span class="nc" id="L157">        __CLR4_4_17k7kl9ujsb4t.R.inc(362);return renderedImg;</span>
-<span class="nc" id="L158">    }finally{__CLR4_4_17k7kl9ujsb4t.R.flushNeeded();}}</span>
-
-    @Override
-<span class="nc" id="L161">    public BufferedImage flipHorizontal() throws MisconfigurationException {try{__CLR4_4_17k7kl9ujsb4t.R.inc(363);</span>
-<span class="nc" id="L162">        __CLR4_4_17k7kl9ujsb4t.R.inc(364);BufferedImage renderdImg;</span>
-<span class="nc" id="L163">        __CLR4_4_17k7kl9ujsb4t.R.inc(365);try {</span>
-<span class="nc" id="L164">            __CLR4_4_17k7kl9ujsb4t.R.inc(366);renderdImg = Scalr.rotate(this.image, Scalr.Rotation.FLIP_HORZ);</span>
-<span class="nc" id="L165">        } catch (Exception ex) {</span>
-<span class="nc" id="L166">            __CLR4_4_17k7kl9ujsb4t.R.inc(367);LOGGER.catchException(ex);</span>
-<span class="nc" id="L167">            __CLR4_4_17k7kl9ujsb4t.R.inc(368);throw new MisconfigurationException(ex.getMessage());</span>
-<span class="nc" id="L168">        }</span>
-<span class="nc" id="L169">        __CLR4_4_17k7kl9ujsb4t.R.inc(369);return renderdImg;</span>
-<span class="nc" id="L170">    }finally{__CLR4_4_17k7kl9ujsb4t.R.flushNeeded();}}</span>
+<span class="fc" id="L153">        } catch (Exception ex) {</span>
+<span class="fc" id="L154">            LOGGER.catchException(ex);</span>
+<span class="fc" id="L155">            throw new MisconfigurationException(ex.getMessage());</span>
+<span class="fc" id="L156">        }</span>
+<span class="fc" id="L157">        return renderedImg;</span>
+    }
 
     @Override
-<span class="nc" id="L173">    public BufferedImage flipVertical() throws MisconfigurationException {try{__CLR4_4_17k7kl9ujsb4t.R.inc(370);</span>
-<span class="nc" id="L174">        __CLR4_4_17k7kl9ujsb4t.R.inc(371);BufferedImage renderdImg;</span>
-<span class="nc" id="L175">        __CLR4_4_17k7kl9ujsb4t.R.inc(372);try {</span>
-<span class="nc" id="L176">            __CLR4_4_17k7kl9ujsb4t.R.inc(373);renderdImg = Scalr.rotate(this.image, Scalr.Rotation.FLIP_VERT);</span>
-<span class="nc" id="L177">        } catch (Exception ex) {</span>
-<span class="nc" id="L178">            __CLR4_4_17k7kl9ujsb4t.R.inc(374);LOGGER.catchException(ex);</span>
-<span class="nc" id="L179">            __CLR4_4_17k7kl9ujsb4t.R.inc(375);throw new MisconfigurationException(ex.getMessage());</span>
-<span class="nc" id="L180">        }</span>
-<span class="nc" id="L181">        __CLR4_4_17k7kl9ujsb4t.R.inc(376);return renderdImg;</span>
-<span class="nc" id="L182">    }finally{__CLR4_4_17k7kl9ujsb4t.R.flushNeeded();}}</span>
+    public BufferedImage flipHorizontal() throws MisconfigurationException {
+        BufferedImage renderdImg;
+        try {
+<span class="fc" id="L164">            renderdImg = Scalr.rotate(this.image, Scalr.Rotation.FLIP_HORZ);</span>
+<span class="fc" id="L165">        } catch (Exception ex) {</span>
+<span class="fc" id="L166">            LOGGER.catchException(ex);</span>
+<span class="fc" id="L167">            throw new MisconfigurationException(ex.getMessage());</span>
+<span class="fc" id="L168">        }</span>
+<span class="fc" id="L169">        return renderdImg;</span>
+    }
 
     @Override
-<span class="nc" id="L185">    public BufferedImage getImage() {try{__CLR4_4_17k7kl9ujsb4t.R.inc(377);</span>
-<span class="nc" id="L186">        __CLR4_4_17k7kl9ujsb4t.R.inc(378);return this.image;</span>
-<span class="nc" id="L187">    }finally{__CLR4_4_17k7kl9ujsb4t.R.flushNeeded();}}</span>
+    public BufferedImage flipVertical() throws MisconfigurationException {
+        BufferedImage renderdImg;
+        try {
+<span class="fc" id="L176">            renderdImg = Scalr.rotate(this.image, Scalr.Rotation.FLIP_VERT);</span>
+<span class="fc" id="L177">        } catch (Exception ex) {</span>
+<span class="fc" id="L178">            LOGGER.catchException(ex);</span>
+<span class="fc" id="L179">            throw new MisconfigurationException(ex.getMessage());</span>
+<span class="fc" id="L180">        }</span>
+<span class="fc" id="L181">        return renderdImg;</span>
+    }
 
     @Override
-<span class="nc" id="L190">    public BufferedImage resize(final int percentage) throws MisconfigurationException {try{__CLR4_4_17k7kl9ujsb4t.R.inc(379);</span>
-<span class="nc" id="L191">        __CLR4_4_17k7kl9ujsb4t.R.inc(380);BufferedImage renderdImg;</span>
-<span class="nc bnc" id="L192" title="All 10 branches missed.">        __CLR4_4_17k7kl9ujsb4t.R.inc(381);if ((((percentage &lt; 1)&amp;&amp;(__CLR4_4_17k7kl9ujsb4t.R.iget(382)!=0|true))||(__CLR4_4_17k7kl9ujsb4t.R.iget(383)==0&amp;false))) {{</span>
-<span class="nc" id="L193">            __CLR4_4_17k7kl9ujsb4t.R.inc(384);throw new MisconfigurationException(</span>
+    public BufferedImage getImage() {
+<span class="fc" id="L186">        return this.image;</span>
+    }
+
+    @Override
+    public BufferedImage resize(final int percentage) throws MisconfigurationException {
+        BufferedImage renderdImg;
+<span class="fc bfc" id="L192" title="All 2 branches covered.">        if (percentage &lt; 1) {</span>
+<span class="fc" id="L193">            throw new MisconfigurationException(</span>
                     &quot;The size of the new Image have to have minimum 1%.&quot;);
-        } }else {{
-<span class="nc" id="L196">            __CLR4_4_17k7kl9ujsb4t.R.inc(385);try {</span>
-<span class="nc" id="L197">                __CLR4_4_17k7kl9ujsb4t.R.inc(386);int newHeight = (this.height * percentage) / DIVISOR;</span>
-<span class="nc" id="L198">                __CLR4_4_17k7kl9ujsb4t.R.inc(387);int newWidth = (this.width * percentage) / DIVISOR;</span>
-<span class="nc" id="L199">                __CLR4_4_17k7kl9ujsb4t.R.inc(388);String msg = &quot;Image &quot; + this.fileName + &quot; resize (&quot; + percentage + &quot;%)&quot;</span>
+        } else {
+            try {
+<span class="fc" id="L197">                int newHeight = (this.height * percentage) / DIVISOR;</span>
+<span class="fc" id="L198">                int newWidth = (this.width * percentage) / DIVISOR;</span>
+<span class="fc" id="L199">                String msg = &quot;Image &quot; + this.fileName + &quot; resize (&quot; + percentage + &quot;%)&quot;</span>
                         + &quot; to height:&quot; + newHeight
                         + &quot; width:&quot; + newWidth;
-<span class="nc" id="L202">                __CLR4_4_17k7kl9ujsb4t.R.inc(389);LOGGER.log(msg, LogLevel.DEBUG);</span>
+<span class="fc" id="L202">                LOGGER.log(msg, LogLevel.DEBUG);</span>
 
-<span class="nc" id="L204">                __CLR4_4_17k7kl9ujsb4t.R.inc(390);renderdImg = Scalr.resize(this.image, newWidth, newHeight);</span>
+<span class="fc" id="L204">                renderdImg = Scalr.resize(this.image, newWidth, newHeight);</span>
 
-<span class="nc" id="L206">            } catch (Exception ex) {</span>
-<span class="nc" id="L207">                __CLR4_4_17k7kl9ujsb4t.R.inc(391);LOGGER.catchException(ex);</span>
-<span class="nc" id="L208">                __CLR4_4_17k7kl9ujsb4t.R.inc(392);throw new MisconfigurationException(ex.getMessage());</span>
-<span class="nc" id="L209">            }</span>
+<span class="fc" id="L206">            } catch (Exception ex) {</span>
+<span class="fc" id="L207">                LOGGER.catchException(ex);</span>
+<span class="fc" id="L208">                throw new MisconfigurationException(ex.getMessage());</span>
+<span class="fc" id="L209">            }</span>
         }
-<span class="nc" id="L211">        }__CLR4_4_17k7kl9ujsb4t.R.inc(393);return renderdImg;</span>
-<span class="nc" id="L212">    }finally{__CLR4_4_17k7kl9ujsb4t.R.flushNeeded();}}</span>
+<span class="fc" id="L211">        return renderdImg;</span>
+    }
 
     @Override
-<span class="nc" id="L215">    public BufferedImage rotateRight() throws MisconfigurationException {try{__CLR4_4_17k7kl9ujsb4t.R.inc(394);</span>
-<span class="nc" id="L216">        __CLR4_4_17k7kl9ujsb4t.R.inc(395);BufferedImage renderedImg;</span>
-<span class="nc" id="L217">        __CLR4_4_17k7kl9ujsb4t.R.inc(396);try {</span>
-<span class="nc" id="L218">            __CLR4_4_17k7kl9ujsb4t.R.inc(397);renderedImg = Scalr.rotate(this.image, Scalr.Rotation.CW_90);</span>
-<span class="nc" id="L219">        } catch (Exception ex) {</span>
-<span class="nc" id="L220">            __CLR4_4_17k7kl9ujsb4t.R.inc(398);LOGGER.catchException(ex);</span>
-<span class="nc" id="L221">            __CLR4_4_17k7kl9ujsb4t.R.inc(399);throw new MisconfigurationException(ex.getMessage());</span>
-<span class="nc" id="L222">        }</span>
-<span class="nc" id="L223">        __CLR4_4_17k7kl9ujsb4t.R.inc(400);return renderedImg;</span>
-<span class="nc" id="L224">    }finally{__CLR4_4_17k7kl9ujsb4t.R.flushNeeded();}}</span>
+    public BufferedImage rotateRight() throws MisconfigurationException {
+        BufferedImage renderedImg;
+        try {
+<span class="fc" id="L218">            renderedImg = Scalr.rotate(this.image, Scalr.Rotation.CW_90);</span>
+<span class="fc" id="L219">        } catch (Exception ex) {</span>
+<span class="fc" id="L220">            LOGGER.catchException(ex);</span>
+<span class="fc" id="L221">            throw new MisconfigurationException(ex.getMessage());</span>
+<span class="fc" id="L222">        }</span>
+<span class="fc" id="L223">        return renderedImg;</span>
+    }
 
     @Override
-<span class="nc" id="L227">    public List&lt;ImageMetadataItem&gt; getMetaData() {try{__CLR4_4_17k7kl9ujsb4t.R.inc(401);</span>
-<span class="nc" id="L228">        __CLR4_4_17k7kl9ujsb4t.R.inc(402);List&lt;ImageMetadataItem&gt; collection = new ArrayList&lt;&gt;();</span>
-<span class="nc bnc" id="L229" title="All 10 branches missed.">        __CLR4_4_17k7kl9ujsb4t.R.inc(403);if ((((this.metadata != null)&amp;&amp;(__CLR4_4_17k7kl9ujsb4t.R.iget(404)!=0|true))||(__CLR4_4_17k7kl9ujsb4t.R.iget(405)==0&amp;false))) {{</span>
-<span class="nc" id="L230">            __CLR4_4_17k7kl9ujsb4t.R.inc(406);collection.addAll(metadata.getItems());</span>
+    public List&lt;ImageMetadataItem&gt; getMetaData() {
+<span class="fc" id="L228">        List&lt;ImageMetadataItem&gt; collection = new ArrayList&lt;&gt;();</span>
+<span class="fc bfc" id="L229" title="All 2 branches covered.">        if (this.metadata != null) {</span>
+<span class="fc" id="L230">            collection.addAll(metadata.getItems());</span>
         }
-<span class="nc" id="L232">        }__CLR4_4_17k7kl9ujsb4t.R.inc(407);return collection;</span>
-<span class="nc" id="L233">    }finally{__CLR4_4_17k7kl9ujsb4t.R.flushNeeded();}}</span>
+<span class="fc" id="L232">        return collection;</span>
+    }
 
     @Override
-<span class="nc" id="L236">    public String toString() {try{__CLR4_4_17k7kl9ujsb4t.R.inc(408);</span>
-<span class="nc" id="L237">        __CLR4_4_17k7kl9ujsb4t.R.inc(409);StringBuilder out = new StringBuilder();</span>
-<span class="nc" id="L238">        __CLR4_4_17k7kl9ujsb4t.R.inc(410);List&lt;ImageMetadataItem&gt; metaList = new ArrayList&lt;&gt;();</span>
-<span class="nc" id="L239">        __CLR4_4_17k7kl9ujsb4t.R.inc(411);metaList.addAll(getMetaData());</span>
+    public String toString() {
+<span class="fc" id="L237">        StringBuilder out = new StringBuilder();</span>
+<span class="fc" id="L238">        List&lt;ImageMetadataItem&gt; metaList = new ArrayList&lt;&gt;();</span>
+<span class="fc" id="L239">        metaList.addAll(getMetaData());</span>
 
-<span class="nc bnc" id="L241" title="All 10 branches missed.">        __CLR4_4_17k7kl9ujsb4t.R.inc(412);if ((((!metaList.isEmpty())&amp;&amp;(__CLR4_4_17k7kl9ujsb4t.R.iget(413)!=0|true))||(__CLR4_4_17k7kl9ujsb4t.R.iget(414)==0&amp;false))) {{</span>
-<span class="nc bnc" id="L242" title="All 2 branches missed.">            __CLR4_4_17k7kl9ujsb4t.R.inc(415);for (final ImageMetadataItem item : metaList) {{</span>
-<span class="nc" id="L243">                __CLR4_4_17k7kl9ujsb4t.R.inc(416);out.append(&quot;\n\t&quot; + item);</span>
-            }
-<span class="nc" id="L245">        }} }else {{</span>
-<span class="nc" id="L246">            __CLR4_4_17k7kl9ujsb4t.R.inc(417);out.append(&quot;No meta data from &quot; + fileName + &quot; extracted.&quot;);</span>
+<span class="fc bfc" id="L241" title="All 2 branches covered.">        if (!metaList.isEmpty()) {</span>
+<span class="fc bfc" id="L242" title="All 2 branches covered.">            for (final ImageMetadataItem item : metaList) {</span>
+<span class="fc" id="L243">                out.append(&quot;\n\t&quot; + item);</span>
+<span class="fc" id="L244">            }</span>
+        } else {
+<span class="fc" id="L246">            out.append(&quot;No meta data from &quot; + fileName + &quot; extracted.&quot;);</span>
         }
-<span class="nc" id="L248">        }__CLR4_4_17k7kl9ujsb4t.R.inc(418);return out.toString();</span>
-<span class="nc" id="L249">    }finally{__CLR4_4_17k7kl9ujsb4t.R.flushNeeded();}}</span>
+<span class="fc" id="L248">        return out.toString();</span>
+    }
 
     @Override //make private
-<span class="nc" id="L252">    public boolean isImageSet() {try{__CLR4_4_17k7kl9ujsb4t.R.inc(419);</span>
-<span class="nc" id="L253">        __CLR4_4_17k7kl9ujsb4t.R.inc(420);boolean success = false;</span>
-<span class="nc bnc" id="L254" title="All 10 branches missed.">        __CLR4_4_17k7kl9ujsb4t.R.inc(421);if ((((this.image != null)&amp;&amp;(__CLR4_4_17k7kl9ujsb4t.R.iget(422)!=0|true))||(__CLR4_4_17k7kl9ujsb4t.R.iget(423)==0&amp;false))) {{</span>
-<span class="nc" id="L255">            __CLR4_4_17k7kl9ujsb4t.R.inc(424);success = true;</span>
+    public boolean isImageSet() {
+<span class="fc" id="L253">        boolean success = false;</span>
+<span class="fc bfc" id="L254" title="All 2 branches covered.">        if (this.image != null) {</span>
+<span class="fc" id="L255">            success = true;</span>
         }
-<span class="nc" id="L257">        }__CLR4_4_17k7kl9ujsb4t.R.inc(425);return success;</span>
-<span class="nc" id="L258">    }finally{__CLR4_4_17k7kl9ujsb4t.R.flushNeeded();}}</span>
+<span class="fc" id="L257">        return success;</span>
+    }
 
-<span class="nc" id="L260">    private boolean isFormatAccepted(final String imageFormat) {try{__CLR4_4_17k7kl9ujsb4t.R.inc(426);</span>
-<span class="nc" id="L261">        __CLR4_4_17k7kl9ujsb4t.R.inc(427);boolean accept = false;</span>
-<span class="nc bnc" id="L262" title="All 2 branches missed.">        __CLR4_4_17k7kl9ujsb4t.R.inc(428);if ((((imageFormat.equalsIgnoreCase(&quot;jpg&quot;)</span>
-<span class="nc bnc" id="L263" title="All 2 branches missed.">                || imageFormat.equalsIgnoreCase(&quot;jpeg&quot;)</span>
-<span class="nc bnc" id="L264" title="All 2 branches missed.">                || imageFormat.equalsIgnoreCase(&quot;png&quot;)</span>
-<span class="nc bnc" id="L265" title="All 10 branches missed.">                || imageFormat.equalsIgnoreCase(&quot;gif&quot;))&amp;&amp;(__CLR4_4_17k7kl9ujsb4t.R.iget(429)!=0|true))||(__CLR4_4_17k7kl9ujsb4t.R.iget(430)==0&amp;false))) {{</span>
-<span class="nc" id="L266">            __CLR4_4_17k7kl9ujsb4t.R.inc(431);accept = true;</span>
+    private boolean isFormatAccepted(final String imageFormat) {
+<span class="fc" id="L261">        boolean accept = false;</span>
+<span class="fc bfc" id="L262" title="All 2 branches covered.">        if (imageFormat.equalsIgnoreCase(&quot;jpg&quot;)</span>
+<span class="fc bfc" id="L263" title="All 2 branches covered.">                || imageFormat.equalsIgnoreCase(&quot;jpeg&quot;)</span>
+<span class="fc bfc" id="L264" title="All 2 branches covered.">                || imageFormat.equalsIgnoreCase(&quot;png&quot;)</span>
+<span class="fc bfc" id="L265" title="All 2 branches covered.">                || imageFormat.equalsIgnoreCase(&quot;gif&quot;)) {</span>
+<span class="fc" id="L266">            accept = true;</span>
         }
-<span class="nc" id="L268">        }__CLR4_4_17k7kl9ujsb4t.R.inc(432);return accept;</span>
-<span class="nc" id="L269">    }finally{__CLR4_4_17k7kl9ujsb4t.R.flushNeeded();}}</span>
+<span class="fc" id="L268">        return accept;</span>
+    }
 }
 </pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>

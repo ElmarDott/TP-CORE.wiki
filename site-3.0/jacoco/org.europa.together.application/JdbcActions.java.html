@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>JdbcActions.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">CORE</a> &gt; <a href="index.source.html" class="el_package">org.europa.together.application</a> &gt; <span class="el_source">JdbcActions.java</span></div><h1>JdbcActions.java</h1><pre class="source lang-java linenums">/* $$ This file has been instrumented by Clover 4.4.1#2019101123313948 $$ */package org.europa.together.application;
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>JdbcActions.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">CORE</a> &gt; <a href="index.source.html" class="el_package">org.europa.together.application</a> &gt; <span class="el_source">JdbcActions.java</span></div><h1>JdbcActions.java</h1><pre class="source lang-java linenums">package org.europa.together.application;
 
 import java.beans.PropertyVetoException;
 import java.io.BufferedReader;
@@ -31,14 +31,14 @@ import org.springframework.stereotype.Repository;
  * Implementation of Database JDBC Actions.
  */
 @Repository
-<span class="nc bnc" id="L34" title="All 4 branches missed.">public class JdbcActions implements DatabaseActions {public static class __CLR4_4_1irirl9ujsb5y{public static com_atlassian_clover.CoverageRecorder R;public static com_atlassian_clover.CloverProfile[] profiles = { };@java.lang.SuppressWarnings(&quot;unchecked&quot;) public static &lt;I, T extends I&gt; I lambdaInc(final int i,final T l,final int si){java.lang.reflect.InvocationHandler h=new java.lang.reflect.InvocationHandler(){public java.lang.Object invoke(java.lang.Object p,java.lang.reflect.Method m,java.lang.Object[] a) throws Throwable{R.inc(i);R.inc(si);try{return m.invoke(l,a);}catch(java.lang.reflect.InvocationTargetException e){throw e.getCause()!=null?e.getCause():new RuntimeException(&quot;Clover failed to invoke instrumented lambda&quot;,e);}}};return (I)java.lang.reflect.Proxy.newProxyInstance(l.getClass().getClassLoader(),l.getClass().getInterfaces(),h);}static{com_atlassian_clover.CoverageRecorder _R=null;try{com_atlassian_clover.CloverVersionInfo.An_old_version_of_clover_is_on_your_compilation_classpath___Please_remove___Required_version_is___4_4_1();if(2019101123313948L!=com_atlassian_clover.CloverVersionInfo.getBuildStamp()){com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: The Clover version used in instrumentation does not match the runtime version. You need to run instrumented classes against the same version of Clover that you instrumented with.&quot;);com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: Instr=4.4.1#2019101123313948,Runtime=&quot;+com_atlassian_clover.CloverVersionInfo.getReleaseNum()+&quot;#&quot;+com_atlassian_clover.CloverVersionInfo.getBuildStamp());}R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getRecorder(&quot;\u002f\u006d\u0065\u0064\u0069\u0061\u002f\u0076\u0065\u0072\u0061\u0063\u0072\u0079\u0070\u0074\u0031\u002f\u0077\u006f\u0072\u006b\u0073\u0070\u0061\u0063\u0065\u002f\u0074\u006f\u0067\u0065\u0074\u0068\u0065\u0072\u0050\u006c\u0061\u0074\u0066\u006f\u0072\u006d\u002f\u006d\u006f\u0064\u0075\u006c\u0065\u0073\u002f\u0063\u006f\u0072\u0065\u002f\u0074\u0061\u0072\u0067\u0065\u0074\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002e\u0064\u0062&quot;,1667085705729L,8589935092L,775,profiles,new java.lang.String[]{&quot;clover.distributed.coverage&quot;,null});}catch(java.lang.SecurityException e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because it has insufficient security privileges. Please consult the Clover documentation on the security policy file changes required. (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.NoClassDefFoundError e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised. Are you sure you have Clover in the runtime classpath? (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.Throwable t){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because of an unexpected error. (&quot;+t.getClass()+&quot;:&quot;+t.getMessage()+&quot;)&quot;);}R=_R;}}public static final com_atlassian_clover.TestNameSniffer __CLR4_4_1_TEST_NAME_SNIFFER=com_atlassian_clover.TestNameSniffer.NULL_INSTANCE;</span>
+public class JdbcActions implements DatabaseActions {
 
     private static final long serialVersionUID = 8L;
-<span class="nc" id="L37">    private static final Logger LOGGER = new LogbackLogger(JdbcActions.class);</span>
+<span class="fc" id="L37">    private static final Logger LOGGER = new LogbackLogger(JdbcActions.class);</span>
 
-<span class="nc" id="L39">    private final String jdbcProperties = &quot;org/europa/together/configuration/jdbc.properties&quot;;</span>
-<span class="nc" id="L40">    private Connection jdbcConnection = null;</span>
-<span class="nc" id="L41">    private Statement statement = null;</span>
+<span class="fc" id="L39">    private final String jdbcProperties = &quot;org/europa/together/configuration/jdbc.properties&quot;;</span>
+<span class="fc" id="L40">    private Connection jdbcConnection = null;</span>
+<span class="fc" id="L41">    private Statement statement = null;</span>
     private DatabaseMetaData metadata;
     private String connectionUrl;
     private String driverClass;
@@ -48,146 +48,146 @@ import org.springframework.stereotype.Repository;
     /**
      * Constructor.
      */
-<span class="nc" id="L51">    public JdbcActions() {try{__CLR4_4_1irirl9ujsb5y.R.inc(675);</span>
-<span class="nc" id="L52">        __CLR4_4_1irirl9ujsb5y.R.inc(676);LOGGER.log(&quot;instance class&quot;, LogLevel.INFO);</span>
-<span class="nc" id="L53">    }finally{__CLR4_4_1irirl9ujsb5y.R.flushNeeded();}}</span>
+<span class="fc" id="L51">    public JdbcActions() {</span>
+<span class="fc" id="L52">        LOGGER.log(&quot;instance class&quot;, LogLevel.INFO);</span>
+<span class="fc" id="L53">    }</span>
 
     @Override
-<span class="nc" id="L56">    public boolean connect(final String propertyFile) {try{__CLR4_4_1irirl9ujsb5y.R.inc(677);</span>
-<span class="nc" id="L57">        __CLR4_4_1irirl9ujsb5y.R.inc(678);boolean connected = true;</span>
-<span class="nc" id="L58">        __CLR4_4_1irirl9ujsb5y.R.inc(679);try {</span>
-<span class="nc" id="L59">            __CLR4_4_1irirl9ujsb5y.R.inc(680);fetchProperties(propertyFile);</span>
-<span class="nc" id="L60">            __CLR4_4_1irirl9ujsb5y.R.inc(681);establishPooledConnection();</span>
-<span class="nc" id="L61">        } catch (Exception ex) {</span>
-<span class="nc" id="L62">            __CLR4_4_1irirl9ujsb5y.R.inc(682);connected = false;</span>
-<span class="nc" id="L63">            __CLR4_4_1irirl9ujsb5y.R.inc(683);LOGGER.log(&quot;Connection failed!&quot;, LogLevel.WARN);</span>
-<span class="nc" id="L64">            __CLR4_4_1irirl9ujsb5y.R.inc(684);LOGGER.catchException(ex);</span>
-<span class="nc" id="L65">        }</span>
-<span class="nc" id="L66">        __CLR4_4_1irirl9ujsb5y.R.inc(685);return connected;</span>
-<span class="nc" id="L67">    }finally{__CLR4_4_1irirl9ujsb5y.R.flushNeeded();}}</span>
+    public boolean connect(final String propertyFile) {
+<span class="fc" id="L57">        boolean connected = true;</span>
+        try {
+<span class="fc" id="L59">            fetchProperties(propertyFile);</span>
+<span class="fc" id="L60">            establishPooledConnection();</span>
+<span class="fc" id="L61">        } catch (Exception ex) {</span>
+<span class="fc" id="L62">            connected = false;</span>
+<span class="fc" id="L63">            LOGGER.log(&quot;Connection failed!&quot;, LogLevel.WARN);</span>
+<span class="fc" id="L64">            LOGGER.catchException(ex);</span>
+<span class="fc" id="L65">        }</span>
+<span class="fc" id="L66">        return connected;</span>
+    }
 
     @Override
-<span class="nc" id="L70">    public boolean executeSqlFromClasspath(final String sqlFile) {try{__CLR4_4_1irirl9ujsb5y.R.inc(686);</span>
-<span class="nc" id="L71">        __CLR4_4_1irirl9ujsb5y.R.inc(687);boolean success = true;</span>
-<span class="nc" id="L72">        __CLR4_4_1irirl9ujsb5y.R.inc(688);BufferedReader reader = null;</span>
-<span class="nc" id="L73">        __CLR4_4_1irirl9ujsb5y.R.inc(689);StringBuilder sql = new StringBuilder();</span>
-<span class="nc" id="L74">        __CLR4_4_1irirl9ujsb5y.R.inc(690);ApplicationContext context = new ClassPathXmlApplicationContext();</span>
-<span class="nc" id="L75">        __CLR4_4_1irirl9ujsb5y.R.inc(691);try {</span>
-<span class="nc" id="L76">            __CLR4_4_1irirl9ujsb5y.R.inc(692);reader = new BufferedReader(</span>
+    public boolean executeSqlFromClasspath(final String sqlFile) {
+<span class="fc" id="L71">        boolean success = true;</span>
+<span class="fc" id="L72">        BufferedReader reader = null;</span>
+<span class="fc" id="L73">        StringBuilder sql = new StringBuilder();</span>
+<span class="fc" id="L74">        ApplicationContext context = new ClassPathXmlApplicationContext();</span>
+        try {
+<span class="fc" id="L76">            reader = new BufferedReader(</span>
                     new InputStreamReader(
-<span class="nc" id="L78">                            context.getResource(sqlFile).getInputStream(), &quot;UTF8&quot;)</span>
+<span class="fc" id="L78">                            context.getResource(sqlFile).getInputStream(), &quot;UTF8&quot;)</span>
             );
-<span class="nc" id="L80">            __CLR4_4_1irirl9ujsb5y.R.inc(693);String line;</span>
-<span class="nc bnc" id="L81" title="All 2 branches missed.">            __CLR4_4_1irirl9ujsb5y.R.inc(694);while ((line = reader.readLine()) != null) {{</span>
-<span class="nc bnc" id="L82" title="All 10 branches missed.">                __CLR4_4_1irirl9ujsb5y.R.inc(697);if ((((!line.startsWith(&quot;--&quot;))&amp;&amp;(__CLR4_4_1irirl9ujsb5y.R.iget(698)!=0|true))||(__CLR4_4_1irirl9ujsb5y.R.iget(699)==0&amp;false))) {{</span>
-<span class="nc" id="L83">                    __CLR4_4_1irirl9ujsb5y.R.inc(700);sql.append(line);</span>
+            String line;
+<span class="fc bfc" id="L81" title="All 2 branches covered.">            while ((line = reader.readLine()) != null) {</span>
+<span class="fc bfc" id="L82" title="All 2 branches covered.">                if (!line.startsWith(&quot;--&quot;)) {</span>
+<span class="fc" id="L83">                    sql.append(line);</span>
                 }
-            }}
-<span class="nc" id="L86">            }__CLR4_4_1irirl9ujsb5y.R.inc(701);this.executeQuery(sql.toString());</span>
-<span class="nc" id="L87">            __CLR4_4_1irirl9ujsb5y.R.inc(702);reader.close();</span>
-<span class="nc" id="L88">        } catch (Exception ex) {</span>
-<span class="nc" id="L89">            __CLR4_4_1irirl9ujsb5y.R.inc(703);success = false;</span>
-<span class="nc" id="L90">            __CLR4_4_1irirl9ujsb5y.R.inc(704);LOGGER.catchException(ex);</span>
-<span class="nc" id="L91">        }</span>
-<span class="nc" id="L92">        __CLR4_4_1irirl9ujsb5y.R.inc(705);LOGGER.log(&quot;File (&quot; + sqlFile + &quot;): &quot; + sql.toString(), LogLevel.DEBUG);</span>
-<span class="nc" id="L93">        __CLR4_4_1irirl9ujsb5y.R.inc(706);return success;</span>
-<span class="nc" id="L94">    }finally{__CLR4_4_1irirl9ujsb5y.R.flushNeeded();}}</span>
+            }
+<span class="fc" id="L86">            this.executeQuery(sql.toString());</span>
+<span class="fc" id="L87">            reader.close();</span>
+<span class="fc" id="L88">        } catch (Exception ex) {</span>
+<span class="fc" id="L89">            success = false;</span>
+<span class="fc" id="L90">            LOGGER.catchException(ex);</span>
+<span class="fc" id="L91">        }</span>
+<span class="fc" id="L92">        LOGGER.log(&quot;File (&quot; + sqlFile + &quot;): &quot; + sql.toString(), LogLevel.DEBUG);</span>
+<span class="fc" id="L93">        return success;</span>
+    }
 
     @Override
     public ResultSet executeQuery(final String sql)
-<span class="nc" id="L98">            throws SQLException {try{__CLR4_4_1irirl9ujsb5y.R.inc(707);</span>
-<span class="nc" id="L99">        __CLR4_4_1irirl9ujsb5y.R.inc(708);ResultSet resultSet = null;</span>
-<span class="nc bnc" id="L100" title="All 10 branches missed.">        __CLR4_4_1irirl9ujsb5y.R.inc(709);if ((((jdbcConnection != null)&amp;&amp;(__CLR4_4_1irirl9ujsb5y.R.iget(710)!=0|true))||(__CLR4_4_1irirl9ujsb5y.R.iget(711)==0&amp;false))) {{</span>
-<span class="nc" id="L101">            __CLR4_4_1irirl9ujsb5y.R.inc(712);statement = jdbcConnection.createStatement();</span>
-<span class="nc" id="L102">            __CLR4_4_1irirl9ujsb5y.R.inc(713);statement.execute(sql);</span>
-<span class="nc" id="L103">            __CLR4_4_1irirl9ujsb5y.R.inc(714);resultSet = statement.getResultSet();</span>
-        } }else {{
-<span class="nc" id="L105">            __CLR4_4_1irirl9ujsb5y.R.inc(715);LOGGER.log(&quot;No JDBC Connection established.&quot;, LogLevel.ERROR);</span>
+            throws SQLException {
+<span class="fc" id="L99">        ResultSet resultSet = null;</span>
+<span class="fc bfc" id="L100" title="All 2 branches covered.">        if (jdbcConnection != null) {</span>
+<span class="fc" id="L101">            statement = jdbcConnection.createStatement();</span>
+<span class="fc" id="L102">            statement.execute(sql);</span>
+<span class="fc" id="L103">            resultSet = statement.getResultSet();</span>
+        } else {
+<span class="fc" id="L105">            LOGGER.log(&quot;No JDBC Connection established.&quot;, LogLevel.ERROR);</span>
         }
-<span class="nc" id="L107">        }__CLR4_4_1irirl9ujsb5y.R.inc(716);return resultSet;</span>
-<span class="nc" id="L108">    }finally{__CLR4_4_1irirl9ujsb5y.R.flushNeeded();}}</span>
+<span class="fc" id="L107">        return resultSet;</span>
+    }
 
     @Override
     public int countResultSets(final ResultSet results)
-<span class="nc" id="L112">            throws SQLException {try{__CLR4_4_1irirl9ujsb5y.R.inc(717);</span>
-<span class="nc" id="L113">        __CLR4_4_1irirl9ujsb5y.R.inc(718);int count = 0;</span>
-<span class="nc bnc" id="L114" title="All 10 branches missed.">        __CLR4_4_1irirl9ujsb5y.R.inc(719);while ((((results.next())&amp;&amp;(__CLR4_4_1irirl9ujsb5y.R.iget(720)!=0|true))||(__CLR4_4_1irirl9ujsb5y.R.iget(721)==0&amp;false))) {{</span>
-<span class="nc" id="L115">            __CLR4_4_1irirl9ujsb5y.R.inc(722);count++;</span>
+            throws SQLException {
+<span class="fc" id="L113">        int count = 0;</span>
+<span class="fc bfc" id="L114" title="All 2 branches covered.">        while (results.next()) {</span>
+<span class="fc" id="L115">            count++;</span>
         }
-<span class="nc" id="L117">        }__CLR4_4_1irirl9ujsb5y.R.inc(723);return count;</span>
-<span class="nc" id="L118">    }finally{__CLR4_4_1irirl9ujsb5y.R.flushNeeded();}}</span>
+<span class="fc" id="L117">        return count;</span>
+    }
 
     @Override
     public JdbcConnection getJdbcMetaData()
-<span class="nc" id="L122">            throws SQLException {try{__CLR4_4_1irirl9ujsb5y.R.inc(724);</span>
-<span class="nc" id="L123">        __CLR4_4_1irirl9ujsb5y.R.inc(725);Map&lt;String, String&gt; properties = new HashMap&lt;&gt;();</span>
-<span class="nc" id="L124">        __CLR4_4_1irirl9ujsb5y.R.inc(726);metadata = jdbcConnection.getMetaData();</span>
-<span class="nc" id="L125">        __CLR4_4_1irirl9ujsb5y.R.inc(727);String url = metadata.getURL();</span>
-<span class="nc" id="L126">        __CLR4_4_1irirl9ujsb5y.R.inc(728);properties.put(&quot;metaJdbcVersion&quot;,</span>
-<span class="nc" id="L127">                metadata.getJDBCMajorVersion() + &quot;.&quot; + metadata.getJDBCMinorVersion());</span>
-<span class="nc" id="L128">        __CLR4_4_1irirl9ujsb5y.R.inc(729);properties.put(&quot;metaJdbcDriverName&quot;,</span>
-<span class="nc" id="L129">                metadata.getDriverName());</span>
-<span class="nc" id="L130">        __CLR4_4_1irirl9ujsb5y.R.inc(730);properties.put(&quot;metaJdbcDriverVersion&quot;,</span>
-<span class="nc" id="L131">                metadata.getDriverVersion());</span>
-<span class="nc" id="L132">        __CLR4_4_1irirl9ujsb5y.R.inc(731);properties.put(&quot;metaDbmsName&quot;,</span>
-<span class="nc" id="L133">                metadata.getDatabaseProductName());</span>
-<span class="nc" id="L134">        __CLR4_4_1irirl9ujsb5y.R.inc(732);properties.put(&quot;metaDbmsVersion&quot;,</span>
-<span class="nc" id="L135">                metadata.getDatabaseProductVersion());</span>
-<span class="nc" id="L136">        __CLR4_4_1irirl9ujsb5y.R.inc(733);properties.put(&quot;metaUser&quot;,</span>
-<span class="nc" id="L137">                metadata.getUserName());</span>
-<span class="nc" id="L138">        __CLR4_4_1irirl9ujsb5y.R.inc(734);properties.put(&quot;metaCatalog&quot;,</span>
-<span class="nc" id="L139">                metadata.getConnection().getCatalog());</span>
-<span class="nc" id="L140">        __CLR4_4_1irirl9ujsb5y.R.inc(735);properties.put(&quot;metaUrl&quot;, url);</span>
-<span class="nc" id="L141">        __CLR4_4_1irirl9ujsb5y.R.inc(736);String[] result = grabIpAndPort(url).split(&quot;:&quot;);</span>
-<span class="nc" id="L142">        __CLR4_4_1irirl9ujsb5y.R.inc(737);String ip = result[0];</span>
-<span class="nc" id="L143">        __CLR4_4_1irirl9ujsb5y.R.inc(738);String port = result[1];</span>
-<span class="nc" id="L144">        __CLR4_4_1irirl9ujsb5y.R.inc(739);properties.put(&quot;metaIP&quot;, ip);</span>
-<span class="nc" id="L145">        __CLR4_4_1irirl9ujsb5y.R.inc(740);properties.put(&quot;metaPort&quot;, port);</span>
-<span class="nc" id="L146">        __CLR4_4_1irirl9ujsb5y.R.inc(741);return new JdbcConnection(properties);</span>
-<span class="nc" id="L147">    }finally{__CLR4_4_1irirl9ujsb5y.R.flushNeeded();}}</span>
+            throws SQLException {
+<span class="fc" id="L123">        Map&lt;String, String&gt; properties = new HashMap&lt;&gt;();</span>
+<span class="fc" id="L124">        metadata = jdbcConnection.getMetaData();</span>
+<span class="fc" id="L125">        String url = metadata.getURL();</span>
+<span class="fc" id="L126">        properties.put(&quot;metaJdbcVersion&quot;,</span>
+<span class="fc" id="L127">                metadata.getJDBCMajorVersion() + &quot;.&quot; + metadata.getJDBCMinorVersion());</span>
+<span class="fc" id="L128">        properties.put(&quot;metaJdbcDriverName&quot;,</span>
+<span class="fc" id="L129">                metadata.getDriverName());</span>
+<span class="fc" id="L130">        properties.put(&quot;metaJdbcDriverVersion&quot;,</span>
+<span class="fc" id="L131">                metadata.getDriverVersion());</span>
+<span class="fc" id="L132">        properties.put(&quot;metaDbmsName&quot;,</span>
+<span class="fc" id="L133">                metadata.getDatabaseProductName());</span>
+<span class="fc" id="L134">        properties.put(&quot;metaDbmsVersion&quot;,</span>
+<span class="fc" id="L135">                metadata.getDatabaseProductVersion());</span>
+<span class="fc" id="L136">        properties.put(&quot;metaUser&quot;,</span>
+<span class="fc" id="L137">                metadata.getUserName());</span>
+<span class="fc" id="L138">        properties.put(&quot;metaCatalog&quot;,</span>
+<span class="fc" id="L139">                metadata.getConnection().getCatalog());</span>
+<span class="fc" id="L140">        properties.put(&quot;metaUrl&quot;, url);</span>
+<span class="fc" id="L141">        String[] result = grabIpAndPort(url).split(&quot;:&quot;);</span>
+<span class="fc" id="L142">        String ip = result[0];</span>
+<span class="fc" id="L143">        String port = result[1];</span>
+<span class="fc" id="L144">        properties.put(&quot;metaIP&quot;, ip);</span>
+<span class="fc" id="L145">        properties.put(&quot;metaPort&quot;, port);</span>
+<span class="fc" id="L146">        return new JdbcConnection(properties);</span>
+    }
 
     //  ----------------------------------------------------------------------------
-<span class="nc" id="L150">    private String grabIpAndPort(final String connectionUrl) {try{__CLR4_4_1irirl9ujsb5y.R.inc(742);</span>
-<span class="nc" id="L151">        __CLR4_4_1irirl9ujsb5y.R.inc(743);LOGGER.log(&quot;Grab IP4 Adress an Port from connection string.&quot;, LogLevel.DEBUG);</span>
-<span class="nc" id="L152">        __CLR4_4_1irirl9ujsb5y.R.inc(744);Pattern pattern = Pattern.compile(Validator.IP4_ADDRESS);</span>
-<span class="nc" id="L153">        __CLR4_4_1irirl9ujsb5y.R.inc(745);Matcher matcher = pattern.matcher(connectionUrl);</span>
-<span class="nc" id="L154">        __CLR4_4_1irirl9ujsb5y.R.inc(746);LOGGER.log(&quot;RegEx match found: &quot; + matcher.find()</span>
-<span class="nc" id="L155">                + &quot; GroupCount: &quot; + matcher.groupCount(), LogLevel.DEBUG);</span>
-<span class="nc" id="L156">        __CLR4_4_1irirl9ujsb5y.R.inc(747);String result = matcher.group(0);</span>
-<span class="nc" id="L157">        __CLR4_4_1irirl9ujsb5y.R.inc(748);LOGGER.log(&quot;Result: &quot; + result + &quot; - Search: &quot; + connectionUrl, LogLevel.DEBUG);</span>
-<span class="nc" id="L158">        __CLR4_4_1irirl9ujsb5y.R.inc(749);return result;</span>
-<span class="nc" id="L159">    }finally{__CLR4_4_1irirl9ujsb5y.R.flushNeeded();}}</span>
+    private String grabIpAndPort(final String connectionUrl) {
+<span class="fc" id="L151">        LOGGER.log(&quot;Grab IP4 Adress an Port from connection string.&quot;, LogLevel.DEBUG);</span>
+<span class="fc" id="L152">        Pattern pattern = Pattern.compile(Validator.IP4_ADDRESS);</span>
+<span class="fc" id="L153">        Matcher matcher = pattern.matcher(connectionUrl);</span>
+<span class="fc" id="L154">        LOGGER.log(&quot;RegEx match found: &quot; + matcher.find()</span>
+<span class="fc" id="L155">                + &quot; GroupCount: &quot; + matcher.groupCount(), LogLevel.DEBUG);</span>
+<span class="fc" id="L156">        String result = matcher.group(0);</span>
+<span class="fc" id="L157">        LOGGER.log(&quot;Result: &quot; + result + &quot; - Search: &quot; + connectionUrl, LogLevel.DEBUG);</span>
+<span class="fc" id="L158">        return result;</span>
+    }
 
     private void establishPooledConnection()
-<span class="nc" id="L162">            throws TimeOutException, ClassNotFoundException, PropertyVetoException, SQLException {try{__CLR4_4_1irirl9ujsb5y.R.inc(750);</span>
-<span class="nc" id="L163">        __CLR4_4_1irirl9ujsb5y.R.inc(751);LOGGER.log(&quot;Try to establish connection.&quot;, LogLevel.DEBUG);</span>
-<span class="nc" id="L164">        __CLR4_4_1irirl9ujsb5y.R.inc(752);Class.forName(driverClass);</span>
-<span class="nc" id="L165">        __CLR4_4_1irirl9ujsb5y.R.inc(753);BasicDataSource cpds = new BasicDataSource();</span>
-<span class="nc" id="L166">        __CLR4_4_1irirl9ujsb5y.R.inc(754);cpds.setDriverClassName(driverClass);</span>
-<span class="nc" id="L167">        __CLR4_4_1irirl9ujsb5y.R.inc(755);cpds.setUrl(connectionUrl);</span>
-<span class="nc" id="L168">        __CLR4_4_1irirl9ujsb5y.R.inc(756);cpds.setUsername(user);</span>
-<span class="nc" id="L169">        __CLR4_4_1irirl9ujsb5y.R.inc(757);cpds.setPassword(pwd);</span>
-<span class="nc" id="L170">        __CLR4_4_1irirl9ujsb5y.R.inc(758);this.jdbcConnection = cpds.getConnection();</span>
-<span class="nc" id="L171">    }finally{__CLR4_4_1irirl9ujsb5y.R.flushNeeded();}}</span>
+            throws TimeOutException, ClassNotFoundException, PropertyVetoException, SQLException {
+<span class="fc" id="L163">        LOGGER.log(&quot;Try to establish connection.&quot;, LogLevel.DEBUG);</span>
+<span class="fc" id="L164">        Class.forName(driverClass);</span>
+<span class="fc" id="L165">        BasicDataSource cpds = new BasicDataSource();</span>
+<span class="fc" id="L166">        cpds.setDriverClassName(driverClass);</span>
+<span class="fc" id="L167">        cpds.setUrl(connectionUrl);</span>
+<span class="fc" id="L168">        cpds.setUsername(user);</span>
+<span class="fc" id="L169">        cpds.setPassword(pwd);</span>
+<span class="fc" id="L170">        this.jdbcConnection = cpds.getConnection();</span>
+<span class="fc" id="L171">    }</span>
 
-<span class="nc" id="L173">    private void fetchProperties(final String propertyFile) throws IOException {try{__CLR4_4_1irirl9ujsb5y.R.inc(759);</span>
-<span class="nc" id="L174">        __CLR4_4_1irirl9ujsb5y.R.inc(760);String properties = propertyFile;</span>
-<span class="nc" id="L175">        __CLR4_4_1irirl9ujsb5y.R.inc(761);PropertyReader reader = new PropertyFileReader();</span>
-<span class="nc bnc" id="L176" title="All 12 branches missed.">        __CLR4_4_1irirl9ujsb5y.R.inc(762);if ((((StringUtils.isEmpty(properties) || propertyFile.equals(&quot;test&quot;))&amp;&amp;(__CLR4_4_1irirl9ujsb5y.R.iget(763)!=0|true))||(__CLR4_4_1irirl9ujsb5y.R.iget(764)==0&amp;false))) {{</span>
-<span class="nc" id="L177">            __CLR4_4_1irirl9ujsb5y.R.inc(765);LOGGER.log(&quot;Append (test) properties: &quot; + jdbcProperties, LogLevel.DEBUG);</span>
-<span class="nc" id="L178">            __CLR4_4_1irirl9ujsb5y.R.inc(766);reader.appendPropertiesFromClasspath(jdbcProperties);</span>
-        } }else {{
-<span class="nc" id="L180">            __CLR4_4_1irirl9ujsb5y.R.inc(767);LOGGER.log(&quot;Append properties from: &quot; + propertyFile, LogLevel.DEBUG);</span>
-<span class="nc" id="L181">            __CLR4_4_1irirl9ujsb5y.R.inc(768);reader.appendPropertiesFromFile(propertyFile);</span>
+    private void fetchProperties(final String propertyFile) throws IOException {
+<span class="fc" id="L174">        String properties = propertyFile;</span>
+<span class="fc" id="L175">        PropertyReader reader = new PropertyFileReader();</span>
+<span class="fc bfc" id="L176" title="All 4 branches covered.">        if (StringUtils.isEmpty(properties) || propertyFile.equals(&quot;test&quot;)) {</span>
+<span class="fc" id="L177">            LOGGER.log(&quot;Append (test) properties: &quot; + jdbcProperties, LogLevel.DEBUG);</span>
+<span class="fc" id="L178">            reader.appendPropertiesFromClasspath(jdbcProperties);</span>
+        } else {
+<span class="fc" id="L180">            LOGGER.log(&quot;Append properties from: &quot; + propertyFile, LogLevel.DEBUG);</span>
+<span class="fc" id="L181">            reader.appendPropertiesFromFile(propertyFile);</span>
         }
-<span class="nc" id="L183">        }__CLR4_4_1irirl9ujsb5y.R.inc(769);try {</span>
-<span class="nc" id="L184">            __CLR4_4_1irirl9ujsb5y.R.inc(770);this.driverClass = reader.getPropertyAsString(&quot;jdbc.driverClassName&quot;);</span>
-<span class="nc" id="L185">            __CLR4_4_1irirl9ujsb5y.R.inc(771);this.user = reader.getPropertyAsString(&quot;jdbc.user&quot;);</span>
-<span class="nc" id="L186">            __CLR4_4_1irirl9ujsb5y.R.inc(772);this.pwd = reader.getPropertyAsString(&quot;jdbc.password&quot;);</span>
-<span class="nc" id="L187">            __CLR4_4_1irirl9ujsb5y.R.inc(773);this.connectionUrl = reader.getPropertyAsString(&quot;jdbc.url&quot;);</span>
-<span class="nc" id="L188">        } catch (MisconfigurationException ex) {</span>
-<span class="nc" id="L189">            __CLR4_4_1irirl9ujsb5y.R.inc(774);LOGGER.catchException(ex);</span>
-<span class="nc" id="L190">        }</span>
-<span class="nc" id="L191">    }finally{__CLR4_4_1irirl9ujsb5y.R.flushNeeded();}}</span>
+        try {
+<span class="fc" id="L184">            this.driverClass = reader.getPropertyAsString(&quot;jdbc.driverClassName&quot;);</span>
+<span class="fc" id="L185">            this.user = reader.getPropertyAsString(&quot;jdbc.user&quot;);</span>
+<span class="fc" id="L186">            this.pwd = reader.getPropertyAsString(&quot;jdbc.password&quot;);</span>
+<span class="fc" id="L187">            this.connectionUrl = reader.getPropertyAsString(&quot;jdbc.url&quot;);</span>
+<span class="fc" id="L188">        } catch (MisconfigurationException ex) {</span>
+<span class="fc" id="L189">            LOGGER.catchException(ex);</span>
+<span class="fc" id="L190">        }</span>
+<span class="fc" id="L191">    }</span>
 }
 </pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>

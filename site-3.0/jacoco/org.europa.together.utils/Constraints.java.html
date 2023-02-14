@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>Constraints.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">CORE</a> &gt; <a href="index.source.html" class="el_package">org.europa.together.utils</a> &gt; <span class="el_source">Constraints.java</span></div><h1>Constraints.java</h1><pre class="source lang-java linenums">/* $$ This file has been instrumented by Clover 4.4.1#2019101123313948 $$ */package org.europa.together.utils;
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>Constraints.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">CORE</a> &gt; <a href="index.source.html" class="el_package">org.europa.together.utils</a> &gt; <span class="el_source">Constraints.java</span></div><h1>Constraints.java</h1><pre class="source lang-java linenums">package org.europa.together.utils;
 
 import java.nio.file.Paths;
 import java.util.TimeZone;
@@ -10,29 +10,29 @@ import org.europa.together.business.PropertyReader;
 /**
  * Constraints for the package CORE.
  */
-<span class="nc bnc" id="L13" title="All 4 branches missed.">public final class Constraints {public static class __CLR4_4_11oz1ozl9ujsbbf{public static com_atlassian_clover.CoverageRecorder R;public static com_atlassian_clover.CloverProfile[] profiles = { };@java.lang.SuppressWarnings(&quot;unchecked&quot;) public static &lt;I, T extends I&gt; I lambdaInc(final int i,final T l,final int si){java.lang.reflect.InvocationHandler h=new java.lang.reflect.InvocationHandler(){public java.lang.Object invoke(java.lang.Object p,java.lang.reflect.Method m,java.lang.Object[] a) throws Throwable{R.inc(i);R.inc(si);try{return m.invoke(l,a);}catch(java.lang.reflect.InvocationTargetException e){throw e.getCause()!=null?e.getCause():new RuntimeException(&quot;Clover failed to invoke instrumented lambda&quot;,e);}}};return (I)java.lang.reflect.Proxy.newProxyInstance(l.getClass().getClassLoader(),l.getClass().getInterfaces(),h);}static{com_atlassian_clover.CoverageRecorder _R=null;try{com_atlassian_clover.CloverVersionInfo.An_old_version_of_clover_is_on_your_compilation_classpath___Please_remove___Required_version_is___4_4_1();if(2019101123313948L!=com_atlassian_clover.CloverVersionInfo.getBuildStamp()){com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: The Clover version used in instrumentation does not match the runtime version. You need to run instrumented classes against the same version of Clover that you instrumented with.&quot;);com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: Instr=4.4.1#2019101123313948,Runtime=&quot;+com_atlassian_clover.CloverVersionInfo.getReleaseNum()+&quot;#&quot;+com_atlassian_clover.CloverVersionInfo.getBuildStamp());}R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getRecorder(&quot;\u002f\u006d\u0065\u0064\u0069\u0061\u002f\u0076\u0065\u0072\u0061\u0063\u0072\u0079\u0070\u0074\u0031\u002f\u0077\u006f\u0072\u006b\u0073\u0070\u0061\u0063\u0065\u002f\u0074\u006f\u0067\u0065\u0074\u0068\u0065\u0072\u0050\u006c\u0061\u0074\u0066\u006f\u0072\u006d\u002f\u006d\u006f\u0064\u0075\u006c\u0065\u0073\u002f\u0063\u006f\u0072\u0065\u002f\u0074\u0061\u0072\u0067\u0065\u0074\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002e\u0064\u0062&quot;,1667085705729L,8589935092L,2207,profiles,new java.lang.String[]{&quot;clover.distributed.coverage&quot;,null});}catch(java.lang.SecurityException e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because it has insufficient security privileges. Please consult the Clover documentation on the security policy file changes required. (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.NoClassDefFoundError e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised. Are you sure you have Clover in the runtime classpath? (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.Throwable t){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because of an unexpected error. (&quot;+t.getClass()+&quot;:&quot;+t.getMessage()+&quot;)&quot;);}R=_R;}}public static final com_atlassian_clover.TestNameSniffer __CLR4_4_1_TEST_NAME_SNIFFER=com_atlassian_clover.TestNameSniffer.NULL_INSTANCE;</span>
+public final class Constraints {
 
-<span class="nc" id="L15">    private static final Logger LOGGER = new LogbackLogger(Constraints.class);</span>
+<span class="fc" id="L15">    private static final Logger LOGGER = new LogbackLogger(Constraints.class);</span>
     private static final String FILE
             = &quot;org/europa/together/configuration/module.properties&quot;;
 
     /**
      * Constructor.
      */
-<span class="nc" id="L22">    private Constraints() {try{__CLR4_4_11oz1ozl9ujsbbf.R.inc(2195);</span>
-<span class="nc" id="L23">        __CLR4_4_11oz1ozl9ujsbbf.R.inc(2196);throw new UnsupportedOperationException();</span>
-<span class="nc" id="L24">    }finally{__CLR4_4_11oz1ozl9ujsbbf.R.flushNeeded();}}</span>
+<span class="fc" id="L22">    private Constraints() {</span>
+<span class="fc" id="L23">        throw new UnsupportedOperationException();</span>
+    }
 
     /**
      * Name of the module (artifact), also used for ConfigurationDAO.
      */
-<span class="nc" id="L29">    public static final String MODULE_NAME = getAppInfo(&quot;module&quot;);</span>
+<span class="fc" id="L29">    public static final String MODULE_NAME = getAppInfo(&quot;module&quot;);</span>
 
     /**
      * Version of the module (artifact). This Version is autogenerated by the
      * Maven POM file version entry.
      */
-<span class="nc" id="L35">    public static final String MODULE_VERSION = getAppInfo(&quot;version&quot;);</span>
+<span class="fc" id="L35">    public static final String MODULE_VERSION = getAppInfo(&quot;version&quot;);</span>
 
     /**
      * The Software License of the artifact.
@@ -42,28 +42,28 @@ import org.europa.together.business.PropertyReader;
     /**
      * A short description of the module.
      */
-<span class="nc" id="L45">    public static final String MODULE_DESCRIPTION = getAppInfo(&quot;description&quot;);</span>
+<span class="fc" id="L45">    public static final String MODULE_DESCRIPTION = getAppInfo(&quot;description&quot;);</span>
 
     /* ###################################################################### */
     /**
      * The default timezone is used by the artifact.
      */
-<span class="nc" id="L51">    public static final TimeZone SYSTEM_DEFAULT_TIMEZONE = TimeZone.getTimeZone(&quot;UTC&quot;);</span>
+<span class="fc" id="L51">    public static final TimeZone SYSTEM_DEFAULT_TIMEZONE = TimeZone.getTimeZone(&quot;UTC&quot;);</span>
 
     /**
      * Detect the Operating System (OS) where the application is running.
      */
-<span class="nc" id="L56">    public static final String SYSTEM_OS = System.getProperty(&quot;os.name&quot;);</span>
+<span class="fc" id="L56">    public static final String SYSTEM_OS = System.getProperty(&quot;os.name&quot;);</span>
 
     /**
      * Detect the home directory of the user in the OS.
      */
-<span class="nc" id="L61">    public static final String SYSTEM_USER_HOME_DIR = System.getProperty(&quot;user.home&quot;);</span>
+<span class="fc" id="L61">    public static final String SYSTEM_USER_HOME_DIR = System.getProperty(&quot;user.home&quot;);</span>
 
     /**
      * Detect the directory where the application is running.
      */
-<span class="nc" id="L66">    public static final String SYSTEM_APP_DIR = Paths.get(&quot;&quot;).toAbsolutePath().toString();</span>
+<span class="fc" id="L66">    public static final String SYSTEM_APP_DIR = Paths.get(&quot;&quot;).toAbsolutePath().toString();</span>
 
     /**
      * Magic constant.
@@ -96,8 +96,8 @@ import org.europa.together.business.PropertyReader;
      *
      * @return Constraints as String
      */
-<span class="nc" id="L99">    public static String printConstraintInfo() {try{__CLR4_4_11oz1ozl9ujsbbf.R.inc(2197);</span>
-<span class="nc" id="L100">        __CLR4_4_11oz1ozl9ujsbbf.R.inc(2198);return &quot;CORE Constraints DEBUG Info.&quot;</span>
+    public static String printConstraintInfo() {
+<span class="fc" id="L100">        return &quot;CORE Constraints DEBUG Info.&quot;</span>
                 + &quot;\n\t Module Name: &quot; + MODULE_NAME
                 + &quot;\n\t Module Version: &quot; + MODULE_VERSION
                 + &quot;\n\t Module Description: &quot; + MODULE_DESCRIPTION
@@ -110,19 +110,19 @@ import org.europa.together.business.PropertyReader;
                 + &quot;\n\t BYTE 4096: &quot; + INT_4096
                 + &quot;\n\t HEX 255: &quot; + HEX_255
                 + &quot;\n\t HEX 256: &quot; + HEX_256;
-<span class="nc" id="L113">    }finally{__CLR4_4_11oz1ozl9ujsbbf.R.flushNeeded();}}</span>
+    }
 
     /* ###################################################################### */
-<span class="nc" id="L116">    private static String getAppInfo(final String propertyName) {try{__CLR4_4_11oz1ozl9ujsbbf.R.inc(2199);</span>
-<span class="nc" id="L117">        __CLR4_4_11oz1ozl9ujsbbf.R.inc(2200);PropertyReader propertyReader = new PropertyFileReader();</span>
-<span class="nc" id="L118">        __CLR4_4_11oz1ozl9ujsbbf.R.inc(2201);String value = &quot;&quot;;</span>
-<span class="nc" id="L119">        __CLR4_4_11oz1ozl9ujsbbf.R.inc(2202);try {</span>
-<span class="nc" id="L120">            __CLR4_4_11oz1ozl9ujsbbf.R.inc(2203);propertyReader.appendPropertiesFromClasspath(FILE);</span>
-<span class="nc" id="L121">            __CLR4_4_11oz1ozl9ujsbbf.R.inc(2204);value = propertyReader.getPropertyAsString(propertyName);</span>
+    private static String getAppInfo(final String propertyName) {
+<span class="fc" id="L117">        PropertyReader propertyReader = new PropertyFileReader();</span>
+<span class="fc" id="L118">        String value = &quot;&quot;;</span>
+        try {
+<span class="fc" id="L120">            propertyReader.appendPropertiesFromClasspath(FILE);</span>
+<span class="fc" id="L121">            value = propertyReader.getPropertyAsString(propertyName);</span>
 <span class="nc" id="L122">        } catch (Exception ex) {</span>
-<span class="nc" id="L123">            __CLR4_4_11oz1ozl9ujsbbf.R.inc(2205);LOGGER.catchException(ex);</span>
-<span class="nc" id="L124">        }</span>
-<span class="nc" id="L125">        __CLR4_4_11oz1ozl9ujsbbf.R.inc(2206);return value;</span>
-<span class="nc" id="L126">    }finally{__CLR4_4_11oz1ozl9ujsbbf.R.flushNeeded();}}</span>
+<span class="nc" id="L123">            LOGGER.catchException(ex);</span>
+<span class="fc" id="L124">        }</span>
+<span class="fc" id="L125">        return value;</span>
+    }
 }
 </pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>

@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: org.europa.together.application.ConfigurationHbmDAOTest
 -------------------------------------------------------------------------------
-Tests run: 32, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.51 s - in org.europa.together.application.ConfigurationHbmDAOTest
+Tests run: 32, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.333 s - in org.europa.together.application.ConfigurationHbmDAOTest

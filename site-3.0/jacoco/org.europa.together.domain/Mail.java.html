@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>Mail.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">CORE</a> &gt; <a href="index.source.html" class="el_package">org.europa.together.domain</a> &gt; <span class="el_source">Mail.java</span></div><h1>Mail.java</h1><pre class="source lang-java linenums">/* $$ This file has been instrumented by Clover 4.4.1#2019101123313948 $$ */package org.europa.together.domain;
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>Mail.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">CORE</a> &gt; <a href="index.source.html" class="el_package">org.europa.together.domain</a> &gt; <span class="el_source">Mail.java</span></div><h1>Mail.java</h1><pre class="source lang-java linenums">package org.europa.together.domain;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -12,9 +12,9 @@ import org.europa.together.utils.Validator;
 /**
  * Compose E-Mail.
  */
-<span class="nc bnc" id="L15" title="All 4 branches missed.">public class Mail {public static class __CLR4_4_11fi1fil9ujsbai{public static com_atlassian_clover.CoverageRecorder R;public static com_atlassian_clover.CloverProfile[] profiles = { };@java.lang.SuppressWarnings(&quot;unchecked&quot;) public static &lt;I, T extends I&gt; I lambdaInc(final int i,final T l,final int si){java.lang.reflect.InvocationHandler h=new java.lang.reflect.InvocationHandler(){public java.lang.Object invoke(java.lang.Object p,java.lang.reflect.Method m,java.lang.Object[] a) throws Throwable{R.inc(i);R.inc(si);try{return m.invoke(l,a);}catch(java.lang.reflect.InvocationTargetException e){throw e.getCause()!=null?e.getCause():new RuntimeException(&quot;Clover failed to invoke instrumented lambda&quot;,e);}}};return (I)java.lang.reflect.Proxy.newProxyInstance(l.getClass().getClassLoader(),l.getClass().getInterfaces(),h);}static{com_atlassian_clover.CoverageRecorder _R=null;try{com_atlassian_clover.CloverVersionInfo.An_old_version_of_clover_is_on_your_compilation_classpath___Please_remove___Required_version_is___4_4_1();if(2019101123313948L!=com_atlassian_clover.CloverVersionInfo.getBuildStamp()){com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: The Clover version used in instrumentation does not match the runtime version. You need to run instrumented classes against the same version of Clover that you instrumented with.&quot;);com_atlassian_clover.Clover.l(&quot;[CLOVER] WARNING: Instr=4.4.1#2019101123313948,Runtime=&quot;+com_atlassian_clover.CloverVersionInfo.getReleaseNum()+&quot;#&quot;+com_atlassian_clover.CloverVersionInfo.getBuildStamp());}R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getNullRecorder();_R=com_atlassian_clover.Clover.getRecorder(&quot;\u002f\u006d\u0065\u0064\u0069\u0061\u002f\u0076\u0065\u0072\u0061\u0063\u0072\u0079\u0070\u0074\u0031\u002f\u0077\u006f\u0072\u006b\u0073\u0070\u0061\u0063\u0065\u002f\u0074\u006f\u0067\u0065\u0074\u0068\u0065\u0072\u0050\u006c\u0061\u0074\u0066\u006f\u0072\u006d\u002f\u006d\u006f\u0064\u0075\u006c\u0065\u0073\u002f\u0063\u006f\u0072\u0065\u002f\u0074\u0061\u0072\u0067\u0065\u0074\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002f\u0063\u006c\u006f\u0076\u0065\u0072\u002e\u0064\u0062&quot;,1667085705729L,8589935092L,1929,profiles,new java.lang.String[]{&quot;clover.distributed.coverage&quot;,null});}catch(java.lang.SecurityException e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because it has insufficient security privileges. Please consult the Clover documentation on the security policy file changes required. (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.NoClassDefFoundError e){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised. Are you sure you have Clover in the runtime classpath? (&quot;+e.getClass()+&quot;:&quot;+e.getMessage()+&quot;)&quot;);}catch(java.lang.Throwable t){java.lang.System.err.println(&quot;[CLOVER] FATAL ERROR: Clover could not be initialised because of an unexpected error. (&quot;+t.getClass()+&quot;:&quot;+t.getMessage()+&quot;)&quot;);}R=_R;}}public static final com_atlassian_clover.TestNameSniffer __CLR4_4_1_TEST_NAME_SNIFFER=com_atlassian_clover.TestNameSniffer.NULL_INSTANCE;</span>
+public class Mail {
 
-<span class="nc" id="L17">    private static final Logger LOGGER = new LogbackLogger(Mail.class);</span>
+<span class="fc" id="L17">    private static final Logger LOGGER = new LogbackLogger(Mail.class);</span>
 
     private String subject;
     private String message;
@@ -23,12 +23,12 @@ import org.europa.together.utils.Validator;
     private List&lt;FileDataSource&gt; attachmentList;
     private List&lt;InternetAddress&gt; recipientList;
 
-<span class="nc" id="L26">    public Mail() {try{__CLR4_4_11fi1fil9ujsbai.R.inc(1854);</span>
-<span class="nc" id="L27">        __CLR4_4_11fi1fil9ujsbai.R.inc(1855);mimeType = &quot;plain&quot;;</span>
-<span class="nc" id="L28">        __CLR4_4_11fi1fil9ujsbai.R.inc(1856);attachmentSize = -1;</span>
-<span class="nc" id="L29">        __CLR4_4_11fi1fil9ujsbai.R.inc(1857);attachmentList = new ArrayList&lt;&gt;();</span>
-<span class="nc" id="L30">        __CLR4_4_11fi1fil9ujsbai.R.inc(1858);recipientList = new ArrayList&lt;&gt;();</span>
-<span class="nc" id="L31">    }finally{__CLR4_4_11fi1fil9ujsbai.R.flushNeeded();}}</span>
+<span class="fc" id="L26">    public Mail() {</span>
+<span class="fc" id="L27">        mimeType = &quot;plain&quot;;</span>
+<span class="fc" id="L28">        attachmentSize = -1;</span>
+<span class="fc" id="L29">        attachmentList = new ArrayList&lt;&gt;();</span>
+<span class="fc" id="L30">        recipientList = new ArrayList&lt;&gt;();</span>
+<span class="fc" id="L31">    }</span>
 
     /**
      * Add recipients from a List of Strings (E-Mail Address).
@@ -37,31 +37,31 @@ import org.europa.together.utils.Validator;
      * @throws jakarta.mail.internet.AddressException
      */
     public void addRecipientList(final List&lt;String&gt; recipients)
-<span class="nc" id="L40">            throws AddressException {try{__CLR4_4_11fi1fil9ujsbai.R.inc(1859);</span>
-<span class="nc bnc" id="L41" title="All 2 branches missed.">        __CLR4_4_11fi1fil9ujsbai.R.inc(1860);for (String recipient : recipients) {{</span>
-<span class="nc" id="L42">            __CLR4_4_11fi1fil9ujsbai.R.inc(1861);addRecipent(recipient);</span>
-        }
-<span class="nc" id="L44">    }}finally{__CLR4_4_11fi1fil9ujsbai.R.flushNeeded();}}</span>
+            throws AddressException {
+<span class="fc bfc" id="L41" title="All 2 branches covered.">        for (String recipient : recipients) {</span>
+<span class="fc" id="L42">            addRecipent(recipient);</span>
+<span class="fc" id="L43">        }</span>
+<span class="fc" id="L44">    }</span>
 
     /**
      * Add attachments from a list of Strings (resource path).
      *
      * @param attachments as List
      */
-<span class="nc" id="L51">    public void addAttachmentList(final List&lt;String&gt; attachments) {try{__CLR4_4_11fi1fil9ujsbai.R.inc(1862);</span>
-<span class="nc bnc" id="L52" title="All 2 branches missed.">        __CLR4_4_11fi1fil9ujsbai.R.inc(1863);for (String attachment : attachments) {{</span>
-<span class="nc" id="L53">            __CLR4_4_11fi1fil9ujsbai.R.inc(1864);addAttachment(attachment);</span>
-        }
-<span class="nc" id="L55">    }}finally{__CLR4_4_11fi1fil9ujsbai.R.flushNeeded();}}</span>
+    public void addAttachmentList(final List&lt;String&gt; attachments) {
+<span class="fc bfc" id="L52" title="All 2 branches covered.">        for (String attachment : attachments) {</span>
+<span class="fc" id="L53">            addAttachment(attachment);</span>
+<span class="fc" id="L54">        }</span>
+<span class="fc" id="L55">    }</span>
 
     /**
      * Return the whole list of attachments - FileDataSource.
      *
      * @return attachments as List
      */
-<span class="nc" id="L62">    public List&lt;FileDataSource&gt; getAttachmentList() {try{__CLR4_4_11fi1fil9ujsbai.R.inc(1865);</span>
-<span class="nc" id="L63">        __CLR4_4_11fi1fil9ujsbai.R.inc(1866);return List.copyOf(attachmentList);</span>
-<span class="nc" id="L64">    }finally{__CLR4_4_11fi1fil9ujsbai.R.flushNeeded();}}</span>
+    public List&lt;FileDataSource&gt; getAttachmentList() {
+<span class="fc" id="L63">        return List.copyOf(attachmentList);</span>
+    }
 
     /**
      * Add an attachment to the attachment list. The file size of attachments
@@ -71,45 +71,45 @@ import org.europa.together.utils.Validator;
      * @param resource as String
      * @return true on success
      */
-<span class="nc" id="L74">    public boolean addAttachment(final String resource) {try{__CLR4_4_11fi1fil9ujsbai.R.inc(1867);</span>
-<span class="nc" id="L75">        __CLR4_4_11fi1fil9ujsbai.R.inc(1868);boolean success = false;</span>
-<span class="nc" id="L76">        __CLR4_4_11fi1fil9ujsbai.R.inc(1869);FileDataSource file = new FileDataSource(resource);</span>
-<span class="nc bnc" id="L77" title="All 10 branches missed.">        __CLR4_4_11fi1fil9ujsbai.R.inc(1870);if ((((file.getFile().exists())&amp;&amp;(__CLR4_4_11fi1fil9ujsbai.R.iget(1871)!=0|true))||(__CLR4_4_11fi1fil9ujsbai.R.iget(1872)==0&amp;false))) {{</span>
-<span class="nc" id="L78">            __CLR4_4_11fi1fil9ujsbai.R.inc(1873);long size = file.getFile().length();</span>
-<span class="nc bnc" id="L79" title="All 10 branches missed.">            __CLR4_4_11fi1fil9ujsbai.R.inc(1874);if ((((size &gt; 0)&amp;&amp;(__CLR4_4_11fi1fil9ujsbai.R.iget(1875)!=0|true))||(__CLR4_4_11fi1fil9ujsbai.R.iget(1876)==0&amp;false))) {{</span>
-<span class="nc bnc" id="L80" title="All 12 branches missed.">                __CLR4_4_11fi1fil9ujsbai.R.inc(1877);if ((((attachmentSize &gt;= size || attachmentSize == -1)&amp;&amp;(__CLR4_4_11fi1fil9ujsbai.R.iget(1878)!=0|true))||(__CLR4_4_11fi1fil9ujsbai.R.iget(1879)==0&amp;false))) {{</span>
-<span class="nc" id="L81">                    __CLR4_4_11fi1fil9ujsbai.R.inc(1880);attachmentList.add(file);</span>
-<span class="nc" id="L82">                    __CLR4_4_11fi1fil9ujsbai.R.inc(1881);success = true;</span>
-<span class="nc" id="L83">                    __CLR4_4_11fi1fil9ujsbai.R.inc(1882);LOGGER.log(file.getName() + &quot; added. (&quot; + size + &quot;) bytes&quot;, LogLevel.DEBUG);</span>
-                } }else {{
-<span class="nc" id="L85">                    __CLR4_4_11fi1fil9ujsbai.R.inc(1883);long difference = size - attachmentSize;</span>
-<span class="nc" id="L86">                    __CLR4_4_11fi1fil9ujsbai.R.inc(1884);LOGGER.log(&quot;Filesize is &quot; + difference + &quot; bigger than allowed.&quot;,</span>
+    public boolean addAttachment(final String resource) {
+<span class="fc" id="L75">        boolean success = false;</span>
+<span class="fc" id="L76">        FileDataSource file = new FileDataSource(resource);</span>
+<span class="fc bfc" id="L77" title="All 2 branches covered.">        if (file.getFile().exists()) {</span>
+<span class="fc" id="L78">            long size = file.getFile().length();</span>
+<span class="fc bfc" id="L79" title="All 2 branches covered.">            if (size &gt; 0) {</span>
+<span class="fc bfc" id="L80" title="All 4 branches covered.">                if (attachmentSize &gt;= size || attachmentSize == -1) {</span>
+<span class="fc" id="L81">                    attachmentList.add(file);</span>
+<span class="fc" id="L82">                    success = true;</span>
+<span class="fc" id="L83">                    LOGGER.log(file.getName() + &quot; added. (&quot; + size + &quot;) bytes&quot;, LogLevel.DEBUG);</span>
+                } else {
+<span class="fc" id="L85">                    long difference = size - attachmentSize;</span>
+<span class="fc" id="L86">                    LOGGER.log(&quot;Filesize is &quot; + difference + &quot; bigger than allowed.&quot;,</span>
                             LogLevel.WARN);
-<span class="nc" id="L88">                }</span>
-            }} }else {{
-<span class="nc" id="L90">                __CLR4_4_11fi1fil9ujsbai.R.inc(1885);LOGGER.log(&quot;File is empty.&quot;, LogLevel.WARN);</span>
+<span class="fc" id="L88">                }</span>
+            } else {
+<span class="fc" id="L90">                LOGGER.log(&quot;File is empty.&quot;, LogLevel.WARN);</span>
             }
-<span class="nc" id="L92">        }} }else {{</span>
-<span class="nc" id="L93">            __CLR4_4_11fi1fil9ujsbai.R.inc(1886);LOGGER.log(&quot;File &quot; + resource + &quot; don't exist.&quot;, LogLevel.ERROR);</span>
+<span class="fc" id="L92">        } else {</span>
+<span class="fc" id="L93">            LOGGER.log(&quot;File &quot; + resource + &quot; don't exist.&quot;, LogLevel.ERROR);</span>
         }
-<span class="nc" id="L95">        }__CLR4_4_11fi1fil9ujsbai.R.inc(1887);return success;</span>
-<span class="nc" id="L96">    }finally{__CLR4_4_11fi1fil9ujsbai.R.flushNeeded();}}</span>
+<span class="fc" id="L95">        return success;</span>
+    }
 
     /**
      * Reset the attachment list.
      */
-<span class="nc" id="L101">    public void clearAttachments() {try{__CLR4_4_11fi1fil9ujsbai.R.inc(1888);</span>
-<span class="nc" id="L102">        __CLR4_4_11fi1fil9ujsbai.R.inc(1889);attachmentList.clear();</span>
-<span class="nc" id="L103">    }finally{__CLR4_4_11fi1fil9ujsbai.R.flushNeeded();}}</span>
+    public void clearAttachments() {
+<span class="fc" id="L102">        attachmentList.clear();</span>
+<span class="fc" id="L103">    }</span>
 
     /**
      * Get the whole list of recipients - InternetAdress.
      *
      * @return recipients as List
      */
-<span class="nc" id="L110">    public List&lt;InternetAddress&gt; getRecipentList() {try{__CLR4_4_11fi1fil9ujsbai.R.inc(1890);</span>
-<span class="nc" id="L111">        __CLR4_4_11fi1fil9ujsbai.R.inc(1891);return List.copyOf(recipientList);</span>
-<span class="nc" id="L112">    }finally{__CLR4_4_11fi1fil9ujsbai.R.flushNeeded();}}</span>
+    public List&lt;InternetAddress&gt; getRecipentList() {
+<span class="fc" id="L111">        return List.copyOf(recipientList);</span>
+    }
 
     /**
      * Add an recipient to the recipient l.The implementation check if the
@@ -122,56 +122,56 @@ import org.europa.together.utils.Validator;
      * @throws jakarta.mail.internet.AddressException
      */
     public boolean addRecipent(final String recipient)
-<span class="nc" id="L125">            throws AddressException {try{__CLR4_4_11fi1fil9ujsbai.R.inc(1892);</span>
-<span class="nc" id="L126">        __CLR4_4_11fi1fil9ujsbai.R.inc(1893);boolean success = false;</span>
-<span class="nc" id="L127">        __CLR4_4_11fi1fil9ujsbai.R.inc(1894);InternetAddress mailAdress;</span>
-<span class="nc bnc" id="L128" title="All 10 branches missed.">        __CLR4_4_11fi1fil9ujsbai.R.inc(1895);if ((((!Validator.validate(recipient, Validator.E_MAIL_ADDRESS))&amp;&amp;(__CLR4_4_11fi1fil9ujsbai.R.iget(1896)!=0|true))||(__CLR4_4_11fi1fil9ujsbai.R.iget(1897)==0&amp;false))) {{</span>
-<span class="nc" id="L129">            __CLR4_4_11fi1fil9ujsbai.R.inc(1898);throw new AddressException(&quot;[&quot; + recipient + &quot;] is not a valid email Adress.&quot;);</span>
+            throws AddressException {
+<span class="fc" id="L126">        boolean success = false;</span>
+        InternetAddress mailAdress;
+<span class="fc bfc" id="L128" title="All 2 branches covered.">        if (!Validator.validate(recipient, Validator.E_MAIL_ADDRESS)) {</span>
+<span class="fc" id="L129">            throw new AddressException(&quot;[&quot; + recipient + &quot;] is not a valid email Adress.&quot;);</span>
         }
-<span class="nc" id="L131">        }__CLR4_4_11fi1fil9ujsbai.R.inc(1899);mailAdress = new InternetAddress(recipient);</span>
-<span class="nc" id="L132">        __CLR4_4_11fi1fil9ujsbai.R.inc(1900);mailAdress.validate();</span>
+<span class="fc" id="L131">        mailAdress = new InternetAddress(recipient);</span>
+<span class="fc" id="L132">        mailAdress.validate();</span>
 
         //detect duplicate entries
-<span class="nc bnc" id="L135" title="All 10 branches missed.">        __CLR4_4_11fi1fil9ujsbai.R.inc(1901);if ((((recipientList.contains(mailAdress))&amp;&amp;(__CLR4_4_11fi1fil9ujsbai.R.iget(1902)!=0|true))||(__CLR4_4_11fi1fil9ujsbai.R.iget(1903)==0&amp;false))) {{</span>
-<span class="nc" id="L136">            __CLR4_4_11fi1fil9ujsbai.R.inc(1904);LOGGER.log(&quot;Address &quot; + recipient + &quot; already exist and will be ignored.&quot;,</span>
+<span class="fc bfc" id="L135" title="All 2 branches covered.">        if (recipientList.contains(mailAdress)) {</span>
+<span class="fc" id="L136">            LOGGER.log(&quot;Address &quot; + recipient + &quot; already exist and will be ignored.&quot;,</span>
                     LogLevel.WARN);
-        } }else {{
-<span class="nc" id="L139">            __CLR4_4_11fi1fil9ujsbai.R.inc(1905);recipientList.add(mailAdress);</span>
-<span class="nc" id="L140">            __CLR4_4_11fi1fil9ujsbai.R.inc(1906);success = true;</span>
-<span class="nc" id="L141">            __CLR4_4_11fi1fil9ujsbai.R.inc(1907);LOGGER.log(&quot;Add &quot; + recipient + &quot; to the recipient list.&quot;, LogLevel.DEBUG);</span>
+        } else {
+<span class="fc" id="L139">            recipientList.add(mailAdress);</span>
+<span class="fc" id="L140">            success = true;</span>
+<span class="fc" id="L141">            LOGGER.log(&quot;Add &quot; + recipient + &quot; to the recipient list.&quot;, LogLevel.DEBUG);</span>
         }
-<span class="nc" id="L143">        }__CLR4_4_11fi1fil9ujsbai.R.inc(1908);return success;</span>
-<span class="nc" id="L144">    }finally{__CLR4_4_11fi1fil9ujsbai.R.flushNeeded();}}</span>
+<span class="fc" id="L143">        return success;</span>
+    }
 
     /**
      * Reset the Recipient List.
      */
-<span class="nc" id="L149">    public void clearRecipents() {try{__CLR4_4_11fi1fil9ujsbai.R.inc(1909);</span>
-<span class="nc" id="L150">        __CLR4_4_11fi1fil9ujsbai.R.inc(1910);recipientList.clear();</span>
-<span class="nc" id="L151">    }finally{__CLR4_4_11fi1fil9ujsbai.R.flushNeeded();}}</span>
+    public void clearRecipents() {
+<span class="fc" id="L150">        recipientList.clear();</span>
+<span class="fc" id="L151">    }</span>
 
     /**
      * Set the MimeType of a E-Mail to HTML.
      */
-<span class="nc" id="L156">    public void setMimeTypeToHTML() {try{__CLR4_4_11fi1fil9ujsbai.R.inc(1911);</span>
-<span class="nc" id="L157">        __CLR4_4_11fi1fil9ujsbai.R.inc(1912);mimeType = &quot;html&quot;;</span>
-<span class="nc" id="L158">    }finally{__CLR4_4_11fi1fil9ujsbai.R.flushNeeded();}}</span>
+    public void setMimeTypeToHTML() {
+<span class="fc" id="L157">        mimeType = &quot;html&quot;;</span>
+<span class="fc" id="L158">    }</span>
 
     /**
      * Set the MimeType of an E-Mail to plain text.
      */
-<span class="nc" id="L163">    public void setMimeTypeToText() {try{__CLR4_4_11fi1fil9ujsbai.R.inc(1913);</span>
-<span class="nc" id="L164">        __CLR4_4_11fi1fil9ujsbai.R.inc(1914);mimeType = &quot;plain&quot;;</span>
-<span class="nc" id="L165">    }finally{__CLR4_4_11fi1fil9ujsbai.R.flushNeeded();}}</span>
+    public void setMimeTypeToText() {
+<span class="fc" id="L164">        mimeType = &quot;plain&quot;;</span>
+<span class="fc" id="L165">    }</span>
 
     /**
      * Get the MimeTYpe of the E-Mail.
      *
      * @return mimeType as String
      */
-<span class="nc" id="L172">    public String getMimeType() {try{__CLR4_4_11fi1fil9ujsbai.R.inc(1915);</span>
-<span class="nc" id="L173">        __CLR4_4_11fi1fil9ujsbai.R.inc(1916);return mimeType;</span>
-<span class="nc" id="L174">    }finally{__CLR4_4_11fi1fil9ujsbai.R.flushNeeded();}}</span>
+    public String getMimeType() {
+<span class="fc" id="L173">        return mimeType;</span>
+    }
 
     //&lt;editor-fold defaultstate=&quot;collapsed&quot; desc=&quot;Getter &amp; Setter&quot;&gt;
     /**
@@ -179,54 +179,54 @@ import org.europa.together.utils.Validator;
      *
      * @return subject as String
      */
-<span class="nc" id="L182">    public String getSubject() {try{__CLR4_4_11fi1fil9ujsbai.R.inc(1917);</span>
-<span class="nc" id="L183">        __CLR4_4_11fi1fil9ujsbai.R.inc(1918);return subject;</span>
-<span class="nc" id="L184">    }finally{__CLR4_4_11fi1fil9ujsbai.R.flushNeeded();}}</span>
+    public String getSubject() {
+<span class="fc" id="L183">        return subject;</span>
+    }
 
     /**
      * Add a subject (topic) to the mail.
      *
      * @param subject as String
      */
-<span class="nc" id="L191">    public void setSubject(final String subject) {try{__CLR4_4_11fi1fil9ujsbai.R.inc(1919);</span>
-<span class="nc" id="L192">        __CLR4_4_11fi1fil9ujsbai.R.inc(1920);this.subject = subject;</span>
-<span class="nc" id="L193">    }finally{__CLR4_4_11fi1fil9ujsbai.R.flushNeeded();}}</span>
+    public void setSubject(final String subject) {
+<span class="fc" id="L192">        this.subject = subject;</span>
+<span class="fc" id="L193">    }</span>
 
     /**
      * Get the content of a message.
      *
      * @return content as String
      */
-<span class="nc" id="L200">    public String getMessage() {try{__CLR4_4_11fi1fil9ujsbai.R.inc(1921);</span>
-<span class="nc" id="L201">        __CLR4_4_11fi1fil9ujsbai.R.inc(1922);return message;</span>
-<span class="nc" id="L202">    }finally{__CLR4_4_11fi1fil9ujsbai.R.flushNeeded();}}</span>
+    public String getMessage() {
+<span class="fc" id="L201">        return message;</span>
+    }
 
     /**
      * Add e-mail content from a String.
      *
      * @param message as String
      */
-<span class="nc" id="L209">    public void setMessage(final String message) {try{__CLR4_4_11fi1fil9ujsbai.R.inc(1923);</span>
-<span class="nc" id="L210">        __CLR4_4_11fi1fil9ujsbai.R.inc(1924);this.message = message;</span>
-<span class="nc" id="L211">    }finally{__CLR4_4_11fi1fil9ujsbai.R.flushNeeded();}}</span>
+    public void setMessage(final String message) {
+<span class="fc" id="L210">        this.message = message;</span>
+<span class="fc" id="L211">    }</span>
 
     /**
      * Get the limitation for the filesize of attachments. 0 = unlimited.
      *
      * @return attachmentSize as long
      */
-<span class="nc" id="L218">    public long getAttachmentSize() {try{__CLR4_4_11fi1fil9ujsbai.R.inc(1925);</span>
-<span class="nc" id="L219">        __CLR4_4_11fi1fil9ujsbai.R.inc(1926);return attachmentSize;</span>
-<span class="nc" id="L220">    }finally{__CLR4_4_11fi1fil9ujsbai.R.flushNeeded();}}</span>
+    public long getAttachmentSize() {
+<span class="fc" id="L219">        return attachmentSize;</span>
+    }
 
     /**
      * Set a limiter to the filesize for attachments. Default = 0, unlimited.
      *
      * @param attachmentSize as long
      */
-<span class="nc" id="L227">    public void setAttachmentSize(final long attachmentSize) {try{__CLR4_4_11fi1fil9ujsbai.R.inc(1927);</span>
-<span class="nc" id="L228">        __CLR4_4_11fi1fil9ujsbai.R.inc(1928);this.attachmentSize = attachmentSize;</span>
-<span class="nc" id="L229">    }finally{__CLR4_4_11fi1fil9ujsbai.R.flushNeeded();}}</span>
+    public void setAttachmentSize(final long attachmentSize) {
+<span class="fc" id="L228">        this.attachmentSize = attachmentSize;</span>
+<span class="fc" id="L229">    }</span>
     //&lt;/editor-fold&gt;
 }
 </pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.8.202204050719</span></div></body></html>
